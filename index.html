@@ -4749,7 +4749,7 @@ const MICROBES = [
     soil_survival_days:90, leaf_survival_hours:48,
     shelf_life:{liquid:"6 months",powder:"12 months",freeze_dried:"24 months"},
     shelf_life_opened:{liquid:"2 months",powder:"4 months"},shelf_life_diluted_hours:24,storage_conditions:"Cool dark dry place. Avoid direct sunlight.",fermentation:{type:"solid",temp:"25–28°C",ph:"5.5–6.5",duration:"5–7 days",medium:"Rice bran / wheat bran"},drying_method:"sun_dry",carrier:"Talc / peat", propagation_category:"farm_propagate",activation_method:"Dissolve powder in water, or dilute liquid per label rate. Apply immediately or within 2 hours.",propagation_method:"SSF on cooked rice or wheat bran: mix 1g commercial Trichoderma powder per 500g cooked (cooled) rice or moistened wheat bran. Spread 3–5cm on tray, cover with breathable cloth, incubate in shade at 25–30°C for 5–7 days. White mycelium first → bright green conidia = ready. Shade-dry to ≤10% moisture. Store in paper bag up to 2 months. Apply 200–500g per planting hole or dissolve in water for drench.",propagation_difficulty:"moderate",propagation_gram_type:"fungi", viability_rate:"≥80%",shelf_life_temps:{c4:"18 months",c25:"12 months",c35:"6 months",c45:"2 months"}, propagation_notes:"T. harzianum is the most robust Trichoderma for farm SSF — fastest coloniser, tolerates temperature variation, produces highest conidia density on rice/bran substrate. Green colour = conidia ready. Black patches = Aspergillus contamination, discard batch. Can also be grown on sawdust + bran (70:30) for larger volume. Farm SSF produces viable product comparable to commercial WP at a fraction of the cost.", storage_temp:"<25°C", colonisation:"strong", avoid_with:["broad-spectrum fungicides","copper fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"medium", pesticide_compat:"caution", notes:"Trichoderma spores are stable — simply dilute and apply. No fermentation needed. Shelf-stable at room temp. · Best applied in early morning. Avoid direct sunlight post-application.",
-    strains:[{id:"T-22",product:"RootShield/PlantShield",company:"BioWorks",lifestyle:"root_associated",notes:"Best-studied; strong rhizosphere coloniser"},{id:"T-39",product:"Trichodex",company:"Makhteshim",notes:"Registered for Botrytis on grapes"},{id:"ICC 012",product:"Trianum-P",company:"Koppert",notes:"EAMU-approved; powder formulation"},{id:"ATCC 20476",product:"—",company:"Culture collection ref.",notes:"Reference strain for research"}] },
+    strains:[{id:"T-22",product:"RootShield/PlantShield",company:"BioWorks",lifestyle:"root_associated",notes:"Best-studied; strong rhizosphere coloniser. Also the strain in Trianum-P (Koppert). Now identified as T. afroharzianum"},{id:"T-39",product:"Trichodex",company:"Makhteshim",notes:"Registered for Botrytis on grapes"},{id:"ICC 012",product:"Remedier/Tenet (with T. gamsii ICC 080)",company:"Isagro/Gowan",notes:"Now identified as T. asperellum, not T. harzianum"},{id:"ATCC 20476",product:"—",company:"Culture collection ref.",notes:"Now identified as T. atroviride (the Binab T strain)"}] },
 
   { id:2, name:"Trichoderma viride", latin:"Trichoderma viride", type:"Fungi", genus:"Trichoderma", lifestyle:"soil_saprophyte",
     documentedCrops:["banana","cassava","corn","cucumber","durian","guava","maize","mango","papaya","soursop","sweet potato","tomato","watermelon"],
@@ -4761,7 +4761,7 @@ const MICROBES = [
     soil_survival_days:60, leaf_survival_hours:24,
     shelf_life:{liquid:"4 months",powder:"10 months",freeze_dried:"20 months"},
     shelf_life_opened:{liquid:"2 months",powder:"4 months"},shelf_life_diluted_hours:24,storage_conditions:"Cool dark dry place. Avoid direct sunlight.",fermentation:{type:"solid",temp:"22–25°C",ph:"5.0–6.0",duration:"5–7 days",medium:"Wheat bran / corn meal"},drying_method:"sun_dry",carrier:"Talc / peat", propagation_category:"farm_propagate",activation_method:"Dissolve in water. Apply immediately or within 2 hours.",propagation_method:"SSF on wheat bran or rice bran: same protocol as T. harzianum. T. viride produces blue-green conidia (darker than T. harzianum). Incubate 5–7 days at 22–27°C. Grows slightly slower than T. harzianum — allow extra 1–2 days if growth is slow.",propagation_difficulty:"moderate",propagation_gram_type:"fungi", viability_rate:"≥75%",shelf_life_temps:{c4:"14 months",c25:"10 months",c35:"5 months",c45:"2 months"}, propagation_notes:"T. viride is reliable for farm SSF but performs best at slightly cooler temperatures than T. harzianum. Stronger cellulose-degrading activity — ideal for compost inoculant production. Petrichor/coconut smell during colonisation is normal and indicates healthy growth.", storage_temp:"<25°C", colonisation:"medium", avoid_with:["broad-spectrum fungicides","copper fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"medium", pesticide_compat:"caution", notes:"Same as T. harzianum. Ready after mixing with water. · Effective against Pythium and Rhizoctonia.",
-    strains:[{id:"Tv-1",product:"Bioderma/TV",company:"Various Indian manufacturers",notes:"Most common commercial strain in Asia"},{id:"NRRL 13219",product:"—",company:"USDA-ARS culture ref.",notes:"Research reference strain"},{id:"G.v. 41-A",product:"Binab T",company:"Bio-Innovation AB",notes:"Combined T. viride + T. polysporum"}] },
+    strains:[{id:"Tv-1",product:"Bioderma/TV",company:"Various Indian manufacturers",notes:"Indian 'T. viride' product strains (e.g. TNAU) are other species, such as T. asperelloides"},{id:"NRRL 13219",product:"—",company:"USDA-ARS culture ref.",notes:"Research reference strain"},{id:"ATCC 20475 + ATCC 20476",product:"Binab T",company:"Binab Bio-Innovation AB",notes:"T. polysporum + T. atroviride; not T. viride"}] },
 
   { id:3, name:"Trichoderma asperellum", latin:"Trichoderma asperellum", type:"Fungi", genus:"Trichoderma", lifestyle:"root_associated",
     taxonomy:{kingdom:"Fungi",phylum:"Ascomycota",order:"Hypocreales",family:"Hypocreaceae"}, functions:["antifungal","biocontrol","pgpr","stress_tolerance"],
@@ -4777,24 +4777,25 @@ const MICROBES = [
   { id:4, name:"Trichoderma atroviride", latin:"Trichoderma atroviride", type:"Fungi", genus:"Trichoderma", lifestyle:"root_associated", documentedCrops:["banana","chili","coconut","cucumber","durian","guava","lemongrass","lime","tomato","vegetable","watermelon"],
     taxonomy:{kingdom:"Fungi",phylum:"Ascomycota",order:"Hypocreales",family:"Hypocreaceae"}, functions:["antifungal","root","phytohormone"],
     benefits:["Root colonisation","Sclerotinia suppression","Auxin production"],
-    application:["Seed treatment","Nursery drench"],
+    application:["Pruning-wound treatment"],
     uv_resistance:"low", heat_resistance:"low", drought_resistance:"low", salt_resistance:"low",
     temp:{min:10,opt:20,max:28}, ph:{min:4.0,opt:5.5,max:7.0},
     soil_survival_days:50, leaf_survival_hours:20,
     shelf_life:{liquid:"3 months",powder:"8 months",freeze_dried:"18 months"},
     shelf_life_opened:{liquid:"2 months",powder:"4 months"},shelf_life_diluted_hours:24,storage_conditions:"Cool dark place. Sensitive to heat.",fermentation:{type:"solid",temp:"20–22°C",ph:"5.0–6.0",duration:"5–7 days",medium:"Wheat bran / corn meal"},drying_method:"sun_dry",carrier:"Peat moss", propagation_category:"ready_to_use",activation_method:"Dissolve in cool water. Sensitive to heat — do not use warm water.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"fungi", viability_rate:"≥75%",shelf_life_temps:{c4:"12 months",c25:"8 months",c35:"3 months",c45:"1 month"}, storage_temp:"<25°C", colonisation:"medium", avoid_with:["broad-spectrum fungicides","copper fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"slow", pesticide_compat:"caution", notes:"Temperature-sensitive. Mix with cool water only. Apply to nursery/roots immediately. · Sensitive to high temperatures — ideal for nursery/highland crops.",
-    strains:[{id:"I-1237",product:"Tenet",company:"Isagro",notes:"Registered against soil fungi in EU"},{id:"P1",product:"Primastop",company:"Verdera/Kemira",notes:"Finnish product; strong Sclerotinia activity"}] },
+    strains:[{id:"I-1237",product:"Esquive WP",company:"Agrauxine (Lesaffre)",notes:"EU-registered pruning-wound protectant for grapevine trunk diseases"},{id:"P1 (ATCC 74058)",product:"—",company:"Research strain",notes:"Biocontrol research strain; not a commercial product"}] },
 
   { id:5, name:"Trichoderma longibrachiatum", latin:"Trichoderma longibrachiatum", type:"Fungi", genus:"Trichoderma", lifestyle:"soil_saprophyte", documentedCrops:["banana","cassava","corn","guava","jackfruit","palm","pineapple","rubber","sugarcane"],
     taxonomy:{kingdom:"Fungi",phylum:"Ascomycota",order:"Hypocreales",family:"Hypocreaceae"}, functions:["antifungal","root","pgpr","nematode_control"],
     benefits:["High temperature tolerance","Nematode suppression","Cellulose digestion"],
-    application:["Soil drench","Compost activator"],
+    application:["Soil drench"],
     uv_resistance:"medium", heat_resistance:"high", drought_resistance:"medium", salt_resistance:"medium",
     temp:{min:20,opt:35,max:45}, ph:{min:5.0,opt:7.0,max:9.0},
     soil_survival_days:80, leaf_survival_hours:40,
     shelf_life:{liquid:"6 months",powder:"14 months",freeze_dried:"24 months"},
-    shelf_life_opened:{liquid:"2 months",powder:"4 months"},shelf_life_diluted_hours:24,storage_conditions:"Cool dark dry place. Tolerates higher temp.",fermentation:{type:"solid",temp:"30–35°C",ph:"5.5–7.0",duration:"5–7 days",medium:"Rice bran"},drying_method:"sun_dry",carrier:"Talc", propagation_category:"farm_propagate",activation_method:"Dissolve in warm water (up to 40°C). Heat tolerant — no cold water needed.",propagation_method:"SSF on rice bran or wheat bran: same protocol. T. longibrachiatum is the most heat-tolerant Trichoderma — grows at 35–38°C where other species stop. Ideal for Malaysian lowland conditions. Produces green conidia within 5–7 days. Good growth at higher substrate moisture than other species.",propagation_difficulty:"moderate",propagation_gram_type:"fungi", viability_rate:"≥80%",shelf_life_temps:{c4:"18 months",c25:"14 months",c35:"8 months",c45:"3 months"}, propagation_notes:"Best Trichoderma for Malaysian lowland heat. Farm SSF is very feasible — heat tolerance means contamination risk from competing thermophilic organisms is lower. Also shows nematode suppression through chitinase production. Apply as soil drench around root zone for best nematode control.", storage_temp:"<25°C", colonisation:"medium", avoid_with:["broad-spectrum fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"medium", pesticide_compat:"caution", notes:"Most heat-tolerant Trichoderma. No special activation. · Thermotolerant — suited for tropical lowland conditions.",
-    strains:[{id:"ITEM 908",product:"—",company:"ISPA-CNR Italy",notes:"Reference strain; highest temp tolerance documented"},{id:"MK1",product:"—",company:"Research isolate",notes:"Thermotolerant Malaysian isolate"}] },
+    shelf_life_opened:{liquid:"2 months",powder:"4 months"},shelf_life_diluted_hours:24,storage_conditions:"Cool dark dry place. Tolerates higher temp.",fermentation:{type:"solid",temp:"30–35°C",ph:"5.5–7.0",duration:"5–7 days",medium:"Rice bran"},drying_method:"sun_dry",carrier:"Talc", propagation_category:"lab_only",activation_method:"Dissolve in warm water (up to 40°C). Heat tolerant — no cold water needed.",propagation_method:"Do not multiply this on the farm: it is a risk group 2 organism (see the safety warning). Use only a registered, tested product.",propagation_difficulty:"impossible",propagation_gram_type:"fungi", viability_rate:"≥80%",shelf_life_temps:{c4:"18 months",c25:"14 months",c35:"8 months",c45:"3 months"}, propagation_notes:"Do not multiply on the farm. T. longibrachiatum is a risk group 2 fungus that grows at body temperature and has caused fatal infections in people with weak immunity. Choose a registered Trichoderma product instead.", storage_temp:"<25°C", colonisation:"medium", avoid_with:["broad-spectrum fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"medium", pesticide_compat:"caution", notes:"Most heat-tolerant Trichoderma. No special activation. · Thermotolerant — suited for tropical lowland conditions.",
+    safety_warning:"Risk group 2 fungus (German TRBA 460). It grows at body temperature (40–42 °C) and has caused serious, sometimes fatal, infections in people with weak immunity; soil strains did not differ from clinical strains in the traits tested. No registered product exists. Do not multiply it on the farm; use a registered Trichoderma product instead. Wear gloves and a dust mask, and keep it away from anyone with weak immunity.",
+    strains:[{id:"ITEM 908",product:"—",company:"ISPA-CNR Italy",notes:"Correction: this is a T. harzianum strain (EU-assessed with T-22), not T. longibrachiatum"},{id:"MK1",product:"—",company:"Research isolate",notes:"Thermotolerant Malaysian isolate"}] },
 
   // ── BACILLUS ──
   { id:6, name:"Bacillus subtilis",documentedCrops:["chili","cocoa","corn","cucumber","dragon fruit","guava","jackfruit","lemongrass","lime","longan","lychee","maize","mango","okra","orchid","ornamental","papaya","pomelo","rambutan","rubber","soursop","starfruit","tomato","turf","vegetable","watermelon"], latin:"Bacillus subtilis", type:"Bacteria", genus:"Bacillus", taxonomy:{kingdom:"Bacteria",phylum:"Bacillota",class:"Bacilli",order:"Bacillales",family:"Bacillaceae",previously_known_as_phylum:"Firmicutes"},
@@ -4928,7 +4929,7 @@ const MICROBES = [
     soil_survival_days:100, leaf_survival_hours:30,
     shelf_life:{liquid:"5 months",powder:"12 months",freeze_dried:"22 months"},
     shelf_life_opened:{liquid:"2 months",powder:"4 months"},shelf_life_diluted_hours:24,storage_conditions:"Keep away from direct sun. pH sensitive.",fermentation:{type:"liquid",temp:"28–32°C",ph:"6.5–7.5",duration:"24–48 hrs",medium:"Mannitol + mineral salts"},drying_method:"none",carrier:"Peat moss", propagation_category:"needs_activation",activation_method:"Dilute liquid product. Moisten peat inoculant. Apply within 6h.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"negative", viability_rate:"≥80%",shelf_life_temps:{c4:"18 months",c25:"12 months",c35:"5 months",c45:"1 month"}, propagation_notes:"Siderophore production most active in fresh product. Simple rehydration sufficient. Apply to root zone or as seed coating. Sensitive to drying after dilution.", storage_temp:"<25°C", colonisation:"medium", avoid_with:["copper fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"medium", pesticide_compat:"caution", notes:"Siderophore production most active in fresh product. Simple rehydration sufficient. · Effective under semi-arid conditions. Siderophore production aids iron nutrition.",
-    strains:[{id:"DJ",product:"—",company:"UC Berkeley research strain",notes:"Most cited in nif gene research; genome sequenced"},{id:"CA",product:"—",company:"ATCC 478",notes:"Type strain reference"}] },
+    strains:[{id:"DJ",product:"—",company:"Research strain (derived from strain UW)",notes:"Genome sequenced (Setubal et al. 2009); most cited in nif gene research"},{id:"Strain 16",product:"—",company:"ATCC 478 = DSM 2289",notes:"Type strain"}] },
 
   { id:18, name:"Azospirillum brasilense",paddy_niche:"Rhizosphere — fixes N at root oxygen-leakage zones (1–5% O₂). Inoculate roots before transplant.",documentedCrops:["cassava","corn","dragon fruit","groundnut","lemongrass","maize","okra","paddy","rice","soybean","sugarcane","sweet potato","vegetable"], latin:"Azospirillum brasilense", type:"Bacteria", genus:"Azospirillum", taxonomy:{kingdom:"Bacteria",phylum:"Pseudomonadota",class:"Alphaproteobacteria",order:"Rhodospirillales",family:"Azospirillaceae",previously_known_as_phylum:"Proteobacteria"},
     functions:["nitrogen_fixation","pgpr","root","phytohormone"],
@@ -4950,7 +4951,7 @@ const MICROBES = [
     soil_survival_days:70, leaf_survival_hours:24,
     shelf_life:{liquid:"4 months",powder:"10 months",freeze_dried:"18 months"},
     shelf_life_opened:{liquid:"2 months",powder:"4 months"},shelf_life_diluted_hours:24,storage_conditions:"Refrigerate. Light sensitive.",fermentation:{type:"liquid",temp:"28–32°C",ph:"6.5–7.0",duration:"24–48 hrs",medium:"Malate + mineral salts"},drying_method:"none",carrier:"Peat moss", propagation_category:"needs_activation",activation_method:"Same as A. brasilense. Dilute in water or 0.1% sucrose solution.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"negative", viability_rate:"≥75%",shelf_life_temps:{c4:"14 months",c25:"10 months",c35:"4 months",c45:"1 month"}, propagation_notes:"Less studied than brasilense but same activation protocol. Use with sucrose solution rather than plain water for better root colonisation.", storage_temp:"<25°C", colonisation:"medium", avoid_with:["broad-spectrum fungicides"], oxygen:"aerobic", source:"rhizosphere", repro_speed:"fast", pesticide_compat:"caution", notes:"Less studied than brasilense. Same activation protocol. · High temperature limit is lower than A. brasilense. Suitable for temperate tropics.",
-    strains:[{id:"4B",product:"—",company:"ATCC 29707 type strain",notes:"Original Döbereiner isolate from Digitaria"},{id:"SpBr17",product:"—",company:"Research isolate Brazil",notes:"High nitrate reductase activity in wheat"}] },
+    strains:[{id:"Sp59b",product:"—",company:"ATCC 29707 type strain",notes:"Type strain, isolated from wheat roots in Brazil"},{id:"SpBr17",product:"—",company:"Research isolate Brazil",notes:"High nitrate reductase activity in wheat"}] },
 
   { id:20, name:"Herbaspirillum seropedicae",paddy_niche:"Root endosphere — endophyte inside root tissue. Microaerophilic. Best applied at seedling stage.",documentedCrops:["paddy","rice","sugarcane"], latin:"Herbaspirillum seropedicae", type:"Bacteria", genus:"Herbaspirillum", taxonomy:{kingdom:"Bacteria",phylum:"Pseudomonadota",class:"Betaproteobacteria",order:"Burkholderiales",family:"Oxalobacteraceae",previously_known_as_phylum:"Proteobacteria"},
     functions:["nitrogen_fixation","pgpr","phytohormone"],
@@ -4961,10 +4962,11 @@ const MICROBES = [
     soil_survival_days:60, leaf_survival_hours:20,
     shelf_life:{liquid:"4 months",powder:"10 months",freeze_dried:"18 months"},
     shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:18,storage_conditions:"Refrigerate. Sensitive endophyte.",fermentation:{type:"liquid",temp:"30–34°C",ph:"6.5–7.0",duration:"24–48 hrs",medium:"Malate + mineral salts"},drying_method:"none",carrier:"Peat", propagation_category:"lab_only",activation_method:"Dilute liquid product. Apply directly to roots or seed.",propagation_method:"Cannot propagate — requires sterile organic acid medium and anaerobic conditions. Loses endophytic function outside host.",propagation_difficulty:"hard",propagation_gram_type:"negative", viability_rate:"≥75%",shelf_life_temps:{c4:"12 months",c25:"8 months",c35:"3 months",c45:"<1 month"}, storage_temp:"<25°C", colonisation:"medium", avoid_with:["broad-spectrum fungicides"], oxygen:"microaerophilic", source:"endophyte", repro_speed:"medium", pesticide_compat:"caution", notes:"Obligate endophyte — only works inside plant tissue. Commercial liquid product only. Do not attempt propagation. · Endophyte — works inside plant tissue. Excellent for sugarcane & rice.",
+    safety_warning:"Low risk for healthy workers (risk group 1), but rare bloodstream infections, including one death, have been reported in seriously ill patients, and it has been found in people with cystic fibrosis. People with weak immunity or lung disease should not handle concentrated cultures.",
     strains:[{id:"Z67",product:"—",company:"ATCC 35892 type strain",notes:"Original sugarcane isolate; genome sequenced"},{id:"SmR1",product:"—",company:"EMBRAPA Brazil",notes:"Spontaneous rifampicin mutant; most cited"}] },
 
   // ── RHIZOBIUM / SYMBIOTIC N-FIXERS ──
-  { id:21, name:"Rhizobium leguminosarum",documentedCrops:["groundnut"], latin:"Rhizobium leguminosarum", type:"Bacteria", genus:"Rhizobium", taxonomy:{kingdom:"Bacteria",phylum:"Pseudomonadota",class:"Alphaproteobacteria",order:"Hyphomicrobiales",family:"Rhizobiaceae",previously_known_as_phylum:"Proteobacteria"},
+  { id:21, name:"Rhizobium leguminosarum",documentedCrops:["pea","lentil","faba bean","common bean"], latin:"Rhizobium leguminosarum", type:"Bacteria", genus:"Rhizobium", taxonomy:{kingdom:"Bacteria",phylum:"Pseudomonadota",class:"Alphaproteobacteria",order:"Hyphomicrobiales",family:"Rhizobiaceae",previously_known_as_phylum:"Proteobacteria"},
     functions:["nitrogen_fixation","root","pgpr"],
     benefits:["Symbiotic N fixation (50–200 kg N/acre)","Nodulation induction","LCO signal molecules","IAA production"],
     application:["Seed inoculation","Soil drench"],
@@ -4973,7 +4975,7 @@ const MICROBES = [
     soil_survival_days:365, leaf_survival_hours:12,
     shelf_life:{liquid:"4 months",powder:"12 months",freeze_dried:"24 months"},
     shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:12,storage_conditions:"Refrigerate. Very UV sensitive.",fermentation:{type:"liquid",temp:"25–28°C",ph:"6.5–7.0",duration:"3–5 days",medium:"Yeast extract + mannitol"},drying_method:"none",carrier:"Peat / lignite", propagation_category:"needs_activation",activation_method:"Mix with small amount of jaggery/sugar water. Apply to moist seed surface within 1h of treatment.",propagation_method:"Cannot propagate — requires specific host legume and sterile conditions. Saprophytic growth outside host loses nodulation ability.",propagation_difficulty:"moderate",propagation_gram_type:"negative", viability_rate:"≥85%",shelf_life_temps:{c4:"18 months",c25:"12 months",c35:"4 months",c45:"<1 month"}, storage_temp:"<4°C", colonisation:"strong", avoid_with:["broad-spectrum fungicides","high-rate urea"], oxygen:"aerobic", source:"rhizosphere", repro_speed:"medium", pesticide_compat:"caution", notes:"CRITICAL: never apply dry inoculant under direct sun — UV kills Rhizobium within minutes. Mix with seed just before sowing. Sugar water coating improves adhesion and survival on seed surface. Do not co-apply with fungicide seed treatments. · Host-specific: legumes only (soybean, groundnut, cowpea). Nodules visible 3–4 weeks.",
-    strains:[{id:"bv. viciae 3841",product:"—",company:"ATCC 14479 type strain",notes:"Genome sequenced; pea & vetch specialist"},{id:"USDA 2370",product:"Nitragin",company:"Novozymes",notes:"Commercial pea/lentil inoculant strain"}] },
+    strains:[{id:"3841",product:"—",company:"Research strain",notes:"Streptomycin-resistant derivative of field strain 300; genome sequenced; not the type strain"},{id:"USDA 2370",product:"—",company:"Type strain (ATCC 10004)",notes:"Type strain, from pea nodules"}] },
 
   { id:22, name:"Bradyrhizobium japonicum",documentedCrops:["soybean"], latin:"Bradyrhizobium japonicum", type:"Bacteria", genus:"Bradyrhizobium", taxonomy:{kingdom:"Bacteria",phylum:"Pseudomonadota",class:"Alphaproteobacteria",order:"Hyphomicrobiales",family:"Bradyrhizobiaceae",previously_known_as_phylum:"Proteobacteria"},
     functions:["nitrogen_fixation","root"],
@@ -4984,7 +4986,7 @@ const MICROBES = [
     soil_survival_days:400, leaf_survival_hours:8,
     shelf_life:{liquid:"3 months",powder:"10 months",freeze_dried:"24 months"},
     shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:12,storage_conditions:"Refrigerate. Very UV sensitive. Slow grower.",fermentation:{type:"liquid",temp:"25–28°C",ph:"6.5–7.0",duration:"5–7 days",medium:"Arabinose + yeast extract"},drying_method:"none",carrier:"Peat / lignite", propagation_category:"needs_activation",activation_method:"Same as Rhizobium — mix with sugar water (jaggery solution). Apply to soybean seed just before sowing.",propagation_method:null,propagation_difficulty:"moderate",propagation_gram_type:"negative", viability_rate:"≥85%",shelf_life_temps:{c4:"18 months",c25:"12 months",c35:"4 months",c45:"<1 month"}, propagation_notes:"Soybean-specialist. Apply in shade — UV kills Bradyrhizobium in minutes. Never apply with fungicide seed treatment or high-rate N fertiliser. Look for pink nodules 3–4 weeks after planting to confirm success.", storage_temp:"<4°C", colonisation:"strong", avoid_with:["broad-spectrum fungicides","high-rate urea"], oxygen:"aerobic", source:"rhizosphere", repro_speed:"slow", pesticide_compat:"caution", notes:"Most critical inoculant in Malaysian soybean farming. Apply in shade. Use within 24h of seed treatment. Never apply with fertiliser N — suppresses nodulation. · Soybean-specific. Most efficient N-fixer known — up to 300 kg N/acre.",
-    strains:[{id:"USDA 110",product:"—",company:"ATCC 59978 type strain",notes:"Most studied; genome sequenced; soybean"},{id:"532C",product:"Optimize/LiquiFix",company:"Novozymes",notes:"Leading commercial soybean inoculant strain"},{id:"SEMIA 5079",product:"Masterfix Soja",company:"Stoller/FEPAGRO Brazil",notes:"Dominant Brazilian commercial strain"}] },
+    strains:[{id:"USDA 110",product:"—",company:"Research strain",notes:"Most studied soybean strain; now the type strain of Bradyrhizobium diazoefficiens. The B. japonicum type strain is USDA 6 (ATCC 10324)"},{id:"532C",product:"Optimize/LiquiFix",company:"Novozymes",notes:"Leading commercial soybean inoculant strain"},{id:"SEMIA 5079",product:"Masterfix Soja",company:"Stoller/FEPAGRO Brazil",notes:"Dominant Brazilian commercial strain"}] },
 
   // ── PHOSPHATE SOLUBILISERS ──
   { id:23, name:"Pseudomonas fluorescens", latin:"Pseudomonas fluorescens", type:"Bacteria", genus:"Pseudomonas", documentedCrops:["banana","chili","coconut","corn","cucumber","durian","guava","jackfruit","lemongrass","lime","mango","okra","papaya","pineapple","rubber","soursop","sweet potato","tomato","vegetable","watermelon"], taxonomy:{kingdom:"Bacteria",phylum:"Pseudomonadota",class:"Gammaproteobacteria",order:"Pseudomonadales",family:"Pseudomonadaceae",previously_known_as_phylum:"Proteobacteria"},
@@ -5006,7 +5008,8 @@ const MICROBES = [
     temp:{min:8,opt:25,max:35}, ph:{min:5.5,opt:7.0,max:8.0},
     soil_survival_days:80, leaf_survival_hours:30,
     shelf_life:{liquid:"5 months",powder:"12 months",freeze_dried:"20 months"},
-    shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:18,storage_conditions:"Refrigerate. UV sensitive.",fermentation:{type:"liquid",temp:"25–30°C",ph:"6.5–7.0",duration:"24–48 hrs",medium:"Nutrient broth"},drying_method:"none",carrier:"Peat", propagation_category:"needs_activation",activation_method:"Dilute in water. Apply immediately. Avoid warm conditions.",propagation_method:"Same limitation as P. fluorescens in tropical conditions.",propagation_difficulty:"hard",propagation_gram_type:"negative", viability_rate:"≥75%",shelf_life_temps:{c4:"12 months",c25:"6 months",c35:"2 months",c45:"<1 month"}, storage_temp:"<4°C", colonisation:"strong", avoid_with:["copper fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"fast", pesticide_compat:"caution", notes:"Best results in cooler highland farms. Lowland tropical farms: apply at night or very early morning. Do not store diluted product. · Tolerates contaminated soils. Useful for remediation + P solubilisation combo.",
+    shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:18,storage_conditions:"Refrigerate. UV sensitive.",fermentation:{type:"liquid",temp:"25–30°C",ph:"6.5–7.0",duration:"24–48 hrs",medium:"Nutrient broth"},drying_method:"none",carrier:"Peat", propagation_category:"needs_activation",activation_method:"Dilute in water. Apply immediately. Avoid warm conditions.",propagation_method:"Do not multiply this on the farm: it is a risk group 2 organism (see the safety warning). Use only a registered, tested product.",propagation_difficulty:"impossible",propagation_gram_type:"negative", viability_rate:"≥75%",shelf_life_temps:{c4:"12 months",c25:"6 months",c35:"2 months",c45:"<1 month"}, storage_temp:"<4°C", colonisation:"strong", avoid_with:["copper fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"fast", pesticide_compat:"caution", notes:"Best results in cooler highland farms. Lowland tropical farms: apply at night or very early morning. Do not store diluted product. · Tolerates contaminated soils. Useful for remediation + P solubilisation combo.",
+    safety_warning:"Some strains are opportunistic human pathogens: the type strain is risk group 2 (DSMZ). Use only identified, registered strains; do not brew unknown isolates at home. Wear gloves, cover cuts, and keep away from people with weak immunity.",
     strains:[{id:"KT2440",product:"—",company:"ATCC 47054",notes:"Genome sequenced; metabolic versatility reference"},{id:"GR12-2",product:"—",company:"Research strain Glick lab",notes:"ACC deaminase producer; stress tolerance model"}] },
 
   { id:25, name:"Gluconacetobacter diazotrophicus",documentedCrops:["sugarcane"], latin:"Gluconacetobacter diazotrophicus", type:"Bacteria", genus:"Gluconacetobacter", taxonomy:{kingdom:"Bacteria",phylum:"Pseudomonadota",class:"Alphaproteobacteria",order:"Acetobacterales",family:"Acetobacteraceae",previously_known_as_phylum:"Proteobacteria"},
@@ -5018,10 +5021,10 @@ const MICROBES = [
     soil_survival_days:40, leaf_survival_hours:16,
     shelf_life:{liquid:"3 months",powder:"8 months",freeze_dried:"15 months"},
     shelf_life_opened:{liquid:"1 month",powder:"2 months"},shelf_life_diluted_hours:12,storage_conditions:"Refrigerate. Acid-tolerant.",fermentation:{type:"liquid",temp:"28–30°C",ph:"5.5–6.5",duration:"3–5 days",medium:"Glucose + yeast extract"},drying_method:"none",carrier:"Peat", propagation_category:"lab_only",activation_method:"Apply liquid directly to sugarcane sett or ratoon drench.",propagation_method:"Cannot propagate at farm level — requires complex medium and endophytic environment.",propagation_difficulty:"impossible",propagation_gram_type:"negative", viability_rate:"≥70%",shelf_life_temps:{c4:"10 months",c25:"6 months",c35:"2 months",c45:"<1 month"}, storage_temp:"<4°C", colonisation:"medium", avoid_with:["broad-spectrum fungicides"], oxygen:"aerobic", source:"endophyte", repro_speed:"medium", pesticide_compat:"avoid", notes:"Lives inside sugarcane xylem tissue. Farm propagation not possible. Must use commercial product. · Primarily for sugarcane. Lives inside xylem tissue.",
-    strains:[{id:"PAl5",product:"—",company:"ATCC 49037 type strain",notes:"Original Döbereiner sugarcane isolate; genome sequenced"},{id:"BR 11281",product:"—",company:"SEMIA collection Brazil",notes:"Commercial sugarcane inoculant strain"}] },
+    strains:[{id:"PAl5",product:"—",company:"ATCC 49037 type strain",notes:"Original Döbereiner sugarcane isolate; genome sequenced"},{id:"BR 11281",product:"—",company:"Embrapa (Brazil)",notes:"Same strain as PAl 5 (Embrapa collection number)"}] },
 
   // ── MYCORRHIZAL FUNGI ──
-  { id:26, name:"Glomus intraradices",documentedCrops:["banana","cocoa","coconut","cucumber","durian","jackfruit","lime","mango","mangosteen","palm","pomelo","rambutan","rubber","soursop","starfruit","vegetable","watermelon"], latin:"Glomus intraradices", type:"Fungi", genus:"Glomus",
+  { id:26, name:"Glomus intraradices",documentedCrops:["banana","cocoa","coconut","cucumber","durian","jackfruit","lime","mango","mangosteen","palm","pomelo","rambutan","rubber","soursop","starfruit","vegetable","watermelon"], latin:"Rhizophagus irregularis", type:"Fungi", genus:"Rhizophagus",
     taxonomy:{kingdom:"Fungi",phylum:"Glomeromycota",order:"Glomerales",family:"Glomeraceae",current_synonym:"Rhizophagus irregularis"}, functions:["mycorrhizal","phosphate","root","stress_tolerance"],
     benefits:["AMF hyphae extend P uptake 100x","Drought resistance","Mycorrhizal network","Zinc & copper uptake"],
     application:["Seed coating","Root zone application","Nursery drench"],
@@ -5032,7 +5035,7 @@ const MICROBES = [
     shelf_life_opened:{liquid:"N/A",powder:"4 months"},shelf_life_diluted_hours:0,storage_conditions:"Cool dry dark. Spores sensitive to drying.",fermentation:{type:"solid",temp:"25–28°C",ph:"5.5–6.5",duration:"3–4 weeks",medium:"Sorghum grain / vermiculite"},drying_method:"none",carrier:"Vermiculite", propagation_category:"ready_to_use",activation_method:"Apply dry granules/powder to root zone, or make slurry with water.",propagation_method:"AMF cannot be propagated without a living host plant. Must be produced on living roots (pot culture).",propagation_difficulty:"impossible",propagation_gram_type:"fungi", viability_rate:"≥70% spore viability",shelf_life_temps:{c4:"24 months",c25:"18 months",c35:"12 months",c45:"6 months"}, storage_temp:"<10°C", colonisation:"strong", avoid_with:["broad-spectrum fungicides","copper fungicides"], oxygen:"aerobic", source:"rhizosphere", repro_speed:"slow", pesticide_compat:"avoid", notes:"Obligate symbiont — cannot grow without plant root. Do not attempt propagation. Spores only germinate when triggered by root exudates. Commercial product contains viable spores — simply apply to root zone. · Must establish root colonisation — avoid fungicides. Most widely used AMF globally.",
     strains:[{id:"DAOM 197198",product:"MycoApply",company:"Mycorrhizal Applications",notes:"Most studied AMF strain globally; genome sequenced"},{id:"MUCL 41833",product:"Solrize/Agtiv",company:"Premier Tech",notes:"Commercial EU strain; broad crop compatibility"},{id:"WM 1",product:"Rootgrow",company:"Plant Works UK",notes:"UK garden/horticulture AMF product"}] },
 
-  { id:27, name:"Glomus mosseae", latin:"Glomus mosseae", type:"Fungi", genus:"Glomus", documentedCrops:["banana","chili","coconut","cucumber","durian","guava","jackfruit","lime","lychee","mango","mangosteen","okra","papaya","passion fruit","pineapple","rubber","rambutan","soursop","starfruit","sweet potato","tomato","vegetable","watermelon"],
+  { id:27, name:"Glomus mosseae", latin:"Funneliformis mosseae", type:"Fungi", genus:"Funneliformis", documentedCrops:["banana","chili","coconut","cucumber","durian","guava","jackfruit","lime","lychee","mango","mangosteen","okra","papaya","passion fruit","pineapple","rubber","rambutan","soursop","starfruit","sweet potato","tomato","vegetable","watermelon"],
     taxonomy:{kingdom:"Fungi",phylum:"Glomeromycota",order:"Glomerales",family:"Glomeraceae",current_synonym:"Funneliformis mosseae"}, functions:["mycorrhizal","phosphate","stress_tolerance"],
     benefits:["P uptake enhancement","Salinity tolerance","Soil aggregation","Water use efficiency"],
     application:["Root dip","Soil incorporation"],
@@ -5070,13 +5073,13 @@ const MICROBES = [
     functions:["biocontrol","phosphate"],
     benefits:["Pyocyanin antibiotic","Strong siderophore","Rhizoctonia suppression"],
     application:["Soil drench only"],
-    safety_warning:"Opportunistic human pathogen (BSL-2). Use only registered products — never brew or multiply it at home. Soil drench only — never spray on leaves or food crops, and never use on leafy vegetables eaten raw. Wear gloves and eye protection; cover any cuts first. People with weak immunity, lung disease (e.g. cystic fibrosis) or open wounds should not handle it. See a doctor if a wound or eye becomes red or swollen after use.",
+    safety_warning:"Do not use this species on farms. It is a risk group 2 human pathogen (DSMZ) and a leading cause of hospital infections of the lungs, wounds, burns and eyes, often resistant to many antibiotics; very dangerous for people with cystic fibrosis or weak immunity. No registered farm product exists (US EPA or EU). Never culture, brew or multiply it, and do not buy products that claim to contain it.",
     uv_resistance:"medium", heat_resistance:"medium", drought_resistance:"medium", salt_resistance:"medium",
     temp:{min:15,opt:37,max:42}, ph:{min:4.5,opt:7.0,max:9.0},
     soil_survival_days:90, leaf_survival_hours:48,
     shelf_life:{liquid:"6 months",powder:"14 months",freeze_dried:"20 months"},
     shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:18,storage_conditions:"Refrigerate. Biosafety caution.",fermentation:{type:"liquid",temp:"35–37°C",ph:"6.5–7.5",duration:"18–24 hrs",medium:"Nutrient broth"},drying_method:"none",carrier:"Peat", propagation_category:"lab_only",activation_method:"Dilute liquid. Soil drench only.",propagation_method:"Cannot propagate — requires nutrient broth and BSL-2 conditions.",propagation_difficulty:"impossible",propagation_gram_type:"negative", viability_rate:"≥75%",shelf_life_temps:{c4:"14 months",c25:"10 months",c35:"4 months",c45:"1 month"}, storage_temp:"<4°C", colonisation:"strong", avoid_with:["copper fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"fast", pesticide_compat:"caution", notes:"Biosafety caution. Never apply to food crops or near immunocompromised individuals. Soil use only by professionals. · Biosafety caution — use only as soil agent, not food crops. Industrial grade.",
-    strains:[{id:"ATCC 9721",product:"—",company:"Culture collection only",notes:"Non-pathogenic agricultural strain reference"},{id:"7NSK2",product:"—",company:"Ghent University research",notes:"Biocontrol research strain; siderophore focus"}] },
+    strains:[{id:"ATCC 9721",product:"—",company:"Culture collection only",notes:"Laboratory reference strain (biosafety level 2); not a farm strain"},{id:"7NSK2",product:"—",company:"Ghent University research",notes:"Biocontrol research strain; siderophore focus"}] },
 
   // ── STREPTOMYCES ──
   { id:31, name:"Streptomyces griseus", latin:"Streptomyces griseus", type:"Bacteria", genus:"Streptomyces", documentedCrops:["cassava","corn","cucumber","guava","jackfruit","lemongrass","maize","okra","papaya","pineapple","rubber","sugarcane","sweet potato","tomato","vegetable"], taxonomy:{kingdom:"Bacteria",phylum:"Actinomycetota",class:"Actinomycetes",order:"Streptomycetales",family:"Streptomycetaceae",previously_known_as_phylum:"Actinobacteria"},
@@ -5088,18 +5091,19 @@ const MICROBES = [
     soil_survival_days:200, leaf_survival_hours:48,
     shelf_life:{liquid:"6 months",powder:"18 months",freeze_dried:"30 months"},
     shelf_life_opened:{liquid:"2 months",powder:"5 months"},shelf_life_diluted_hours:36,storage_conditions:"Cool dark dry. Petrichor smell normal.",fermentation:{type:"solid",temp:"25–30°C",ph:"6.5–7.5",duration:"7–14 days",medium:"Glucose + mineral salts"},drying_method:"sun_dry",carrier:"Talc", propagation_category:"farm_propagate",activation_method:"Dissolve in water. Apply to soil. Petrichor smell = normal and active.",propagation_method:"SSF on wheat straw or sawdust: inoculate with commercial Streptomyces starter at 1% onto moistened straw/sawdust substrate, incubate 7–14 days at 25–30°C. Grey-white powdery spore mass develops. Strong earthy petrichor smell = healthy growth. Shade-dry. Use as compost activator.",propagation_difficulty:"hard",propagation_gram_type:"actinomycete", viability_rate:"≥80%",shelf_life_temps:{c4:"30 months",c25:"18 months",c35:"9 months",c45:"3 months"}, propagation_notes:"Streptomyces SSF is harder than Trichoderma — slower growth, higher contamination risk from faster-growing fungi. However, once established it produces characteristic earthy smell (geosmin) confirming identity. Farm SSF is mainly useful as compost activator — not for precision biocontrol where strain specificity matters.", storage_temp:"<25°C", colonisation:"medium", avoid_with:[], oxygen:"aerobic", source:"soil", repro_speed:"slow", pesticide_compat:"caution", notes:"Soil-only application. The earthy petrichor smell after rain is partly due to Streptomyces geosmin production — a sign of healthy actinomycete populations. · Classic soil antibiotic producer. Soil treatment only — petrichor smell indicates activity.",
-    strains:[{id:"ATCC 23345",product:"—",company:"Type strain",notes:"Classic streptomycin producer; reference"},{id:"NRRL B-2682",product:"—",company:"USDA-ARS",notes:"High chitinase producer"}] },
+    strains:[{id:"ATCC 23345",product:"—",company:"Type strain",notes:"Classic streptomycin producer; reference"},{id:"HUT6037",product:"—",company:"Research strain",notes:"Chitinase (ChiC) producer. (NRRL B-2682 is just another number for the type strain ATCC 23345)"}] },
 
   { id:32, name:"Streptomyces lydicus", latin:"Streptomyces lydicus", type:"Bacteria", genus:"Streptomyces", documentedCrops:["chili","corn","cucumber","guava","lemongrass","lime","maize","okra","papaya","pineapple","soursop","tomato","vegetable"], taxonomy:{kingdom:"Bacteria",phylum:"Actinomycetota",class:"Actinomycetes",order:"Streptomycetales",family:"Streptomycetaceae",previously_known_as_phylum:"Actinobacteria"},
     functions:["antifungal","biocontrol","mycorrhizal","root"],
-    benefits:["Candicidin production","Mycorrhiza helper","Root zone colonisation"],
+    benefits:["Natamycin and other antifungal compounds", "Helps Rhizobium nodulation (lab)", "Root zone colonisation"],
     application:["Seed treatment","Soil drench"],
     uv_resistance:"medium", heat_resistance:"medium", drought_resistance:"high", salt_resistance:"medium",
     temp:{min:18,opt:28,max:38}, ph:{min:6.0,opt:7.5,max:8.5},
     soil_survival_days:180, leaf_survival_hours:40,
-    shelf_life:{liquid:"6 months",powder:"18 months",freeze_dried:"28 months"},
-    shelf_life_opened:{liquid:"2 months",powder:"5 months"},shelf_life_diluted_hours:36,storage_conditions:"Cool dark dry.",fermentation:{type:"solid",temp:"25–30°C",ph:"6.5–7.5",duration:"7–14 days",medium:"Glucose + mineral salts"},drying_method:"sun_dry",carrier:"Talc", propagation_category:"ready_to_use",activation_method:"Dilute in water. Apply to soil or as seed treatment.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"actinomycete", viability_rate:"≥80%",shelf_life_temps:{c4:"28 months",c25:"18 months",c35:"9 months",c45:"3 months"}, storage_temp:"<25°C", colonisation:"medium", avoid_with:[], oxygen:"aerobic", source:"soil", repro_speed:"slow", pesticide_compat:"caution", notes:"Registered commercial product (Actinovate). Simply dilute and apply. Candicidin production is constitutive — no special activation. · Enhances mycorrhizal colonisation — use as companion with AMF inoculants.",
-    strains:[{id:"WYEC 108",product:"Actinovate AG",company:"Natural Industries/BASF",notes:"OMRI-listed; USDA registered; soil & foliar"},{id:"ATCC 25470",product:"—",company:"Type strain",notes:"Candicidin producer reference"}] },
+    shelf_life:{liquid:"N/A",powder:"12 months",freeze_dried:"N/A"},
+    shelf_life_opened:{liquid:"2 months",powder:"5 months"},shelf_life_diluted_hours:36,storage_conditions:"Cool dark dry.",fermentation:{type:"solid",temp:"25–30°C",ph:"6.5–7.5",duration:"7–14 days",medium:"Glucose + mineral salts"},drying_method:"sun_dry",carrier:"Talc", propagation_category:"ready_to_use",activation_method:"Dilute in water. Apply to soil or as seed treatment.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"actinomycete", viability_rate:"≥80%",shelf_life_temps:{c4:"12 months",c25:"12 months",c35:"N/A",c45:"N/A"}, storage_temp:"<25°C", colonisation:"medium", avoid_with:[], oxygen:"aerobic", source:"soil", repro_speed:"slow", pesticide_compat:"caution", notes:"Registered commercial product (Actinovate, EPA Reg. 524-641). Simply dilute and apply. Label shelf life is 12 months from manufacture. · In lab tests it increased Rhizobium nodulation on pea; no evidence that it helps mycorrhiza.",
+    safety_warning:"The Actinovate label (EPA Reg. 524-641) requires long sleeves, long pants, shoes and socks and a particulate respirator (N, R or P-95 or better) when mixing; repeated exposure to microbial products can cause allergy.",
+    strains:[{id:"WYEC 108",product:"Actinovate AG",company:"Natural Industries/BASF",notes:"OMRI-listed; USDA registered; soil & foliar"},{id:"ATCC 25470",product:"—",company:"Type strain",notes:"Type strain; S. lydicus makes natamycin and streptolydigin (candicidin comes from S. griseus)"}] },
 
   { id:33, name:"Streptomyces viridosporus", latin:"Streptomyces viridosporus", type:"Bacteria", genus:"Streptomyces", documentedCrops:["cassava","corn","guava","jackfruit","palm","pineapple","rubber","sugarcane","sweet potato"], taxonomy:{kingdom:"Bacteria",phylum:"Actinomycetota",class:"Actinomycetes",order:"Streptomycetales",family:"Streptomycetaceae",previously_known_as_phylum:"Actinobacteria"},
     functions:["antifungal","compost_activator"],
@@ -5110,7 +5114,7 @@ const MICROBES = [
     soil_survival_days:240, leaf_survival_hours:30,
     shelf_life:{liquid:"6 months",powder:"18 months",freeze_dried:"28 months"},
     shelf_life_opened:{liquid:"2 months",powder:"5 months"},shelf_life_diluted_hours:36,storage_conditions:"Cool dark dry. Lignocellulose substrate preferred.",fermentation:{type:"solid",temp:"28–32°C",ph:"6.5–7.5",duration:"7–14 days",medium:"Wheat straw / sawdust"},drying_method:"sun_dry",carrier:"Peat", propagation_category:"farm_propagate",activation_method:"Mix with compost or lignocellulose substrate.",propagation_method:"SSF on wheat straw or sawdust: same as S. griseus. Incubate 7–14 days at 28–32°C. Lignocellulose degrader — strongest activity on woody/fibrous substrates. Produces grey-white colonies.",propagation_difficulty:"moderate",propagation_gram_type:"actinomycete", viability_rate:"≥80%",shelf_life_temps:{c4:"28 months",c25:"18 months",c35:"9 months",c45:"3 months"}, propagation_notes:"S. viridosporus is the best Streptomyces for lignocellulose-rich compost activation. Farm SSF on rice straw, palm frond waste, or sawdust is very practical. The activated substrate directly serves as premium compost inoculant — no separate formulation needed.", storage_temp:"<25°C", colonisation:"medium", avoid_with:[], oxygen:"aerobic", source:"compost", repro_speed:"slow", pesticide_compat:"caution", notes:"Lignocellulose specialist. Can be propagated at farm level on straw or wood chip substrate similar to Trichoderma SSF. Result is colonised compost starter. · Lignocellulose degrader — key species in high-quality compost production.",
-    strains:[{id:"T7A",product:"—",company:"University of Georgia",notes:"Ligninolytic reference strain; peroxidase producer"},{id:"ATCC 31267",product:"—",company:"Type strain",notes:"Original deposit; lignocellulose reference"}] },
+    strains:[{id:"T7A (ATCC 39115)",product:"—",company:"University of Idaho (Crawford lab)",notes:"Ligninolytic reference strain; peroxidase producer"},{id:"ATCC 27479 (DSM 40243)",product:"—",company:"Type strain",notes:"Type strain"}] },
 
   // ── LACTOBACILLUS ──
   { id:34, name:"Lactobacillus plantarum", latin:"Lactobacillus plantarum", type:"Bacteria", genus:"Lactobacillus", documentedCrops:["banana","cassava","chili","corn","cucumber","durian","guava","jackfruit","lemongrass","lime","mango","okra","papaya","pineapple","rubber","soursop","sweet potato","tomato","vegetable","watermelon"], taxonomy:{kingdom:"Bacteria",phylum:"Bacillota",class:"Bacilli",order:"Lactobacillales",family:"Lactobacillaceae",previously_known_as_phylum:"Firmicutes"},
@@ -5121,7 +5125,8 @@ const MICROBES = [
     temp:{min:15,opt:30,max:40}, ph:{min:4.0,opt:5.5,max:7.0},
     soil_survival_days:30, leaf_survival_hours:24,
     shelf_life:{liquid:"12 months",powder:"18 months",freeze_dried:"24 months"},
-    shelf_life_opened:{liquid:"3 months",powder:"5 months"},shelf_life_diluted_hours:12,storage_conditions:"Refrigerate. Use with molasses for activation.",fermentation:{type:"liquid",temp:"30–37°C",ph:"4.5–6.0",duration:"24–72 hrs",medium:"De Man Rogosa Sharpe (MRS)"},drying_method:"freeze_dry",carrier:"Molasses / skimmed milk", propagation_category:"farm_propagate",activation_method:"Collect rice wash water (first wash). Leave covered 3–5 days at room temp until fermented.",propagation_method:"Full LAB Serum method: fermented rice water (1 part) + fresh milk (10 parts) → 3–5 days → collect yellow serum. Store in fridge. Use at 1:1000 dilution. Replenish by repeating process.",propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥85% freeze-dried",shelf_life_temps:{c4:"24 months",c25:"12 months",c35:"4 months",c45:"1 month"}, storage_temp:"<4°C", colonisation:"fast", avoid_with:["copper fungicides","broad-spectrum fungicides","synthetic fertilisers"], oxygen:"facultative", source:"compost", repro_speed:"fast", pesticide_compat:"avoid", notes:"Most farm-propagatable microbe in the app. Rice wash + milk is all you need. 5mL LAB serum can inoculate 50L production. Core of JADAM and Korean Natural Farming systems. Cost: near zero. · Used in JADAM/Korean Natural Farming (LAB serum). Apply diluted 1:1000.",
+    shelf_life_opened:{liquid:"3 months",powder:"5 months"},shelf_life_diluted_hours:12,storage_conditions:"Refrigerate. Use with molasses for activation.",fermentation:{type:"liquid",temp:"30–37°C",ph:"4.5–6.0",duration:"24–72 hrs",medium:"De Man Rogosa Sharpe (MRS)"},drying_method:"freeze_dry",carrier:"Molasses / skimmed milk", propagation_category:"farm_propagate",activation_method:"Collect rice wash water (first wash). Leave covered 3–5 days at room temp until fermented.",propagation_method:"LAB serum method: fermented rice water (1 part) + fresh milk (10 parts) → 3–5 days → collect yellow serum; store in fridge; use at 1:1000. Caution: this makes an uncontrolled mixed culture, not a pure L. plantarum culture (University of Hawai'i 2023).",propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥85% freeze-dried",shelf_life_temps:{c4:"24 months",c25:"12 months",c35:"4 months",c45:"1 month"}, storage_temp:"<4°C", colonisation:"fast", avoid_with:["copper fungicides","broad-spectrum fungicides","synthetic fertilisers"], oxygen:"facultative", source:"compost", repro_speed:"fast", pesticide_compat:"avoid", notes:"Pure L. plantarum is a safe food and silage microbe. Home-made 'LAB serum' (rice wash + milk) is a different thing: a University of Hawai'i study (2023) found no Lactobacillus in it, but did find opportunistic pathogens. Use a known starter culture where you can. · Used in JADAM/Korean Natural Farming (LAB serum). Apply diluted 1:1000.",
+    safety_warning:"Home-made 'LAB serum' (rice-wash water plus milk) is an uncontrolled mixed culture. A University of Hawai'i study (2023) found no Lactobacillus in it, but did find opportunistic pathogens such as Acinetobacter baumannii and Bacillus cereus. Use a known starter culture, keep it off food crops eaten raw, and wash your hands.",
     strains:[{id:"WCFS1",product:"—",company:"NIZO Netherlands type strain",notes:"Complete genome sequenced; most studied"},{id:"299v",product:"ProViva",company:"Probi AB",notes:"Anti-pathogen volatile producer"},{id:"EM-Lp1",product:"EM-1",company:"EMRO Japan",notes:"Component strain in commercial EM technology"}] },
 
   { id:35, name:"Lactobacillus acidophilus", latin:"Lactobacillus acidophilus", type:"Bacteria", genus:"Lactobacillus", documentedCrops:["banana","cassava","chili","corn","cucumber","durian","guava","jackfruit","lemongrass","lime","mango","okra","papaya","pineapple","rubber","soursop","sweet potato","tomato","vegetable","watermelon"], taxonomy:{kingdom:"Bacteria",phylum:"Bacillota",class:"Bacilli",order:"Lactobacillales",family:"Lactobacillaceae",previously_known_as_phylum:"Firmicutes"},
@@ -5132,7 +5137,8 @@ const MICROBES = [
     temp:{min:20,opt:37,max:43}, ph:{min:4.0,opt:5.5,max:7.0},
     soil_survival_days:20, leaf_survival_hours:18,
     shelf_life:{liquid:"8 months",powder:"14 months",freeze_dried:"20 months"},
-    shelf_life_opened:{liquid:"3 months",powder:"5 months"},shelf_life_diluted_hours:12,storage_conditions:"Refrigerate. Use with molasses for activation.",fermentation:{type:"liquid",temp:"35–40°C",ph:"4.5–6.0",duration:"24–72 hrs",medium:"MRS broth"},drying_method:"freeze_dry",carrier:"Molasses / skimmed milk", propagation_category:"farm_propagate",activation_method:"Same protocol as L. plantarum (both present in rice wash + milk ferment).",propagation_method:"Same LAB serum method. Both species produced simultaneously.",propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥85% freeze-dried",shelf_life_temps:{c4:"20 months",c25:"10 months",c35:"3 months",c45:"1 month"}, storage_temp:"<4°C", colonisation:"medium", avoid_with:["copper fungicides","broad-spectrum fungicides"], oxygen:"facultative", source:"compost", repro_speed:"fast", pesticide_compat:"avoid", notes:"Often co-produced with L. plantarum in same LAB serum preparation. No need to separate. · EM-technology component. Combine with molasses for fermentation.",
+    shelf_life_opened:{liquid:"3 months",powder:"5 months"},shelf_life_diluted_hours:12,storage_conditions:"Refrigerate. Use with molasses for activation.",fermentation:{type:"liquid",temp:"35–40°C",ph:"4.5–6.0",duration:"24–72 hrs",medium:"MRS broth"},drying_method:"freeze_dry",carrier:"Molasses / skimmed milk", propagation_category:"farm_propagate",activation_method:"Use a commercial dairy or probiotic starter culture.",propagation_method:"Not reliably produced by rice-wash + milk LAB serum (University of Hawai'i 2023 found no Lactobacillus in it). Use a commercial dairy or probiotic starter.",propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥85% freeze-dried",shelf_life_temps:{c4:"20 months",c25:"10 months",c35:"3 months",c45:"1 month"}, storage_temp:"<4°C", colonisation:"medium", avoid_with:["copper fungicides","broad-spectrum fungicides"], oxygen:"facultative", source:"compost", repro_speed:"fast", pesticide_compat:"avoid", notes:"L. acidophilus is a gut and dairy probiotic; no crop trials with it were found, and it is unlikely to grow in rice-wash LAB serum (it needs warmth and low oxygen). · Use a dairy or probiotic starter if you want this species.",
+    safety_warning:"Home-made 'LAB serum' (rice-wash water plus milk) is an uncontrolled mixed culture. A University of Hawai'i study (2023) found no Lactobacillus in it, but did find opportunistic pathogens such as Acinetobacter baumannii and Bacillus cereus. Use a known starter culture, keep it off food crops eaten raw, and wash your hands.",
     strains:[{id:"NCFM",product:"Howaru Dophilus",company:"DuPont/IFF",notes:"Most studied La strain; genome sequenced"},{id:"La-5",product:"Chr. Hansen cultures",company:"Chr. Hansen",notes:"Widely used in EM-technology ferments"}] },
 
   // ── PHOTOSYNTHETIC BACTERIA ──
@@ -5147,7 +5153,7 @@ const MICROBES = [
     shelf_life_opened:{liquid:"2 months",powder:"4 months"},shelf_life_diluted_hours:24,storage_conditions:"Refrigerate. Avoid direct sunlight.",fermentation:{type:"liquid",temp:"28–32°C",ph:"6.5–7.5",duration:"3–5 days",medium:"Yeast extract + malate"},drying_method:"none",carrier:"Molasses solution", propagation_category:"farm_propagate",activation_method:"Dilute commercial PSB 1:10 with molasses water (1% molasses). Place in clear bottles in indirect sunlight. Ready in 3–5 days when pink/purple.",propagation_method:"Multiply: take 100mL active culture + 1L molasses water (1%) + light. 3–5 days = 1L working culture. Multiply indefinitely. Apply at 1:100 (soil) or 1:500 (foliar).",propagation_difficulty:"easy",propagation_gram_type:"photosynthetic", viability_rate:"≥80%",shelf_life_temps:{c4:"12 months",c25:"8 months",c35:"3 months",c45:"1 month"}, storage_temp:"<4°C", colonisation:"medium", avoid_with:["copper fungicides","broad-spectrum fungicides"], oxygen:"facultative", source:"soil", repro_speed:"medium", pesticide_compat:"avoid", notes:"PSB culture is the easiest to propagate of the photosynthetic bacteria. Visible colour change (pale pink to deep purple) confirms active culture. Smells earthy = good. Rotten smell = contaminated. Malaysian farmers widely practice this. Cost of propagation: molasses only. · PSB (Purple non-sulphur) — dilute 1:100 for foliar, 1:20 for soil. Do not apply direct sunlight.",
     strains:[{id:"CGA009",product:"—",company:"ATCC BAA-98 type strain",notes:"Genome sequenced; metabolic versatility reference"},{id:"PS3",product:"PSB Agricultural",company:"Various Asian manufacturers",notes:"Common commercial PSB strain in SE Asia/Malaysia"}] },
 
-  { id:37, name:"Rhodobacter sphaeroides", latin:"Rhodobacter sphaeroides", type:"Bacteria", genus:"Rhodobacter", documentedCrops:["banana","chili","coconut","cucumber","durian","guava","jackfruit","lime","lychee","mango","mango","okra","papaya","passion fruit","pineapple","pomelo","rambutan"], taxonomy:{kingdom:"Bacteria",phylum:"Pseudomonadota",class:"Alphaproteobacteria",order:"Rhodobacterales",family:"Rhodobacteraceae",previously_known_as_phylum:"Proteobacteria"},
+  { id:37, name:"Rhodobacter sphaeroides", latin:"Rhodobacter sphaeroides", type:"Bacteria", genus:"Cereibacter", documentedCrops:["banana","chili","coconut","cucumber","durian","guava","jackfruit","lime","lychee","mango","mango","okra","papaya","passion fruit","pineapple","pomelo","rambutan"], taxonomy:{kingdom:"Bacteria",phylum:"Pseudomonadota",class:"Alphaproteobacteria",order:"Rhodobacterales",family:"Rhodobacteraceae",previously_known_as_phylum:"Proteobacteria"},
     functions:["photosynthetic","pgpr","nitrogen_fixation","phytohormone"],
     benefits:["Hydrogen production","N fixation","5-ALA & CoQ10","Photobioreactor cultivation"],
     application:["Soil drench","Fertigation"],
@@ -5167,8 +5173,9 @@ const MICROBES = [
     temp:{min:15,opt:25,max:32}, ph:{min:5.0,opt:6.5,max:8.0},
     soil_survival_days:60, leaf_survival_hours:72,
     shelf_life:{liquid:"4 months",powder:"12 months",freeze_dried:"24 months"},
-    shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:24,storage_conditions:"Refrigerate. UV sensitive — store in dark.",fermentation:{type:"liquid",temp:"25–28°C",ph:"5.5–6.5",duration:"7–10 days",medium:"Potato dextrose broth"},drying_method:"spray_dry",carrier:"Talc / silica", propagation_category:"farm_propagate",activation_method:"Dilute in water with small amount of vegetable oil (1mL/L) as sticker. Apply in evening.",propagation_method:"SSF on cooked rice or PDA-rice substrate: inoculate with commercial Beauveria at 1% w/w onto cooled cooked rice or rice bran, incubate 7–10 days at 25–28°C in shade. White fluffy mycelium → cream/white powdery conidia = ready. Shade-dry carefully. Risk: contamination high without sterile technique. Quality difficult to verify at farm level without microscope.",propagation_difficulty:"hard",propagation_gram_type:"fungi", viability_rate:"≥75% conidia germination",shelf_life_temps:{c4:"18 months",c25:"12 months",c35:"5 months",c45:"1 month"}, propagation_notes:"Beauveria farm SSF is possible but harder than Trichoderma — requires stricter hygiene and cooler temperatures. Conidia are invisible — cannot confirm viable count without lab. Main risk: contamination with Trichoderma or Aspergillus which outcompete Beauveria. Recommend buying fresh commercial product for critical applications; farm SSF for backup supply only.", storage_temp:"<4°C", colonisation:"medium", avoid_with:["broad-spectrum fungicides","copper fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"medium", pesticide_compat:"caution", notes:"Commercial conidia suspension: dilute and apply immediately. Oil improves adhesion to insect cuticle. Farm propagation possible on PDA rice medium but contamination risk high. Better to buy fresh commercial product. · Apply in evening — UV destroys conidia. Effective against soil pests when drenched.",
-    strains:[{id:"ATCC 74040 / GHA",product:"BotaniGard ES",company:"Laverlam International",notes:"Most widely registered; whitefly + thrips; OMRI"},{id:"Bba 5653",product:"Ostrinil",company:"Biocontrol Technologies",notes:"European corn borer specific"},{id:"HF23",product:"Mycotrol",company:"Certis USA",notes:"Soil insect specialist strain"}] },
+    shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:8,storage_conditions:"Refrigerate. UV sensitive — store in dark.",fermentation:{type:"liquid",temp:"25–28°C",ph:"5.5–6.5",duration:"7–10 days",medium:"Potato dextrose broth"},drying_method:"spray_dry",carrier:"Talc / silica", propagation_category:"farm_propagate",activation_method:"Dilute in water with small amount of vegetable oil (1mL/L) as sticker. Apply in evening.",propagation_method:"SSF on cooked rice or PDA-rice substrate: inoculate with commercial Beauveria at 1% w/w onto cooled cooked rice or rice bran, incubate 7–10 days at 25–28°C in shade. White fluffy mycelium → cream/white powdery conidia = ready. Shade-dry carefully. Risk: contamination high without sterile technique. Quality difficult to verify at farm level without microscope.",propagation_difficulty:"hard",propagation_gram_type:"fungi", viability_rate:"≥75% conidia germination",shelf_life_temps:{c4:"18 months",c25:"12 months",c35:"5 months",c45:"1 month"}, propagation_notes:"Beauveria farm SSF is possible but harder than Trichoderma — requires stricter hygiene and cooler temperatures. Conidia are invisible — cannot confirm viable count without lab. Main risk: contamination with Trichoderma or Aspergillus which outcompete Beauveria. Recommend buying fresh commercial product for critical applications; farm SSF for backup supply only.", storage_temp:"4–29°C", colonisation:"medium", avoid_with:["broad-spectrum fungicides","copper fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"medium", pesticide_compat:"caution", notes:"Commercial conidia suspension: dilute and apply immediately. Oil improves adhesion to insect cuticle. Farm propagation possible on PDA rice medium but contamination risk high. Better to buy fresh commercial product. · Apply in evening — UV destroys conidia. Effective against soil pests when drenched.",
+    safety_warning:"Possible allergen (TRBA 460: risk group 1, marked A). Rare eye infections and infections in people with weak immunity are reported. The EPA label requires gloves, long sleeves and a particulate respirator for mixers and applicators. It may harm honey bees: do not spray where bees are foraging, and keep it out of water.",
+    strains:[{id:"GHA",product:"BotaniGard ES / Mycotrol",company:"Certis USA (formerly Laverlam)",notes:"Most widely registered; whitefly + thrips; OMRI. ATCC 74040 is a different strain (Naturalis)"},{id:"Bba 5653",product:"Ostrinil",company:"Biocontrol Technologies",notes:"European corn borer specific"},{id:"HF23",product:"balEnce",company:"—",notes:"Fly bait for poultry houses; not Mycotrol"}] },
 
   { id:39, name:"Metarhizium anisopliae",documentedCrops:["coconut","corn","maize","mango","palm","sugarcane","turf"], latin:"Metarhizium anisopliae", type:"Fungi", genus:"Metarhizium",
     taxonomy:{kingdom:"Fungi",phylum:"Ascomycota",order:"Hypocreales",family:"Clavicipitaceae"}, functions:["insect_control","biocontrol"],
@@ -5179,7 +5186,8 @@ const MICROBES = [
     soil_survival_days:90, leaf_survival_hours:24,
     shelf_life:{liquid:"4 months",powder:"12 months",freeze_dried:"24 months"},
     shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:24,storage_conditions:"Refrigerate. UV sensitive — store in dark.",fermentation:{type:"liquid",temp:"25–28°C",ph:"5.5–6.5",duration:"7–10 days",medium:"Potato dextrose broth"},drying_method:"spray_dry",carrier:"Talc / silica", propagation_category:"farm_propagate",activation_method:"Dilute in water. Add oil (1mL/L). Soil drench or granule incorporation.",propagation_method:"SSF on rice bran or millet: same protocol as Beauveria but incubate at slightly higher temp (28–32°C). Produces olive-green conidia (different from white Beauveria). 7–10 days. Shade-dry carefully.",propagation_difficulty:"hard",propagation_gram_type:"fungi", viability_rate:"≥75% conidia germination",shelf_life_temps:{c4:"18 months",c25:"12 months",c35:"5 months",c45:"1 month"}, propagation_notes:"Metarhizium SSF is feasible at farm level but same contamination risk as Beauveria. The olive-green colour distinguishes it from Trichoderma (bright green) and Aspergillus (black). Grows faster than Beauveria. Best used for soil insect pests — apply as soil drench or granule.", storage_temp:"<4°C", colonisation:"medium", avoid_with:["broad-spectrum fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"medium", pesticide_compat:"caution", notes:"Soil-applied entomopathogen. No activation needed — conidia infect on contact with soil insects. Apply as drench around root zone. · Primary agent for soil-borne insects. Best for termite management in orchards.",
-    strains:[{id:"F52 (ESF1)",product:"Met52/BIO1020",company:"Novozymes/Bayer",notes:"Best-documented commercial strain; soil insects"},{id:"ARSEF 2575",product:"—",company:"USDA-ARS",notes:"Chafer grub specialist; reference strain"},{id:"V275",product:"Green Muscle",company:"CABI Bioscience",notes:"Locust biocontrol — arid environments"}] },
+    safety_warning:"Possible allergen (TRBA 460: risk group 1, marked A). A few infections are reported, mainly in people with weak immunity. Wear gloves, eye protection and a dust mask when handling spore powder, and keep it out of ponds and streams.",
+    strains:[{id:"F52 (= V275)",product:"Met52 / Lalguard M52",company:"Novozymes / Lallemand",notes:"Now classified as Metarhizium brunneum; soil insects"},{id:"ARSEF 2575",product:"—",company:"USDA-ARS",notes:"Chafer grub specialist; reference strain"},{id:"IMI 330189",product:"Green Muscle",company:"CABI / Africa",notes:"This locust product is Metarhizium acridum, not M. anisopliae"}] },
 
   { id:83, name:"Lecanicillium lecanii",documentedCrops:["chili","cucumber","okra","ornamental","tomato","vegetable"], latin:"Lecanicillium lecanii", type:"Fungi", genus:"Lecanicillium",
     taxonomy:{kingdom:"Fungi",phylum:"Ascomycota",order:"Hypocreales",family:"Cordycipitaceae",previously_known_as:"Verticillium lecanii",current_synonym:"Akanthomyces lecanii — 2017 molecular revision (Kepler et al.) places the type species here; the genus realignment remains actively debated in mycology and 'Lecanicillium' is still the most widely used name in agricultural literature and product labels."}, functions:["insect_control","biocontrol"],
@@ -5192,15 +5200,16 @@ const MICROBES = [
     shelf_life_opened:{liquid:"2 weeks",powder:"2 months"},shelf_life_diluted_hours:12,storage_conditions:"Refrigerate. Highly UV- and dry-air sensitive — store dark, apply only in high-humidity windows.",fermentation:{type:"solid",temp:"25°C",ph:"6.0",duration:"12 days",medium:"Steamed polished rice (28.5% moisture), 75% ambient RH, KNO₃ supplement improves yield"},drying_method:"spray_dry",carrier:"Talc", propagation_category:"farm_propagate",activation_method:"Dilute in water. Apply only when foliage will stay wet/humid for several hours after spraying — dry conditions kill conidia before infection occurs.",propagation_method:"SSF on steamed polished rice following the same general principle as Beauveria/Metarhizium, but L. lecanii is markedly more humidity-demanding at every stage — both production and field efficacy collapse below roughly 75% RH. Farm-level production is harder to get right than the other Hypocreales entomopathogens; quality control is difficult without lab verification.",propagation_difficulty:"hard",propagation_gram_type:"fungi", viability_rate:"≥70% conidia germination (lab-grade product)",shelf_life_temps:{c4:"12 months",c25:"6 months",c35:"2 months",c45:"<1 month"}, propagation_notes:"This is the most humidity-sensitive of AMIS's entomopathogenic fungi. Malaysia's ambient humidity generally favours it outdoors, but greenhouse/dry-season use needs misting to sustain infection. Best reserved for shaded, humid microclimates or evening application.", storage_temp:"<4°C", colonisation:"low", avoid_with:["broad-spectrum fungicides","copper fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"medium", pesticide_compat:"caution", notes:"Targets soft-bodied sap-suckers (aphid, whitefly, thrips, scale, mealybug) that Bt cannot touch — fills the gap in a layered programme. Requires sustained high humidity (≥75% RH) for conidia to germinate and infect; this is the single biggest reason field trials under-perform lab results. Apply in late afternoon/evening so leaves stay wet overnight. · Taxonomy note: products and most farmer-facing literature still use 'Lecanicillium' or the older 'Verticillium lecanii' — current scientific consensus on the Akanthomyces realignment is unsettled, so AMIS keeps the familiar name as primary.",
     strains:[{id:"KV01",product:"Mycotal/Vertalec (historic Koppert/Arysta listing)",company:"Koppert Biological Systems",notes:"Most-cited registered strain for L. lecanii specifically; note Koppert's current Mycotal/Vertalec branding is attributed to the related species L. muscarium (Ve6) and L. longisporum respectively — check current label species before buying"},{id:"NCIM 1312",product:"Various Indian WP formulations (Biosar, Biovert, Kavach Verticillium, and others)",company:"Multiple Indian biopesticide manufacturers",notes:"Common reference strain in South/Southeast Asian commercial products"},{id:"41185",product:"Research strain — high-yield SSF",company:"Korea Bio Co. (academic)",notes:"Source of the published solid-state fermentation protocol used for this card's production parameters; effective at lower spore counts (10⁷/mL) than typical Lecanicillium strains (10⁸/mL)"}] },
 
-  { id:40, name:"Isaria fumosorosea", latin:"Isaria fumosorosea", type:"Fungi", genus:"Isaria", documentedCrops:["banana","chili","coconut","cucumber","durian","guava","jackfruit","lime","mango","okra","papaya","pineapple","soursop","tomato","vegetable"],
+  { id:40, name:"Isaria fumosorosea", latin:"Isaria fumosorosea", type:"Fungi", genus:"Cordyceps", documentedCrops:["banana","chili","coconut","cucumber","durian","guava","jackfruit","lime","mango","okra","papaya","pineapple","soursop","tomato","vegetable"],
     taxonomy:{kingdom:"Fungi",phylum:"Ascomycota",order:"Hypocreales",family:"Cordycipitaceae",current_synonym:"Cordyceps fumosorosea"}, functions:["insect_control","biocontrol"],
-    benefits:["Whitefly larva infection","Aphid suppression","Semi-resistant to UV"],
+    benefits:["Whitefly larva infection", "Aphid suppression", "Needs high humidity to infect"],
     application:["Foliar spray"],
     uv_resistance:"medium", heat_resistance:"low", drought_resistance:"low", salt_resistance:"low",
     temp:{min:15,opt:25,max:30}, ph:{min:5.0,opt:6.5,max:7.5},
     soil_survival_days:20, leaf_survival_hours:48,
     shelf_life:{liquid:"3 months",powder:"10 months",freeze_dried:"18 months"},
-    shelf_life_opened:{liquid:"1 month",powder:"2 months"},shelf_life_diluted_hours:24,storage_conditions:"Refrigerate. UV sensitive.",fermentation:{type:"liquid",temp:"22–25°C",ph:"5.5–6.5",duration:"7–10 days",medium:"Potato dextrose broth"},drying_method:"spray_dry",carrier:"Talc", propagation_category:"ready_to_use",activation_method:"Dilute in water. Apply immediately. More UV-tolerant than Beauveria.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"fungi", viability_rate:"≥75% conidia germination",shelf_life_temps:{c4:"14 months",c25:"10 months",c35:"4 months",c45:"1 month"}, storage_temp:"<4°C", colonisation:"medium", avoid_with:["broad-spectrum fungicides","copper fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"medium", pesticide_compat:"caution", notes:"Better UV tolerance — can apply during daytime unlike Beauveria. Simply dilute and spray. · Better UV tolerance than Beauveria. Preferred for daytime spray regimes.",
+    shelf_life_opened:{liquid:"30 days",powder:"30 days"},shelf_life_diluted_hours:24,storage_conditions:"Refrigerate. UV sensitive.",fermentation:{type:"liquid",temp:"22–25°C",ph:"5.5–6.5",duration:"7–10 days",medium:"Potato dextrose broth"},drying_method:"spray_dry",carrier:"Talc", propagation_category:"ready_to_use",activation_method:"Dilute in water. Apply immediately, preferably in the evening or when humidity is high.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"fungi", viability_rate:"≥75% conidia germination",shelf_life_temps:{c4:"14 months",c25:"10 months",c35:"4 months",c45:"1 month"}, storage_temp:"<4°C", colonisation:"medium", avoid_with:["broad-spectrum fungicides","copper fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"medium", pesticide_compat:"caution", notes:"Now named Cordyceps fumosorosea. The PFR-97 label stresses high humidity (80% or more for 8–10 hours) for infection; there is no source for better UV tolerance than Beauveria. Use within 30 days of opening. · Spray in the evening or when humidity is high.",
+    safety_warning:"The EPA label warns that repeated exposure can cause allergy: wear waterproof gloves, long sleeves and a particulate respirator when mixing and spraying. Outdoors, do not spray while bees are foraging, and keep it out of water.",
     strains:[{id:"Apopka 97",product:"PFR-97/PreFeRal",company:"Certis/Biobest",notes:"EU & US registered; whitefly & thrips specialist"},{id:"ARSEF 3581",product:"—",company:"USDA-ARS",notes:"Reference strain for aphid biocontrol studies"}] },
 
   // ── ADDITIONAL PGPR & BIOCONTROL ──
@@ -5208,39 +5217,39 @@ const MICROBES = [
     functions:["biocontrol","phosphate","pgpr"],
     benefits:["Prodigiosin antibiotic","Chitinase production","N fixation","Red pigment marker"],
     application:["Soil drench","Seed coating"],
-    safety_warning:"Not recommended for leafy vegetables eaten raw. Best for soil/root crops, plantation crops, and oil palm.",
+    safety_warning:"Opportunistic human pathogen (risk group 2, DSMZ). It causes bloodstream, lung, urinary and wound infections and repeated outbreaks in newborn intensive care units, often with antibiotic resistance. No registered farm product was found. Do not culture or multiply it on the farm. Keep it away from babies, hospital patients and anyone with weak immunity. Not for food crops eaten raw, and not near cucurbits (related Serratia cause yellow vine disease).",
     uv_resistance:"medium", heat_resistance:"medium", drought_resistance:"medium", salt_resistance:"medium",
     temp:{min:10,opt:30,max:40}, ph:{min:5.0,opt:7.0,max:8.5},
     soil_survival_days:80, leaf_survival_hours:36,
     shelf_life:{liquid:"6 months",powder:"14 months",freeze_dried:"20 months"},
-    shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:18,storage_conditions:"Refrigerate. Biosafety caution.",fermentation:{type:"liquid",temp:"28–35°C",ph:"6.5–7.5",duration:"18–24 hrs",medium:"Nutrient broth"},drying_method:"none",carrier:"Peat", propagation_category:"needs_activation",activation_method:"Dilute liquid in water. Apply to soil. Red pigment is visible and confirms activity.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"negative", viability_rate:"≥75%",shelf_life_temps:{c4:"14 months",c25:"10 months",c35:"4 months",c45:"1 month"}, propagation_notes:"Red pigmentation of culture confirms prodigiosin production — antifungal activity. Soil application only. Do not use near food crops. BSL-2 caution.", storage_temp:"<4°C", colonisation:"medium", avoid_with:["copper fungicides"], oxygen:"facultative", source:"soil", repro_speed:"fast", pesticide_compat:"caution", notes:"Red-pigmented — visible colour confirms activity. Soil application only. · Red-pigmented colonies. Avoid on immunocompromised hosts. Soil-only recommended.",
-    strains:[{id:"ATCC 13880",product:"—",company:"Type strain",notes:"Non-pathogenic; prodigiosin reference strain"},{id:"RS-5",product:"—",company:"Research isolate",notes:"Strong biocontrol vs Fusarium"}] },
+    shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:18,storage_conditions:"Refrigerate. Biosafety caution.",fermentation:{type:"liquid",temp:"28–35°C",ph:"6.5–7.5",duration:"18–24 hrs",medium:"Nutrient broth"},drying_method:"none",carrier:"Peat", propagation_category:"needs_activation",activation_method:"Dilute liquid in water. Apply to soil. Red pigment is visible and confirms activity.",propagation_method:null,propagation_difficulty:"impossible",propagation_gram_type:"negative", viability_rate:"≥75%",shelf_life_temps:{c4:"14 months",c25:"10 months",c35:"4 months",c45:"1 month"}, propagation_notes:"Red pigmentation of culture confirms prodigiosin production — antifungal activity. Soil application only. Do not use near food crops. BSL-2 caution.", storage_temp:"<4°C", colonisation:"medium", avoid_with:["copper fungicides"], oxygen:"facultative", source:"soil", repro_speed:"fast", pesticide_compat:"caution", notes:"Red-pigmented — visible colour confirms activity. Soil application only. · Red-pigmented colonies. Avoid on immunocompromised hosts. Soil-only recommended.",
+    strains:[{id:"ATCC 13880",product:"—",company:"Type strain",notes:"Type strain (from pond water); risk group 2, not non-pathogenic"},{id:"RS-5",product:"—",company:"Research isolate",notes:"Strong biocontrol vs Fusarium"}] },
 
   { id:42, name:"Burkholderia cepacia", latin:"Burkholderia cepacia", type:"Bacteria", genus:"Burkholderia", documentedCrops:["cassava","corn","durian","guava","jackfruit","palm","pineapple","rubber","soursop","sugarcane","sweet potato"], taxonomy:{kingdom:"Bacteria",phylum:"Pseudomonadota",class:"Betaproteobacteria",order:"Burkholderiales",family:"Burkholderiaceae",previously_known_as_phylum:"Proteobacteria"},
     functions:["antifungal","nitrogen_fixation","phosphate","pgpr","potassium"],
     benefits:["Pyrrolnitrin production","P solubilisation","Rhizosphere competitiveness","Nitrogen fixation"],
     application:["Soil drench","Seed treatment"],
-    safety_warning:"Not recommended for vegetable crops. Best for plantation crops, oil palm, sugarcane, and soil remediation.",
+    safety_warning:"Do not use on farms. Burkholderia cepacia (a species complex) is a risk group 2 human pathogen (DSMZ), especially dangerous for people with cystic fibrosis (it can cause fatal 'cepacia syndrome') and others with weak immunity; it resists many antibiotics and spreads between patients. The US EPA cancelled all its biopesticide products in 2002–2003 and now requires notice before any new use. Do not culture, brew or buy products containing it; use Bacillus-based products instead.",
     uv_resistance:"medium", heat_resistance:"medium", drought_resistance:"medium", salt_resistance:"medium",
     temp:{min:15,opt:30,max:40}, ph:{min:5.0,opt:7.0,max:8.0},
     soil_survival_days:120, leaf_survival_hours:36,
     shelf_life:{liquid:"6 months",powder:"14 months",freeze_dried:"22 months"},
-    shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:18,storage_conditions:"Refrigerate. BSL-2 caution.",fermentation:{type:"liquid",temp:"28–35°C",ph:"6.5–7.5",duration:"24–48 hrs",medium:"Nutrient broth"},drying_method:"none",carrier:"Peat", propagation_category:"needs_activation",activation_method:"Dilute in water. Apply to soil. BSL-2 precautions strictly.",propagation_method:null,propagation_difficulty:"moderate",propagation_gram_type:"negative", viability_rate:"≥75%",shelf_life_temps:{c4:"14 months",c25:"10 months",c35:"4 months",c45:"1 month"}, propagation_notes:"BSL-2 organism. Professional use only. Never apply to food crops or near humans/animals. Powerful biocontrol but risk outweighs benefit for smallholders. Use Bacillus-based alternatives instead.", storage_temp:"<4°C", colonisation:"strong", avoid_with:["copper fungicides"], oxygen:"aerobic", source:"rhizosphere", repro_speed:"fast", pesticide_compat:"caution", notes:"Powerful biocontrol but BSL-2 caution. Professional use only. Do not attempt propagation. · Biosafety Level 2 — avoid near cystic fibrosis patients. Powerful biocontrol agent.",
+    shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:18,storage_conditions:"Refrigerate. BSL-2 caution.",fermentation:{type:"liquid",temp:"28–35°C",ph:"6.5–7.5",duration:"24–48 hrs",medium:"Nutrient broth"},drying_method:"none",carrier:"Peat", propagation_category:"needs_activation",activation_method:"Dilute in water. Apply to soil. BSL-2 precautions strictly.",propagation_method:null,propagation_difficulty:"impossible",propagation_gram_type:"negative", viability_rate:"≥75%",shelf_life_temps:{c4:"14 months",c25:"10 months",c35:"4 months",c45:"1 month"}, propagation_notes:"BSL-2 organism. Professional use only. Never apply to food crops or near humans/animals. Powerful biocontrol but risk outweighs benefit for smallholders. Use Bacillus-based alternatives instead.", storage_temp:"<4°C", colonisation:"strong", avoid_with:["copper fungicides"], oxygen:"aerobic", source:"rhizosphere", repro_speed:"fast", pesticide_compat:"caution", notes:"Powerful biocontrol but BSL-2 caution. Professional use only. Do not attempt propagation. · Biosafety Level 2 — avoid near cystic fibrosis patients. Powerful biocontrol agent.",
     strains:[{id:"2.4.2.2",product:"Deny/Blue Circle",company:"Helena Chemical",notes:"Former US registration; withdrawn"},{id:"ATCC 25416",product:"—",company:"Type strain",notes:"Reference; NOT for use near CF patients"}] },
 
   { id:43, name:"Enterobacter cloacae", latin:"Enterobacter cloacae", type:"Bacteria", genus:"Enterobacter", taxonomy:{kingdom:"Bacteria",phylum:"Pseudomonadota",class:"Gammaproteobacteria",order:"Enterobacterales",family:"Enterobacteriaceae",previously_known_as_phylum:"Proteobacteria"},
     functions:["pgpr","nitrogen_fixation","phosphate","phytohormone","potassium"],
     benefits:["N fixation","Siderophore production","Gibberellin synthesis","P mineralisation"],
     application:["Seed treatment","Soil drench"],
-    safety_warning:"Soil application only — Not for foliar spray. Best for root crops, plantation crops, and field crops.",
+    safety_warning:"Opportunistic human pathogen (risk group 2, DSMZ/TRBA). It infects hospital patients, babies and people with weak immunity, and is often resistant to antibiotics. Do not culture or multiply it on the farm and do not use unregistered products. If you handle it, wear gloves, cover cuts and wash your hands. Not for food crops eaten raw.",
     uv_resistance:"low", heat_resistance:"medium", drought_resistance:"medium", salt_resistance:"medium",
     temp:{min:15,opt:30,max:40}, ph:{min:5.0,opt:7.0,max:8.5},
     soil_survival_days:70, leaf_survival_hours:30,
     shelf_life:{liquid:"4 months",powder:"10 months",freeze_dried:"18 months"},
-    shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:18,storage_conditions:"Refrigerate. Avoid direct sun.",fermentation:{type:"liquid",temp:"28–35°C",ph:"6.5–7.5",duration:"18–24 hrs",medium:"Nutrient broth"},drying_method:"none",carrier:"Peat", propagation_category:"needs_activation",activation_method:"Dilute liquid in water. Apply to soil or seed.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"negative", viability_rate:"≥80%",shelf_life_temps:{c4:"14 months",c25:"10 months",c35:"4 months",c45:"1 month"}, propagation_notes:"Fast coloniser. Gibberellin production active in commercial product. Simple dilution sufficient. Apply to moist soil for best results.", storage_temp:"<4°C", colonisation:"strong", avoid_with:["copper fungicides"], oxygen:"facultative", source:"rhizosphere", repro_speed:"fast", pesticide_compat:"caution", notes:"Fast coloniser. Gibberellin production active in commercial product. Simple dilution sufficient. · Fast coloniser. Broad crop compatibility. Avoid human exposure.",
+    shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:18,storage_conditions:"Refrigerate. Avoid direct sun.",fermentation:{type:"liquid",temp:"28–35°C",ph:"6.5–7.5",duration:"18–24 hrs",medium:"Nutrient broth"},drying_method:"none",carrier:"Peat", propagation_category:"needs_activation",activation_method:"Dilute liquid in water. Apply to soil or seed.",propagation_method:null,propagation_difficulty:"impossible",propagation_gram_type:"negative", viability_rate:"≥80%",shelf_life_temps:{c4:"14 months",c25:"10 months",c35:"4 months",c45:"1 month"}, propagation_notes:"Fast coloniser. Gibberellin production active in commercial product. Simple dilution sufficient. Apply to moist soil for best results.", storage_temp:"<4°C", colonisation:"strong", avoid_with:["copper fungicides"], oxygen:"facultative", source:"rhizosphere", repro_speed:"fast", pesticide_compat:"caution", notes:"Fast coloniser. Gibberellin production active in commercial product. Simple dilution sufficient. · Fast coloniser. Broad crop compatibility. Avoid human exposure.",
     strains:[{id:"NRRL B-30198",product:"—",company:"USDA-ARS",notes:"Gibberellin producer for seed germination"},{id:"SBP-8",product:"—",company:"Research isolate",notes:"Strong P-solubiliser in alkaline soils"}] },
 
-  { id:44, name:"Klebsiella variicola", latin:"Klebsiella variicola", type:"Bacteria", genus:"Klebsiella", documentedCrops:["cassava","corn","guava","jackfruit","maize","palm","pineapple","rubber","soursop","sugarcane","sweet potato"], taxonomy:{kingdom:"Bacteria",phylum:"Pseudomonadota",class:"Gammaproteobacteria",order:"Enterobacterales",family:"Enterobacteriaceae",previously_known_as_phylum:"Proteobacteria",previously_known_as:"Klebsiella pneumoniae (agricultural strains)",honest_note:"Agricultural strains historically labelled as K. pneumoniae were reclassified to K. variicola in 2004. The human-pathogen species K. pneumoniae is a different organism — not used in agriculture."},
+  { id:44, name:"Klebsiella variicola", latin:"Klebsiella variicola", type:"Bacteria", genus:"Klebsiella", documentedCrops:["cassava","corn","guava","jackfruit","maize","palm","pineapple","rubber","soursop","sugarcane","sweet potato"], taxonomy:{kingdom:"Bacteria",phylum:"Pseudomonadota",class:"Gammaproteobacteria",order:"Enterobacterales",family:"Enterobacteriaceae",previously_known_as_phylum:"Proteobacteria",previously_known_as:"Klebsiella pneumoniae (agricultural strains)",honest_note:"Agricultural strains historically labelled as K. pneumoniae were reclassified to K. variicola in 2004. K. variicola is itself an opportunistic human pathogen (risk group 2, DSMZ): it causes bloodstream infections, sometimes with higher mortality than K. pneumoniae."},
     functions:["nitrogen_fixation","pgpr"],
     benefits:["Endophytic N fixation","Fast growth","Maize & sugarcane compatibility"],
     application:["Seed treatment","Fertigation"],
@@ -5248,7 +5257,8 @@ const MICROBES = [
     temp:{min:20,opt:35,max:42}, ph:{min:5.0,opt:7.0,max:8.5},
     soil_survival_days:60, leaf_survival_hours:24,
     shelf_life:{liquid:"4 months",powder:"10 months",freeze_dried:"18 months"},
-    shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:18,storage_conditions:"Refrigerate. Use only agricultural strain.",fermentation:{type:"liquid",temp:"30–37°C",ph:"6.5–7.5",duration:"18–24 hrs",medium:"Nutrient broth"},drying_method:"none",carrier:"Peat", propagation_category:"needs_activation",activation_method:"Dilute liquid. Apply to seed or soil. Use K. variicola agricultural strain only.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"negative", viability_rate:"≥75%",shelf_life_temps:{c4:"12 months",c25:"8 months",c35:"3 months",c45:"1 month"}, propagation_notes:"Must use agricultural strain only — clinical K. pneumoniae strains are pathogenic. Simple dilution. Apply to moist soil.", storage_temp:"<4°C", colonisation:"medium", avoid_with:["copper fungicides"], oxygen:"facultative", source:"endophyte", repro_speed:"fast", pesticide_compat:"caution", notes:"Use K. variicola (agricultural strain) ONLY. Never clinical strain. Simple dilution. Apply to moist soil. · Use agricultural strain only (K. variicola). Not clinical K. pneumoniae.",
+    shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:18,storage_conditions:"Refrigerate. Use only agricultural strain.",fermentation:{type:"liquid",temp:"30–37°C",ph:"6.5–7.5",duration:"18–24 hrs",medium:"Nutrient broth"},drying_method:"none",carrier:"Peat", propagation_category:"needs_activation",activation_method:"Dilute liquid. Apply to seed or soil. Use K. variicola agricultural strain only.",propagation_method:null,propagation_difficulty:"impossible",propagation_gram_type:"negative", viability_rate:"≥75%",shelf_life_temps:{c4:"12 months",c25:"8 months",c35:"3 months",c45:"1 month"}, propagation_notes:"Must use agricultural strain only — clinical K. pneumoniae strains are pathogenic. Simple dilution. Apply to moist soil.", storage_temp:"<4°C", colonisation:"medium", avoid_with:["copper fungicides"], oxygen:"facultative", source:"endophyte", repro_speed:"fast", pesticide_compat:"caution", notes:"Use K. variicola (agricultural strain) ONLY. Never clinical strain. Simple dilution. Apply to moist soil. · Use agricultural strain only (K. variicola). Not clinical K. pneumoniae.",
+    safety_warning:"Opportunistic human pathogen in its own right, not a harmless farm-only relative of K. pneumoniae (risk group 2, DSMZ/TRBA). It infects hospital patients, babies and people with weak immunity, and is often resistant to antibiotics. Do not culture or multiply it on the farm and do not use unregistered products. If you handle it, wear gloves, cover cuts and wash your hands. Not for food crops eaten raw.",
     strains:[{id:"At-22",product:"—",company:"ATCC BAA-830 K. variicola type",notes:"Sugarcane endophyte; safe agricultural strain"},{id:"F2",product:"—",company:"Research isolate",notes:"Maize N-fixation isolate; EMBRAPA studies"}] },
 
   { id:45, name:"Frankia alni", latin:"Frankia alni", type:"Bacteria", genus:"Frankia", documentedCrops:["alder"],
@@ -5305,9 +5315,10 @@ const MICROBES = [
     soil_survival_days:365, leaf_survival_hours:48,
     shelf_life:{liquid:"6 months",powder:"18 months",freeze_dried:"24 months"},
     shelf_life_opened:{liquid:"2 months",powder:"4 months"},shelf_life_diluted_hours:24,storage_conditions:"Store in light. Photosynthetic — needs light to grow.",fermentation:{type:"solid",temp:"28–32°C",ph:"7.0–8.5",duration:"5–7 days",medium:"BG-11 medium (algal)"},drying_method:"sun_dry",carrier:"Paddy soil / dry cake", propagation_category:"farm_propagate",activation_method:"Broadcast BGA cake/inoculant on flooded paddy. Self-multiplies in sunlight.",propagation_method:"Full propagation: maintain 2–5cm water depth in paddy. BGA multiply exponentially in sunlight + warmth. Re-use field inoculum season to season. TNAU India recommends field-to-field transfer of surface algal bloom.",propagation_difficulty:"easy",propagation_gram_type:"photosynthetic", viability_rate:"≥75%",shelf_life_temps:{c4:"18 months",c25:"12 months",c35:"6 months",c45:"2 months"}, storage_temp:"room temp", colonisation:"medium", avoid_with:["copper fungicides","herbicides"], oxygen:"aerobic", source:"aquatic", repro_speed:"medium", pesticide_compat:"avoid", notes:"Self-propagating in flooded paddy — no intervention needed once established. Key: maintain water level and allow sunlight. Can transfer inoculum from established paddy to new field by splashing water or transplanting wet soil. Most cost-effective N-fixation method for paddy. · Primary N source for flooded rice. 20–30 kg N/acre under good sunlight.",
+    safety_warning:"Some cyanobacteria (including Dolichospermum, formerly planktonic Anabaena, and Nostoc) can make liver and nerve toxins. Use inoculum from a known supplier, do not let people or livestock drink water with thick blue-green scum, and wear gloves when handling wet algal material.",
     strains:[{id:"Anabaena variabilis ATCC 29413",product:"BGA inoculant",company:"IARI India",notes:"Rice paddy N-fixation; most studied BGA"},{id:"Mixed BGA",product:"Algae inoculant",company:"TNAU India/Various",notes:"Commercial multi-strain paddy product"}] },
 
-  { id:50, name:"Anabaena azollae",paddy_niche:"Inside Azolla leaf cavity — microaerophilic in heterocyst cells. Co-cultured with Azolla as green manure.",documentedCrops:["paddy","rice"], latin:"Anabaena azollae", type:"Bacteria", genus:"Cyanobacteria", taxonomy:{kingdom:"Bacteria",phylum:"Cyanobacteriota",class:"Cyanophyceae",order:"(mixed orders)",family:"(mixed)",previously_known_as_phylum:"Cyanobacteria"},
+  { id:50, name:"Anabaena azollae",paddy_niche:"Inside Azolla leaf cavity — microaerophilic in heterocyst cells. Co-cultured with Azolla as green manure.",documentedCrops:["paddy","rice"], latin:"Anabaena azollae", type:"Bacteria", genus:"Trichormus", taxonomy:{kingdom:"Bacteria",phylum:"Cyanobacteriota",class:"Cyanophyceae",order:"(mixed orders)",family:"(mixed)",previously_known_as_phylum:"Cyanobacteria"},
     functions:["nitrogen_fixation","root"],
     benefits:["Lives inside Azolla fern","Rice N fixation","Green manure","Water fern partnership"],
     application:["Azolla incorporation","Flooded paddy"],
@@ -5316,7 +5327,7 @@ const MICROBES = [
     soil_survival_days:365, leaf_survival_hours:0,
     shelf_life:{liquid:"N/A",powder:"N/A",freeze_dried:"N/A"},
     shelf_life_opened:{liquid:"N/A",powder:"N/A"},shelf_life_diluted_hours:0,storage_conditions:"Keep as living Azolla mats in water. No dry form.",fermentation:{type:"none",temp:"25–30°C",ph:"6.5–7.5",duration:"continuous",medium:"Azolla mats in flooded field"},drying_method:"none",carrier:"Living Azolla mat", propagation_category:"farm_propagate",activation_method:"Maintain Azolla mats in shallow water tray/bucket. Doubles in 3–7 days.",propagation_method:"Bucket propagation: 10g Azolla in 5L water + small amount of superphosphate. Harvest every 5–7 days. Use as green manure or mulch. One bucket provides enough for 1 acre in 3–4 weeks.",propagation_difficulty:"easy",propagation_gram_type:"photosynthetic", viability_rate:"Living mat — no shelf life",shelf_life_temps:{c4:"N/A",c25:"N/A",c35:"N/A",c45:"N/A"}, storage_temp:"room temp", colonisation:"medium", avoid_with:["copper fungicides","herbicides"], oxygen:"aerobic", source:"aquatic", repro_speed:"slow", pesticide_compat:"avoid", notes:"Easiest farm-propagatable N-fixer. No inputs beyond water, sunlight, and trace P. 1 bucket of Azolla = 1 acre in 3–4 weeks. Incorporate before flooding paddy for 40+ kg N/ha. Also usable as animal feed supplement. · Lives inside Azolla — use Azolla mats as the inoculant. 40+ kg N/acre possible.",
-    strains:[{id:"Nostoc azollae 0708",product:"—",company:"Reclassified type strain",notes:"Reclassified from Anabaena; obligate Azolla symbiont"},{id:"Azolla caroliniana isolate",product:"—",company:"IRRI Philippines",notes:"Rice paddy reference isolate"}] },
+    strains:[{id:"'Nostoc azollae' 0708",product:"—",company:"Research strain",notes:"Genome-sequenced symbiont of Azolla filiculoides; not a type strain; cannot grow outside the fern"},{id:"Azolla caroliniana isolate",product:"—",company:"IRRI Philippines",notes:"Rice paddy reference isolate"}] },
 
   // ── MORE BACILLUS SPECIES ──
   { id:51, name:"Bacillus thuringiensis var. israelensis",documentedCrops:["orchid","ornamental","palm"], latin:"Bacillus thuringiensis israelensis", type:"Bacteria", genus:"Bacillus", taxonomy:{kingdom:"Bacteria",phylum:"Bacillota",class:"Bacilli",order:"Bacillales",family:"Bacillaceae",previously_known_as_phylum:"Firmicutes"},
@@ -5373,18 +5384,20 @@ const MICROBES = [
     soil_survival_days:45, leaf_survival_hours:16,
     shelf_life:{liquid:"4 months",powder:"12 months",freeze_dried:"18 months"},
     shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:12,storage_conditions:"Refrigerate. Oil-tolerant yeast.",fermentation:{type:"liquid",temp:"25–30°C",ph:"5.0–6.5",duration:"24–48 hrs",medium:"Yeast extract + glucose"},drying_method:"freeze_dry",carrier:"Peat", propagation_category:"lab_only",activation_method:"Dilute liquid in water or incorporate into compost.",propagation_method:"Cannot propagate at farm — requires complex yeast medium and contamination control.",propagation_difficulty:"hard",propagation_gram_type:"fungi", viability_rate:"≥80% freeze-dried",shelf_life_temps:{c4:"18 months",c25:"10 months",c35:"4 months",c45:"1 month"}, storage_temp:"<4°C", colonisation:"medium", avoid_with:["copper fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"fast", pesticide_compat:"caution", notes:"Specialised yeast for contaminated/oily soils. Lab-produced only. Simply apply commercial product. · Excellent for P solubilisation in acidic, oil-contaminated soils.",
+    safety_warning:"Low risk for healthy workers, but about 110 rare infections are reported, mostly bloodstream infections in hospital patients with catheters or weak immunity. Such people should not handle concentrated cultures.",
     strains:[{id:"CLIB 89 (W29)",product:"—",company:"ATCC 20460 type strain",notes:"Genome sequenced; citric acid reference"},{id:"NCYC 2904",product:"—",company:"National Collection UK",notes:"Oil-degrading strain; bioremediation"}] },
 
   { id:56, name:"Candida tropicalis", latin:"Candida tropicalis", type:"Fungi", genus:"Candida", documentedCrops:["cassava","corn","guava","jackfruit","palm","pineapple","rubber","sugarcane","sweet potato"],
     taxonomy:{kingdom:"Fungi",phylum:"Ascomycota",order:"Saccharomycetales",family:"Debaryomycetaceae"}, functions:["pgpr","biocontrol","compost_activator"],
-    benefits:["Chitosan production","Biofilm formation","Lignocellulose degradation"],
-    application:["Compost","Fermented treatment"],
+    benefits:["Not recommended: human pathogen (see safety warning)"],
+    application:["Do not use"],
     uv_resistance:"low", heat_resistance:"medium", drought_resistance:"low", salt_resistance:"medium",
-    temp:{min:20,opt:30,max:38}, ph:{min:4.0,opt:6.0,max:8.0},
+    temp:{min:20,opt:30,max:40}, ph:{min:4.0,opt:6.0,max:8.0},
     soil_survival_days:25, leaf_survival_hours:14,
     shelf_life:{liquid:"4 months",powder:"10 months",freeze_dried:"16 months"},
-    shelf_life_opened:{liquid:"1 month",powder:"2 months"},shelf_life_diluted_hours:12,storage_conditions:"Refrigerate.",fermentation:{type:"liquid",temp:"25–30°C",ph:"4.5–6.5",duration:"24–48 hrs",medium:"Yeast extract + glucose"},drying_method:"none",carrier:"Liquid only", propagation_category:"needs_activation",activation_method:"Mix with compost material or fermented organic matter.",propagation_method:null,propagation_difficulty:"moderate",propagation_gram_type:"fungi", viability_rate:"≥75%",shelf_life_temps:{c4:"12 months",c25:"8 months",c35:"3 months",c45:"<1 month"}, propagation_notes:"Compost activator. Mix into organic materials for compost or bokashi-style anaerobic fermentation. Active in aerobic composting conditions.", storage_temp:"<4°C", colonisation:"medium", avoid_with:["copper fungicides","broad-spectrum fungicides"], oxygen:"aerobic", source:"compost", repro_speed:"fast", pesticide_compat:"caution", notes:"Compost activator. Mix into organic materials for compost or bokashi-style fermentation. · Compost accelerator. Moderate biocontrol properties.",
-    strains:[{id:"ATCC 20336",product:"—",company:"Type strain",notes:"Xylose fermenter; lignocellulose reference"},{id:"Ct-K1",product:"—",company:"Research isolate",notes:"Compost accelerator"}] },
+    shelf_life_opened:{liquid:"1 month",powder:"2 months"},shelf_life_diluted_hours:12,storage_conditions:"Refrigerate.",fermentation:{type:"liquid",temp:"25–30°C",ph:"4.5–6.5",duration:"24–48 hrs",medium:"Yeast extract + glucose"},drying_method:"none",carrier:"Liquid only", propagation_category:"needs_activation",activation_method:"Do not use.",propagation_method:null,propagation_difficulty:"impossible",propagation_gram_type:"fungi", viability_rate:"≥75%",shelf_life_temps:{c4:"12 months",c25:"8 months",c35:"3 months",c45:"<1 month"}, propagation_notes:"Do not multiply or add to compost or bokashi.", storage_temp:"<4°C", colonisation:"medium", avoid_with:["copper fungicides","broad-spectrum fungicides"], oxygen:"aerobic", source:"compost", repro_speed:"fast", pesticide_compat:"caution", notes:"Not a safe compost activator. Candida tropicalis is a risk group 2 human pathogen on the WHO high-priority fungal list. Use a safe yeast such as Saccharomyces cerevisiae instead.",
+    safety_warning:"Do not culture, multiply or spread this yeast on the farm or in compost, and do not use it as a compost activator. Candida tropicalis is a risk group 2 human pathogen (DSMZ) on the WHO 2022 high-priority list of dangerous fungi. Invasive infections kill more than half of patients, and resistance to antifungal drugs is rising. Avoid any product that claims to contain it. People with diabetes, cancer treatment, weak immunity or open wounds are at highest risk.",
+    strains:[{id:"DSM 11953 (CBS 94)",product:"—",company:"Type strain",notes:"Type strain; risk group 2"},{id:"Ct-K1",product:"—",company:"Research isolate",notes:"No source found; do not use"}] },
 
   // ── MORE FUNGI ──
   { id:57, name:"Aspergillus niger", latin:"Aspergillus niger", type:"Fungi", genus:"Aspergillus", documentedCrops:["banana","cassava","chili","corn","cucumber","durian","guava","jackfruit","lemongrass","lime","mango","okra","papaya","pineapple","rubber","soursop","sweet potato","tomato","vegetable","watermelon"],
@@ -5395,8 +5408,9 @@ const MICROBES = [
     temp:{min:15,opt:30,max:42}, ph:{min:2.0,opt:5.5,max:8.0},
     soil_survival_days:150, leaf_survival_hours:36,
     shelf_life:{liquid:"5 months",powder:"18 months",freeze_dried:"24 months"},
-    shelf_life_opened:{liquid:"2 months",powder:"5 months"},shelf_life_diluted_hours:24,storage_conditions:"Cool dark dry. Thrives in acidic conditions.",fermentation:{type:"solid",temp:"28–35°C",ph:"4.0–6.0",duration:"3–5 days",medium:"Potato dextrose agar"},drying_method:"spray_dry",carrier:"Talc / silica", propagation_category:"farm_propagate",activation_method:"Dissolve in water or mix into soil/compost.",propagation_method:"SSF on rice bran or wheat bran: moisten bran to 60% moisture, inoculate with 1–2% commercial A. niger, spread on trays, incubate 3–5 days at 28–35°C in shade. Black spore mass = ready. Shade-dry, store in paper bag. Also used as compost activator — mix directly into compost pile.",propagation_difficulty:"moderate",propagation_gram_type:"fungi", viability_rate:"≥80%",shelf_life_temps:{c4:"24 months",c25:"14 months",c35:"7 months",c45:"2 months"}, propagation_notes:"A. niger is extremely robust for farm SSF — grows fast, tolerates heat, produces massive spore counts. The black powdery surface = billions of conidia. Used commercially to produce citric acid. Farm SSF produces excellent P-solubilising inoculant. Beware: spores irritate lungs — wear dust mask during harvest.", storage_temp:"<25°C", colonisation:"strong", avoid_with:["copper fungicides","broad-spectrum fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"medium", pesticide_compat:"caution", notes:"Aspergillus niger SSF production possible at farm level using rice/bran as substrate. However citric acid production cannot be verified without lab — commercial product preferred for P-solubilisation programs. · Most potent fungal P solubiliser. Thrives in acidic conditions.",
-    strains:[{id:"ATCC 1015",product:"—",company:"Type strain",notes:"Genome sequenced; citric acid reference"},{id:"NRRL 3",product:"—",company:"USDA-ARS",notes:"Industrial citric acid; high organic acid yield"}] },
+    shelf_life_opened:{liquid:"2 months",powder:"5 months"},shelf_life_diluted_hours:24,storage_conditions:"Cool dark dry. Thrives in acidic conditions.",fermentation:{type:"solid",temp:"28–35°C",ph:"4.0–6.0",duration:"3–5 days",medium:"Potato dextrose agar"},drying_method:"spray_dry",carrier:"Talc / silica", propagation_category:"lab_only",activation_method:"Dissolve in water or mix into soil/compost.",propagation_method:"Do not multiply this on the farm: it is a risk group 2 organism (see the safety warning). Use only a registered, tested product.",propagation_difficulty:"impossible",propagation_gram_type:"fungi", viability_rate:"≥80%",shelf_life_temps:{c4:"24 months",c25:"14 months",c35:"7 months",c45:"2 months"}, propagation_notes:"Do not grow A. niger in open trays on the farm: many strains make ochratoxin A or fumonisin B2, you cannot test for this on the farm, and harvesting releases clouds of spores. Buy a tested commercial product.", storage_temp:"<25°C", colonisation:"strong", avoid_with:["copper fungicides","broad-spectrum fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"medium", pesticide_compat:"caution", notes:"Strong phosphate-solubilising fungus, but toxin-producing strains are common: use only tested commercial products, not farm-grown material. · Also a crop pathogen (black mould of onion and garlic, crown rot of peanut).",
+    safety_warning:"Risk group 2, toxin-producing (DSMZ: RG 2 'T'). Many strains make the mycotoxins fumonisin B2 and ochratoxin A, and you cannot tell on the farm whether yours does. It causes ear infections in healthy people and lung infections in vulnerable people; spores cause allergy and asthma. It is also a crop pathogen (black mould of onion and garlic, crown rot of peanut). Do not grow it in open trays on the farm. Buy only tested commercial products; when handling spores wear an N95/P2 mask, gloves and eye protection, and keep it away from food and feed.",
+    strains:[{id:"ATCC 1015",product:"—",company:"Industrial strain",notes:"Genome sequenced; citric acid producer (not the type strain)"},{id:"NRRL 3",product:"—",company:"USDA-ARS",notes:"Industrial citric acid; high organic acid yield"}] },
 
   { id:58, name:"Aspergillus awamori", latin:"Aspergillus awamori", type:"Fungi", genus:"Aspergillus", documentedCrops:["cassava","corn","guava","jackfruit","palm","pineapple","rubber","sugarcane","sweet potato"],
     taxonomy:{kingdom:"Fungi",phylum:"Ascomycota",order:"Eurotiales",family:"Trichocomaceae"}, functions:["phosphate","mineral_solubiliser"],
@@ -5406,8 +5420,9 @@ const MICROBES = [
     temp:{min:20,opt:35,max:42}, ph:{min:3.0,opt:5.5,max:7.5},
     soil_survival_days:120, leaf_survival_hours:24,
     shelf_life:{liquid:"5 months",powder:"16 months",freeze_dried:"22 months"},
-    shelf_life_opened:{liquid:"2 months",powder:"5 months"},shelf_life_diluted_hours:24,storage_conditions:"Cool dark dry.",fermentation:{type:"solid",temp:"32–37°C",ph:"4.0–6.0",duration:"3–5 days",medium:"Potato dextrose agar"},drying_method:"spray_dry",carrier:"Talc", propagation_category:"farm_propagate",activation_method:"Mix into compost or dissolve in water.",propagation_method:"Same SSF protocol as A. niger. Incubate at 32–37°C — slightly warmer than A. niger. Produces brown-black spores. Strong phytase activity — excellent for P release in acidic Malaysian soils.",propagation_difficulty:"moderate",propagation_gram_type:"fungi", viability_rate:"≥80%",shelf_life_temps:{c4:"22 months",c25:"14 months",c35:"6 months",c45:"2 months"}, propagation_notes:"A. awamori (now reclassified as A. niger var. awamori) tolerates higher temperatures than most fungi. Excellent for hot season SSF production. Very high phytase production — especially useful for paddy and corn where phytate-P is locked in soil.", storage_temp:"<25°C", colonisation:"medium", avoid_with:["copper fungicides"], oxygen:"aerobic", source:"compost", repro_speed:"medium", pesticide_compat:"caution", notes:"Phytase production most active in fresh commercial product. SSF possible but quality unverifiable at farm level. · Especially effective for rock phosphate solubilisation in organic programs.",
-    strains:[{id:"IFO 4033",product:"—",company:"NBRC Japan type strain",notes:"Glucoamylase producer; rock phosphate reference"},{id:"NRRL 3112",product:"—",company:"USDA-ARS",notes:"High phytase yield strain"}] },
+    shelf_life_opened:{liquid:"2 months",powder:"5 months"},shelf_life_diluted_hours:24,storage_conditions:"Cool dark dry.",fermentation:{type:"solid",temp:"32–37°C",ph:"4.0–6.0",duration:"3–5 days",medium:"Potato dextrose agar"},drying_method:"spray_dry",carrier:"Talc", propagation_category:"lab_only",activation_method:"Mix into compost or dissolve in water.",propagation_method:"Do not multiply this on the farm: it is a risk group 2 organism (see the safety warning). Use only a registered, tested product.",propagation_difficulty:"impossible",propagation_gram_type:"fungi", viability_rate:"≥80%",shelf_life_temps:{c4:"22 months",c25:"14 months",c35:"6 months",c45:"2 months"}, propagation_notes:"Same hazards as A. niger (most 'A. awamori' strains are A. niger, and the reference strain ATCC 22342 makes ochratoxin A and fumonisin B2). Do not grow it on the farm; buy a tested commercial product.", storage_temp:"<25°C", colonisation:"medium", avoid_with:["copper fungicides"], oxygen:"aerobic", source:"compost", repro_speed:"medium", pesticide_compat:"caution", notes:"Use only tested commercial products; farm-grown material cannot be checked for toxins. · 'A. awamori' is not a stable name: most strains are A. niger.",
+    safety_warning:"Treat as Aspergillus niger: risk group 2, toxin-producing (DSMZ: RG 2 'T'). Many strains make the mycotoxins fumonisin B2 and ochratoxin A, and you cannot tell on the farm whether yours does. It causes ear infections in healthy people and lung infections in vulnerable people; spores cause allergy and asthma. It is also a crop pathogen (black mould of onion and garlic, crown rot of peanut). Do not grow it in open trays on the farm. Buy only tested commercial products; when handling spores wear an N95/P2 mask, gloves and eye protection, and keep it away from food and feed.",
+    strains:[{id:"IFO 4033",product:"—",company:"NBRC Japan",notes:"Glucoamylase producer; 'A. awamori' strains are mostly A. niger (not the type strain)"},{id:"NRRL 3112",product:"—",company:"USDA-ARS",notes:"High phytase yield strain"}] },
 
   { id:59, name:"Penicillium bilaiae", latin:"Penicillium bilaiae", type:"Fungi", genus:"Penicillium", documentedCrops:["banana","chili","coconut","corn","cucumber","durian","guava","jackfruit","lemongrass","lime","mango","okra","papaya","pineapple","rubber","soursop","sweet potato","tomato","vegetable","watermelon"],
     taxonomy:{kingdom:"Fungi",phylum:"Ascomycota",order:"Eurotiales",family:"Trichocomaceae",previously_known_as:"Penicillium bilaii (common misspelling)"}, functions:["phosphate","pgpr","root"],
@@ -5429,10 +5444,10 @@ const MICROBES = [
     soil_survival_days:30, leaf_survival_hours:96,
     shelf_life:{liquid:"4 months",powder:"12 months",freeze_dried:"24 months"},
     shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:18,storage_conditions:"Refrigerate. Sensitive to heat.",fermentation:{type:"liquid",temp:"18–22°C",ph:"5.0–6.5",duration:"5–7 days",medium:"Potato dextrose broth"},drying_method:"freeze_dry",carrier:"Peat", propagation_category:"ready_to_use",activation_method:"Dilute in cool water. Apply to foliage in evening.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"fungi", viability_rate:"≥80% freeze-dried",shelf_life_temps:{c4:"18 months",c25:"10 months",c35:"4 months",c45:"1 month"}, storage_temp:"<4°C", colonisation:"medium", avoid_with:["broad-spectrum fungicides","copper fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"medium", pesticide_compat:"caution", notes:"Botrytis antagonist. Temperature-sensitive — use cool water. Apply preventively before disease pressure. · Excellent Botrytis antagonist. Used in strawberry, grapes, and ornamentals.",
-    strains:[{id:"IK726",product:"Prestop",company:"Verdera/Lallemand",notes:"OMRI; Finnish strain; EU registered for Botrytis"},{id:"ACM941",product:"—",company:"Landcare Research NZ",notes:"NZ strawberry biocontrol isolate"},{id:"J1446",product:"—",company:"Swedish Univ. of Agri. Sciences",notes:"Mycoparasitism model strain"}] },
+    strains:[{id:"IK726",product:"—",company:"Research strain (Denmark)",notes:"Danish research strain from barley roots; not the Prestop strain"},{id:"ACM941",product:"—",company:"Agriculture and Agri-Food Canada",notes:"Canadian research isolate"},{id:"J1446",product:"Prestop",company:"Lallemand (formerly Verdera)",notes:"The commercial Prestop strain (ex Gliocladium catenulatum); EU registered"}] },
 
   // ── RHIZOBIAL SPECIES ──
-  { id:61, name:"Sinorhizobium meliloti", latin:"Sinorhizobium meliloti", type:"Bacteria", genus:"Sinorhizobium", documentedCrops:["groundnut","soybean"], taxonomy:{kingdom:"Bacteria",phylum:"Pseudomonadota",class:"Alphaproteobacteria",order:"Hyphomicrobiales",family:"Rhizobiaceae",previously_known_as_phylum:"Proteobacteria"},
+  { id:61, name:"Sinorhizobium meliloti", latin:"Sinorhizobium meliloti", type:"Bacteria", genus:"Sinorhizobium", documentedCrops:["alfalfa"], taxonomy:{kingdom:"Bacteria",phylum:"Pseudomonadota",class:"Alphaproteobacteria",order:"Hyphomicrobiales",family:"Rhizobiaceae",previously_known_as_phylum:"Proteobacteria"},
     functions:["nitrogen_fixation","root"],
     benefits:["Alfalfa nodulation","High N fixation","Stress tolerance","LCO signals"],
     application:["Seed inoculation"],
@@ -5441,18 +5456,18 @@ const MICROBES = [
     soil_survival_days:365, leaf_survival_hours:0,
     shelf_life:{liquid:"4 months",powder:"12 months",freeze_dried:"24 months"},
     shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:12,storage_conditions:"Refrigerate. Very UV sensitive.",fermentation:{type:"liquid",temp:"25–28°C",ph:"6.5–7.0",duration:"3–5 days",medium:"Yeast extract + mannitol"},drying_method:"none",carrier:"Peat / lignite", propagation_category:"needs_activation",activation_method:"Same as Rhizobium — mix with jaggery/sugar water. Apply to alfalfa seed before sowing.",propagation_method:null,propagation_difficulty:"moderate",propagation_gram_type:"negative", viability_rate:"≥85%",shelf_life_temps:{c4:"18 months",c25:"12 months",c35:"4 months",c45:"<1 month"}, propagation_notes:"Alfalfa specialist. Same protocol as R. leguminosarum. Apply in shade. Use within 24h. Important for legume forage production.", storage_temp:"<4°C", colonisation:"strong", avoid_with:["broad-spectrum fungicides","high-rate urea"], oxygen:"aerobic", source:"rhizosphere", repro_speed:"medium", pesticide_compat:"caution", notes:"Alfalfa specialist. Same protocol as R. leguminosarum. Apply in shade. Use within 24h. · Alfalfa & clover specialist. Perform nodulation assay before commercial use.",
-    strains:[{id:"1021",product:"—",company:"ATCC 9930 type strain",notes:"Genome sequenced; alfalfa reference strain"},{id:"RCR 2011",product:"Nitragin Gold",company:"Novozymes",notes:"Commercial alfalfa inoculant; high nodulation"}] },
+    strains:[{id:"1021",product:"—",company:"Research strain",notes:"Streptomycin-resistant derivative of SU47; genome sequenced. Type strain is ATCC 9930 = USDA 1002"},{id:"RCR 2011",product:"—",company:"Research strain (= SU47)",notes:"Not confirmed as a commercial inoculant strain"}] },
 
-  { id:62, name:"Mesorhizobium ciceri", latin:"Mesorhizobium ciceri", type:"Bacteria", genus:"Mesorhizobium", documentedCrops:["groundnut"], taxonomy:{kingdom:"Bacteria",phylum:"Pseudomonadota",class:"Alphaproteobacteria",order:"Hyphomicrobiales",family:"Phyllobacteriaceae",previously_known_as_phylum:"Proteobacteria"},
+  { id:62, name:"Mesorhizobium ciceri", latin:"Mesorhizobium ciceri", type:"Bacteria", genus:"Mesorhizobium", documentedCrops:["chickpea"], taxonomy:{kingdom:"Bacteria",phylum:"Pseudomonadota",class:"Alphaproteobacteria",order:"Hyphomicrobiales",family:"Phyllobacteriaceae",previously_known_as_phylum:"Proteobacteria"},
     functions:["nitrogen_fixation","root"],
     benefits:["Chickpea nodulation","Semi-arid adaptation","Moderate N fixation"],
     application:["Seed inoculation"],
     uv_resistance:"low", heat_resistance:"medium", drought_resistance:"high", salt_resistance:"medium",
-    temp:{min:15,opt:28,max:40}, ph:{min:6.0,opt:7.5,max:8.5},
+    temp:{min:15,opt:28,max:32}, ph:{min:6.0,opt:7.5,max:8.5},
     soil_survival_days:300, leaf_survival_hours:0,
     shelf_life:{liquid:"4 months",powder:"12 months",freeze_dried:"24 months"},
     shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:12,storage_conditions:"Refrigerate. Semi-arid tolerant.",fermentation:{type:"liquid",temp:"25–30°C",ph:"6.5–7.5",duration:"5–7 days",medium:"Yeast extract + mannitol"},drying_method:"none",carrier:"Peat", propagation_category:"needs_activation",activation_method:"Same Rhizobium activation protocol. Apply to chickpea seed.",propagation_method:null,propagation_difficulty:"moderate",propagation_gram_type:"negative", viability_rate:"≥80%",shelf_life_temps:{c4:"18 months",c25:"12 months",c35:"4 months",c45:"<1 month"}, propagation_notes:"Chickpea specialist. Mix with sugar water, apply to seed, sow in moist soil. Avoid high-rate N fertiliser.", storage_temp:"<4°C", colonisation:"medium", avoid_with:["broad-spectrum fungicides","high-rate urea"], oxygen:"aerobic", source:"rhizosphere", repro_speed:"slow", pesticide_compat:"caution", notes:"Chickpea specialist. Mix with sugar water, apply to seed, sow in moist soil. Avoid high-rate N fertiliser. · Chickpea specialist — critical for legume-based dry season cropping.",
-    strains:[{id:"CP-31",product:"—",company:"ICARDA type strain",notes:"Original chickpea isolate from Spain"},{id:"ICC 4",product:"—",company:"ICRISAT Hyderabad",notes:"Tropical semi-arid chickpea reference"}] },
+    strains:[{id:"UPM-Ca7",product:"—",company:"Type strain (ATCC 51585 = DSM 11540)",notes:"Type strain, chickpea isolate from Spain"},{id:"ICC 4",product:"—",company:"ICRISAT Hyderabad",notes:"Tropical semi-arid chickpea reference"}] },
 
   // ── CELLULOSE & ORGANIC MATTER ──
   { id:63, name:"Cellulomonas fimi", latin:"Cellulomonas fimi", type:"Bacteria", genus:"Cellulomonas", documentedCrops:["cassava","corn","guava","jackfruit","palm","pineapple","rubber","sugarcane","sweet potato"], taxonomy:{kingdom:"Bacteria",phylum:"Actinomycetota",class:"Actinomycetes",order:"Micrococcales",family:"Cellulomonadaceae",previously_known_as_phylum:"Actinobacteria"},
@@ -5487,7 +5502,7 @@ const MICROBES = [
     soil_survival_days:180, leaf_survival_hours:24,
     shelf_life:{liquid:"4 months",powder:"14 months",freeze_dried:"24 months"},
     shelf_life_opened:{liquid:"1 month",powder:"4 months"},shelf_life_diluted_hours:24,storage_conditions:"Refrigerate. Apply before planting.",fermentation:{type:"liquid",temp:"22–27°C",ph:"5.5–7.0",duration:"7–10 days",medium:"Potato dextrose broth"},drying_method:"freeze_dry",carrier:"Talc / peat", propagation_category:"ready_to_use",activation_method:"Dilute in water. Apply to soil before planting. Best applied 2–3 weeks before transplanting.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"fungi", viability_rate:"≥80% freeze-dried",shelf_life_temps:{c4:"22 months",c25:"14 months",c35:"6 months",c45:"2 months"}, storage_temp:"<4°C", colonisation:"medium", avoid_with:["broad-spectrum nematicides","broad-spectrum fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"slow", pesticide_compat:"avoid", notes:"Apply 2–3 weeks before planting for establishment. Eggs of nematodes must be present for activity. No activation needed. · Primary nematode biocontrol. Apply before planting for establishment.",
-    strains:[{id:"VC1",product:"—",company:"IVIA Spain",notes:"Meloidogyne egg parasitism reference"},{id:"Pc-10",product:"MeloCon WG",company:"Certis USA",notes:"Registered for root-knot nematode management"}] },
+    strains:[{id:"VC1",product:"—",company:"IVIA Spain",notes:"Meloidogyne egg parasitism reference"},{id:"Pc-10",product:"—",company:"Research isolate",notes:"No source links this strain to a registered product"}] },
 
   { id:66, name:"Purpureocillium lilacinum",documentedCrops:["banana","chili","tomato"], latin:"Purpureocillium lilacinum", type:"Fungi", genus:"Purpureocillium",
     taxonomy:{kingdom:"Fungi",phylum:"Ascomycota",order:"Hypocreales",family:"Ophiocordycipitaceae",previously_known_as:"Paecilomyces lilacinus"}, functions:["nematode_control","biocontrol"],
@@ -5497,7 +5512,8 @@ const MICROBES = [
     temp:{min:15,opt:27,max:37}, ph:{min:4.0,opt:6.5,max:8.5},
     soil_survival_days:120, leaf_survival_hours:30,
     shelf_life:{liquid:"4 months",powder:"12 months",freeze_dried:"22 months"},
-    shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:24,storage_conditions:"Refrigerate. Broad pH tolerance.",fermentation:{type:"liquid",temp:"25–30°C",ph:"4.5–7.0",duration:"7–10 days",medium:"Potato dextrose broth"},drying_method:"spray_dry",carrier:"Talc", propagation_category:"ready_to_use",activation_method:"Dilute in water. Apply to soil.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"fungi", viability_rate:"≥80%",shelf_life_temps:{c4:"18 months",c25:"12 months",c35:"5 months",c45:"1 month"}, storage_temp:"<4°C", colonisation:"medium", avoid_with:["broad-spectrum nematicides","broad-spectrum fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"medium", pesticide_compat:"avoid", notes:"Broad pH tolerance — easy to use in any soil. Apply preventively before nematode pressure builds. · Complementary to Pochonia. Broad pH tolerance is an advantage.",
+    shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:24,storage_conditions:"Refrigerate. Broad pH tolerance.",fermentation:{type:"liquid",temp:"25–30°C",ph:"4.5–7.0",duration:"7–10 days",medium:"Potato dextrose broth"},drying_method:"spray_dry",carrier:"Talc", propagation_category:"ready_to_use",activation_method:"Dilute in water. Apply to soil.",propagation_method:null,propagation_difficulty:"impossible",propagation_gram_type:"fungi", viability_rate:"≥80%",shelf_life_temps:{c4:"18 months",c25:"12 months",c35:"5 months",c45:"1 month"}, storage_temp:"<4°C", colonisation:"medium", avoid_with:["broad-spectrum nematicides","broad-spectrum fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"medium", pesticide_compat:"avoid", notes:"Broad pH tolerance — easy to use in any soil. Apply preventively before nematode pressure builds. · Complementary to Pochonia. Broad pH tolerance is an advantage.",
+    safety_warning:"Risk group 2 fungus (German TRBA 460, as Paecilomyces lilacinus). It is a recognised cause of human eye, lung and skin infections, mostly in people with weak immunity but also in healthy adults, and grows at body temperature. Use only registered products (e.g. strain 251). Wear gloves, eye protection and a dust mask (FFP2/N95) when mixing. People with weak immunity, eye implants or open wounds should not handle it. Do not multiply it on the farm.",
     strains:[{id:"251",product:"Pl251/BioAct WG",company:"Prophyta/BASF",notes:"Primary EU commercial strain; EU registered"},{id:"PL11",product:"MeloCon/PL Plus",company:"Certis/Bayer",notes:"US-registered for nematode management"},{id:"ATCC 36031",product:"—",company:"Type strain",notes:"Original Paecilomyces lilacinus deposit"}] },
 
   { id:67, name:"Hirsutella rhossiliensis", latin:"Hirsutella rhossiliensis", type:"Fungi", genus:"Hirsutella", documentedCrops:["banana","cassava","chili","coconut","cucumber","guava","okra","papaya","pineapple","rubber","sweet potato","tomato","vegetable"],
@@ -5532,6 +5548,7 @@ const MICROBES = [
     soil_survival_days:90, leaf_survival_hours:30,
     shelf_life:{liquid:"5 months",powder:"12 months",freeze_dried:"20 months"},
     shelf_life_opened:{liquid:"2 months",powder:"4 months"},shelf_life_diluted_hours:18,storage_conditions:"Refrigerate. BSL-2 caution.",fermentation:{type:"liquid",temp:"28–35°C",ph:"6.5–7.5",duration:"24–48 hrs",medium:"Nutrient broth"},drying_method:"none",carrier:"Peat", propagation_category:"lab_only",activation_method:"Dilute liquid. Soil drench only. BSL-2 precautions.",propagation_method:null,propagation_difficulty:"impossible",propagation_gram_type:"negative", viability_rate:"≥75%",shelf_life_temps:{c4:"14 months",c25:"10 months",c35:"4 months",c45:"1 month"}, storage_temp:"<4°C", colonisation:"medium", avoid_with:["copper fungicides"], oxygen:"aerobic", source:"rhizosphere", repro_speed:"fast", pesticide_compat:"caution", notes:"Professional use only. BSL-2 caution. Soil drench only, not for food crops. · Emerging biocontrol. BSL-2 caution. Soil application only.",
+    safety_warning:"Opportunistic human pathogen (risk group 2, DSMZ/TRBA). It infects hospital patients, babies and people with weak immunity, and is often resistant to antibiotics. Do not culture or multiply it on the farm and do not use unregistered products. If you handle it, wear gloves, cover cuts and wash your hands. Not for food crops eaten raw. It has been found on hydroponic leafy greens.",
     strains:[{id:"K279a",product:"—",company:"ATCC type strain",notes:"Genome sequenced; reference strain"},{id:"MK2",product:"—",company:"Research isolate Malaysia",notes:"Described in UPM soil microbiome studies"}] },
 
   { id:70, name:"Chryseobacterium indologenes", latin:"Chryseobacterium indologenes", type:"Bacteria", genus:"Chryseobacterium", documentedCrops:["banana","chili","corn","cucumber","guava","lemongrass","lime","mango","okra","papaya","sweet potato","tomato","vegetable","watermelon"], taxonomy:{kingdom:"Bacteria",phylum:"Bacteroidota",class:"Flavobacteriia",order:"Flavobacteriales",family:"Weeksellaceae",previously_known_as_phylum:"Bacteroidetes"},
@@ -5542,7 +5559,8 @@ const MICROBES = [
     temp:{min:10,opt:25,max:35}, ph:{min:5.5,opt:7.0,max:8.0},
     soil_survival_days:50, leaf_survival_hours:16,
     shelf_life:{liquid:"3 months",powder:"8 months",freeze_dried:"14 months"},
-    shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:18,storage_conditions:"Refrigerate.",fermentation:{type:"liquid",temp:"22–28°C",ph:"6.5–7.5",duration:"24–48 hrs",medium:"Nutrient broth"},drying_method:"none",carrier:"Peat", propagation_category:"needs_activation",activation_method:"Dilute in water. Apply to soil or root zone.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"negative", viability_rate:"≥75%",shelf_life_temps:{c4:"12 months",c25:"8 months",c35:"3 months",c45:"<1 month"}, propagation_notes:"IAA producer active after simple rehydration. Root stimulation visible within 2–3 weeks.", storage_temp:"<4°C", colonisation:"medium", avoid_with:[], oxygen:"aerobic", source:"soil", repro_speed:"medium", pesticide_compat:"safe", notes:"IAA producer active after simple rehydration. Root stimulation visible within 2–3 weeks. · Auxin producer. Useful for root stimulation programs.",
+    shelf_life_opened:{liquid:"1 month",powder:"3 months"},shelf_life_diluted_hours:18,storage_conditions:"Refrigerate.",fermentation:{type:"liquid",temp:"22–28°C",ph:"6.5–7.5",duration:"24–48 hrs",medium:"Nutrient broth"},drying_method:"none",carrier:"Peat", propagation_category:"needs_activation",activation_method:"Dilute in water. Apply to soil or root zone.",propagation_method:null,propagation_difficulty:"impossible",propagation_gram_type:"negative", viability_rate:"≥75%",shelf_life_temps:{c4:"12 months",c25:"8 months",c35:"3 months",c45:"<1 month"}, propagation_notes:"IAA producer active after simple rehydration. Root stimulation visible within 2–3 weeks.", storage_temp:"<4°C", colonisation:"medium", avoid_with:[], oxygen:"aerobic", source:"soil", repro_speed:"medium", pesticide_compat:"safe", notes:"IAA producer active after simple rehydration. Root stimulation visible within 2–3 weeks. · Auxin producer. Useful for root stimulation programs.",
+    safety_warning:"Opportunistic human pathogen (risk group 2, DSMZ/TRBA). It infects hospital patients, babies and people with weak immunity, and is often resistant to antibiotics. Do not culture or multiply it on the farm and do not use unregistered products. If you handle it, wear gloves, cover cuts and wash your hands. Not for food crops eaten raw.",
     strains:[{id:"ATCC 29803",product:"—",company:"Type strain",notes:"Indole production reference"},{id:"IG3",product:"—",company:"Research isolate",notes:"Root promotion studies on rice seedlings"}] },
 
   { id:71, name:"Phyllobacterium brassicacearum", latin:"Phyllobacterium brassicacearum", type:"Bacteria", genus:"Phyllobacterium", documentedCrops:["chili","cucumber","lemongrass","okra","tomato","vegetable","watermelon"], taxonomy:{kingdom:"Bacteria",phylum:"Pseudomonadota",class:"Alphaproteobacteria",order:"Hyphomicrobiales",family:"Phyllobacteriaceae",previously_known_as_phylum:"Proteobacteria"},
@@ -5575,22 +5593,23 @@ const MICROBES = [
     temp:{min:10,opt:28,max:38}, ph:{min:5.0,opt:7.0,max:8.5},
     soil_survival_days:180, leaf_survival_hours:48,
     shelf_life:{liquid:"6 months",powder:"14 months",freeze_dried:"24 months"},
-    shelf_life_opened:{liquid:"2 months",powder:"4 months"},shelf_life_diluted_hours:24,storage_conditions:"Refrigerate. UV-tolerant.",fermentation:{type:"liquid",temp:"22–30°C",ph:"6.5–7.5",duration:"24–48 hrs",medium:"Nutrient broth"},drying_method:"none",carrier:"Peat", propagation_category:"needs_activation",activation_method:"Dilute in water. Apply to soil.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"negative", viability_rate:"≥80%",shelf_life_temps:{c4:"16 months",c25:"12 months",c35:"5 months",c45:"1 month"}, propagation_notes:"UV-tolerant due to sphingolipid membrane — more robust on leaf surface than most gram-negative bacteria.", storage_temp:"<4°C", colonisation:"medium", avoid_with:[], oxygen:"aerobic", source:"soil", repro_speed:"medium", pesticide_compat:"safe", notes:"UV-tolerant sphingolipids mean this organism survives better in UV conditions than most bacteria. · Naturally UV-tolerant. Survives in nutrient-poor conditions — good soil microbiome stabiliser.",
+    shelf_life_opened:{liquid:"2 months",powder:"4 months"},shelf_life_diluted_hours:24,storage_conditions:"Refrigerate. UV-tolerant.",fermentation:{type:"liquid",temp:"22–30°C",ph:"6.5–7.5",duration:"24–48 hrs",medium:"Nutrient broth"},drying_method:"none",carrier:"Peat", propagation_category:"needs_activation",activation_method:"Dilute in water. Apply to soil.",propagation_method:null,propagation_difficulty:"impossible",propagation_gram_type:"negative", viability_rate:"≥80%",shelf_life_temps:{c4:"16 months",c25:"12 months",c35:"5 months",c45:"1 month"}, propagation_notes:"UV-tolerant due to sphingolipid membrane — more robust on leaf surface than most gram-negative bacteria.", storage_temp:"<4°C", colonisation:"medium", avoid_with:[], oxygen:"aerobic", source:"soil", repro_speed:"medium", pesticide_compat:"safe", notes:"UV-tolerant sphingolipids mean this organism survives better in UV conditions than most bacteria. · Naturally UV-tolerant. Survives in nutrient-poor conditions — good soil microbiome stabiliser.",
+    safety_warning:"Opportunistic human pathogen (risk group 2, DSMZ/TRBA). It infects hospital patients, babies and people with weak immunity, and is often resistant to antibiotics. Do not culture or multiply it on the farm and do not use unregistered products. If you handle it, wear gloves, cover cuts and wash your hands. Not for food crops eaten raw.",
     strains:[{id:"ATCC 29837",product:"—",company:"Type strain",notes:"Sphingolipid UV-protection reference"},{id:"EY2396",product:"—",company:"KCTC Korea",notes:"PAH-degrading isolate; soil remediation"}] },
 
   { id:74, name:"Micromonospora sp.", latin:"Micromonospora sp.", type:"Bacteria", genus:"Micromonospora", documentedCrops:["cassava","corn","guava","jackfruit","palm","pineapple","rubber","sugarcane","sweet potato"], taxonomy:{kingdom:"Bacteria",phylum:"Actinomycetota",class:"Actinomycetes",order:"Micromonosporales",family:"Micromonosporaceae",previously_known_as_phylum:"Actinobacteria"},
     functions:["antifungal","biocontrol","mycorrhizal"],
-    benefits:["Aminoglycoside antibiotics","Actinomycete biocontrol","Nodule interior colonist","Symbiont of AMF"],
+    benefits:["Antibiotic-producing actinomycete", "Actinomycete biocontrol", "Rhizobium nodulation helper"],
     application:["Soil incorporation","Compost"],
     uv_resistance:"medium", heat_resistance:"medium", drought_resistance:"high", salt_resistance:"medium",
     temp:{min:15,opt:30,max:42}, ph:{min:6.0,opt:7.5,max:9.0},
     soil_survival_days:250, leaf_survival_hours:36,
     shelf_life:{liquid:"5 months",powder:"16 months",freeze_dried:"28 months"},
-    shelf_life_opened:{liquid:"2 months",powder:"5 months"},shelf_life_diluted_hours:24,storage_conditions:"Cool dark dry.",fermentation:{type:"solid",temp:"30–40°C",ph:"7.0–8.5",duration:"7–14 days",medium:"Glucose + mineral salts"},drying_method:"sun_dry",carrier:"Talc", propagation_category:"needs_activation",activation_method:"Mix with compost or soil. Apply to root zone.",propagation_method:"Can be co-propagated with Streptomyces in actinomycete-rich compost.",propagation_difficulty:"hard",propagation_gram_type:"actinomycete", viability_rate:"≥80%",shelf_life_temps:{c4:"28 months",c25:"18 months",c35:"9 months",c45:"3 months"}, storage_temp:"<25°C", colonisation:"slow", avoid_with:["broad-spectrum fungicides"], oxygen:"aerobic", source:"compost", repro_speed:"slow", pesticide_compat:"caution", notes:"Thermophilic actinomycete. Found naturally in well-made compost. Encourage by maintaining compost temperature at 40–50°C during maturation phase. · Thermophilic actinomycete. Found in nodule interiors — synergistic with Rhizobium.",
+    shelf_life_opened:{liquid:"2 months",powder:"5 months"},shelf_life_diluted_hours:24,storage_conditions:"Cool dark dry.",fermentation:{type:"solid",temp:"30–40°C",ph:"7.0–8.5",duration:"7–14 days",medium:"Glucose + mineral salts"},drying_method:"sun_dry",carrier:"Talc", propagation_category:"needs_activation",activation_method:"Mix with compost or soil. Apply to root zone.",propagation_method:"Can be co-propagated with Streptomyces in actinomycete-rich compost.",propagation_difficulty:"hard",propagation_gram_type:"actinomycete", viability_rate:"≥80%",shelf_life_temps:{c4:"28 months",c25:"18 months",c35:"9 months",c45:"3 months"}, storage_temp:"<25°C", colonisation:"slow", avoid_with:["broad-spectrum fungicides"], oxygen:"aerobic", source:"compost", repro_speed:"slow", pesticide_compat:"caution", notes:"Mesophilic actinomycete (not thermophilic), common in soil and compost. It does not fix nitrogen itself but lives inside legume nodules and helped nodulation in greenhouse tests. · Found in nodule interiors — synergistic with Rhizobium.",
     strains:[{id:"M. aurantiaca ATCC 27029",product:"—",company:"Type strain ref.",notes:"Gentamicin producer; antibiosis reference"},{id:"M. endolithica NBRC 100505",product:"—",company:"NBRC Japan",notes:"Nodule endophyte; AMF synergism studies"}] },
 
-  { id:75, name:"Nocardia asteroides", latin:"Nocardia asteroides", type:"Bacteria", genus:"Nocardia", documentedCrops:["cassava","corn","guava","jackfruit","palm","pineapple","rubber","sugarcane","sweet potato"], taxonomy:{kingdom:"Bacteria",phylum:"Actinomycetota",class:"Actinomycetes",order:"Mycobacteriales",family:"Nocardiaceae",previously_known_as_phylum:"Actinobacteria"},
-    functions:["biocontrol","pgpr","bioremediation"],
+  { id:75, name:"Nocardia asteroides", latin:"Nocardia asteroides", type:"Bacteria", genus:"Nocardia", documentedCrops:[], taxonomy:{kingdom:"Bacteria",phylum:"Actinomycetota",class:"Actinomycetes",order:"Mycobacteriales",family:"Nocardiaceae",previously_known_as_phylum:"Actinobacteria"},
+    functions:["bioremediation"],
     benefits:["Actinomycete antibiosis","Petroleum hydrocarbon degradation","Unusual substrate range"],
     application:["Compost","Contaminated soil"],
     uv_resistance:"medium", heat_resistance:"medium", drought_resistance:"high", salt_resistance:"medium",
@@ -5598,9 +5617,10 @@ const MICROBES = [
     soil_survival_days:180, leaf_survival_hours:24,
     shelf_life:{liquid:"4 months",powder:"14 months",freeze_dried:"24 months"},
     shelf_life_opened:{liquid:"1 month",powder:"4 months"},shelf_life_diluted_hours:18,storage_conditions:"Cool dark. BSL-2 caution. Soil only.",fermentation:{type:"solid",temp:"32–40°C",ph:"7.0–8.5",duration:"7–14 days",medium:"Glycerol + mineral salts"},drying_method:"sun_dry",carrier:"Peat", propagation_category:"lab_only",activation_method:"Mix with contaminated soil. Professional use only.",propagation_method:null,propagation_difficulty:"impossible",propagation_gram_type:"actinomycete", viability_rate:"≥75%",shelf_life_temps:{c4:"22 months",c25:"14 months",c35:"6 months",c45:"2 months"}, storage_temp:"<25°C", colonisation:"slow", avoid_with:[], oxygen:"aerobic", source:"soil", repro_speed:"slow", pesticide_compat:"caution", notes:"Bioremediation specialist. BSL-2 caution. Professional use only. Never propagate at farm level. · Bioremediation specialist. Caution — opportunistic pathogen in immunocompromised. Soil only.",
+    safety_warning:"Do not use, culture or spread this organism on a farm. Nocardia asteroides is a risk group 2 human pathogen (DSMZ) and causes nocardiosis, which can affect the lungs, skin and brain, mainly in people with weak immunity; it also infects animals. It is not a suitable farm inoculant, and no agricultural product is registered. Bioremediation with it is a job for trained professionals under containment.",
     strains:[{id:"ATCC 19247",product:"—",company:"Type strain",notes:"Reference; NOT for immunocompromised exposure"},{id:"GUH-2",product:"—",company:"Research isolate",notes:"Hydrocarbon degrader; bioremediation isolate"}] },
 
-  { id:76, name:"Piriformospora indica", latin:"Sebacinales sp.", type:"Fungi", genus:"Piriformospora", documentedCrops:["banana","chili","coconut","cucumber","durian","guava","jackfruit","lime","lychee","mango","mangosteen","okra","papaya","passion fruit","pineapple","rubber","rambutan","sweet potato","tomato","vegetable"],
+  { id:76, name:"Piriformospora indica", latin:"Serendipita indica", type:"Fungi", genus:"Serendipita", documentedCrops:["banana","chili","coconut","cucumber","durian","guava","jackfruit","lime","lychee","mango","mangosteen","okra","papaya","passion fruit","pineapple","rubber","rambutan","sweet potato","tomato","vegetable"],
     taxonomy:{kingdom:"Fungi",phylum:"Basidiomycota",order:"Sebacinales",family:"Serendipitaceae",current_synonym:"Serendipita indica (Piriformospora is no longer an accepted genus)"}, functions:["root","pgpr","biocontrol","stress_tolerance","mycorrhizal"],
     benefits:["Endophytic growth in most plants","Nutrient uptake enhancement","Stress tolerance","ISR induction","Colonises without host specificity"],
     application:["Seed coating","Root dip","Soil drench"],
@@ -7721,6 +7741,364 @@ const MICROBE_I18N = {
   }
 
 };
+
+// Safety corrections from the 2026-12 data audit (sources: DSMZ/TRBA risk groups, US EPA labels, WHO, clinical reviews;
+// see docs/data-audit-2026-12.md). Overrides earlier translations of these fields.
+Object.entries({
+ "24": {
+  "safety_warning": {
+   "ms": "Sesetengah strain ialah patogen oportunis manusia: strain jenis berada dalam kumpulan risiko 2 (DSMZ). Guna hanya strain yang dikenal pasti dan berdaftar; jangan biak isolat tidak dikenali di rumah. Pakai sarung tangan, tutup luka, dan jauhkan daripada orang yang lemah imun.",
+   "zh": "部分菌株是人类机会性病原菌:模式菌株为风险等级 2(DSMZ)。只使用已鉴定、已登记的菌株;不要在家培养来历不明的分离株。请戴手套、包好伤口,并远离免疫力低下者。"
+  },
+  "propagation_method": {
+   "ms": "Jangan biakkan ini di ladang: ia organisma kumpulan risiko 2 (lihat amaran keselamatan). Guna hanya produk berdaftar yang telah diuji.",
+   "zh": "不要在农场扩繁:这是风险等级 2 的生物(见安全警告)。只使用已登记、经检测的产品。"
+  }
+ },
+ "30": {
+  "safety_warning": {
+   "ms": "Jangan guna spesies ini di ladang. Ia patogen manusia kumpulan risiko 2 (DSMZ) dan punca utama jangkitan hospital pada paru-paru, luka, lecur dan mata, selalunya tahan banyak antibiotik; sangat berbahaya bagi penghidap fibrosis sista atau orang yang lemah imun. Tiada produk ladang berdaftar (US EPA atau EU). Jangan sekali-kali kultur, peram atau biakkannya, dan jangan beli produk yang mendakwa mengandunginya.",
+   "zh": "不要在农场使用此菌种。它是风险等级 2 的人类病原菌(DSMZ),是医院肺部、伤口、烧伤和眼部感染的主要病原之一,常对多种抗生素耐药;对囊性纤维化患者和免疫力低下者非常危险。没有任何已登记的农用产品(美国 EPA 或欧盟)。切勿培养、发酵或扩繁,也不要购买声称含有它的产品。"
+  },
+  "propagation_method": {
+   "ms": "Jangan biakkan ini di ladang: ia organisma kumpulan risiko 2 (lihat amaran keselamatan). Guna hanya produk berdaftar yang telah diuji.",
+   "zh": "不要在农场扩繁:这是风险等级 2 的生物(见安全警告)。只使用已登记、经检测的产品。"
+  }
+ },
+ "41": {
+  "safety_warning": {
+   "ms": "Patogen oportunis manusia (kumpulan risiko 2, DSMZ). Ia menyebabkan jangkitan darah, paru-paru, saluran kencing dan luka serta wabak berulang di unit rawatan rapi bayi baru lahir, selalunya tahan antibiotik. Tiada produk ladang berdaftar ditemui. Jangan kultur atau biakkannya di ladang. Jauhkan daripada bayi, pesakit hospital dan orang yang lemah imun. Bukan untuk tanaman makanan yang dimakan mentah, dan jangan guna berhampiran tanaman labu (Serratia berkaitan menyebabkan penyakit yellow vine).",
+   "zh": "人类机会性病原菌(DSMZ 风险等级 2)。可引起血流、肺部、泌尿道和伤口感染,并多次在新生儿重症监护室暴发,常具耐药性。未发现已登记的农用产品。不要在农场培养或扩繁。远离婴儿、住院病人和免疫力低下者。不可用于生吃的食用作物,也不要用于瓜类作物附近(相关的 Serratia 会引起瓜类黄藤病)。"
+  },
+  "propagation_method": {
+   "ms": "Jangan biakkan ini di ladang: ia organisma kumpulan risiko 2 (lihat amaran keselamatan). Guna hanya produk berdaftar yang telah diuji.",
+   "zh": "不要在农场扩繁:这是风险等级 2 的生物(见安全警告)。只使用已登记、经检测的产品。"
+  }
+ },
+ "42": {
+  "safety_warning": {
+   "ms": "Jangan guna di ladang. Burkholderia cepacia (kompleks spesies) ialah patogen manusia kumpulan risiko 2 (DSMZ), sangat berbahaya bagi penghidap fibrosis sista (boleh menyebabkan 'sindrom cepacia' yang membawa maut) dan orang lain yang lemah imun; ia tahan banyak antibiotik dan merebak antara pesakit. US EPA telah membatalkan semua produk biopestisidnya pada 2002–2003 dan kini memerlukan notis sebelum sebarang penggunaan baharu. Jangan kultur, peram atau beli produk yang mengandunginya; guna produk berasaskan Bacillus.",
+   "zh": "不要在农场使用。洋葱伯克霍尔德菌 Burkholderia cepacia(一个种复合群)是风险等级 2 的人类病原菌(DSMZ),对囊性纤维化患者尤其危险(可引起致命的“洋葱伯克霍尔德菌综合征”),对其他免疫力低下者也危险;它对多种抗生素耐药,并可在病人之间传播。美国 EPA 已于 2002–2003 年撤销其全部生物农药产品,现在任何新用途都须事先申报。不要培养、发酵或购买含有它的产品;请改用芽孢杆菌类产品。"
+  },
+  "propagation_method": {
+   "ms": "Jangan biakkan ini di ladang: ia organisma kumpulan risiko 2 (lihat amaran keselamatan). Guna hanya produk berdaftar yang telah diuji.",
+   "zh": "不要在农场扩繁:这是风险等级 2 的生物(见安全警告)。只使用已登记、经检测的产品。"
+  }
+ },
+ "66": {
+  "safety_warning": {
+   "ms": "Kulat kumpulan risiko 2 (TRBA 460 Jerman, sebagai Paecilomyces lilacinus). Ia punca jangkitan mata, paru-paru dan kulit manusia yang diketahui, kebanyakannya pada orang lemah imun tetapi juga pada orang dewasa sihat, dan boleh tumbuh pada suhu badan. Guna produk berdaftar sahaja (cth. strain 251). Pakai sarung tangan, pelindung mata dan topeng habuk (FFP2/N95) semasa mencampur. Orang yang lemah imun, mempunyai implan mata atau luka terbuka tidak patut mengendalikannya. Jangan biakkannya di ladang.",
+   "zh": "风险等级 2 的真菌(德国 TRBA 460,以 Paecilomyces lilacinus 列出)。它是已知的人类眼部、肺部和皮肤感染病原,多见于免疫力低下者,健康成人也有病例,并能在人体体温下生长。只使用已登记产品(如菌株 251)。混配时请戴手套、护目镜和防尘口罩(FFP2/N95)。免疫力低下、有眼内植入物或开放性伤口者不应接触。不要在农场扩繁。"
+  },
+  "propagation_method": {
+   "ms": "Jangan biakkan ini di ladang: ia organisma kumpulan risiko 2 (lihat amaran keselamatan). Guna hanya produk berdaftar yang telah diuji.",
+   "zh": "不要在农场扩繁:这是风险等级 2 的生物(见安全警告)。只使用已登记、经检测的产品。"
+  }
+ },
+ "75": {
+  "safety_warning": {
+   "ms": "Jangan guna, kultur atau sebarkan organisma ini di ladang. Nocardia asteroides ialah patogen manusia kumpulan risiko 2 (DSMZ) dan menyebabkan nokardiosis, yang boleh menjejaskan paru-paru, kulit dan otak, terutamanya pada orang yang lemah imun; ia juga menjangkiti haiwan. Ia tidak sesuai sebagai inokulan ladang, dan tiada produk pertanian berdaftar. Bioremediasi dengannya hanya untuk profesional terlatih dalam keadaan terkawal.",
+   "zh": "不要在农场使用、培养或传播此菌。星形诺卡菌 Nocardia asteroides 是风险等级 2 的人类病原菌(DSMZ),可引起诺卡菌病,累及肺、皮肤和脑,主要见于免疫力低下者;也可感染动物。它不适合作农用接种剂,也没有任何已登记的农用产品。如用于生物修复,只能由受过培训的专业人员在封闭条件下进行。"
+  },
+  "propagation_method": {
+   "ms": "Jangan biakkan ini di ladang: ia organisma kumpulan risiko 2 (lihat amaran keselamatan). Guna hanya produk berdaftar yang telah diuji.",
+   "zh": "不要在农场扩繁:这是风险等级 2 的生物(见安全警告)。只使用已登记、经检测的产品。"
+  }
+ },
+ "38": {
+  "safety_warning": {
+   "ms": "Boleh menyebabkan alahan (TRBA 460: kumpulan risiko 1, tanda A). Jangkitan mata yang jarang berlaku dan jangkitan pada orang lemah imun pernah dilaporkan. Label EPA mewajibkan sarung tangan, baju lengan panjang dan alat pernafasan zarah bagi pencampur dan penyembur. Ia boleh membahayakan lebah madu: jangan sembur ketika lebah sedang mencari makan, dan jauhkan daripada air.",
+   "zh": "可能致敏(TRBA 460:风险等级 1,标注 A)。有罕见眼部感染及免疫力低下者感染的报道。EPA 标签要求混配和施药人员戴手套、穿长袖并佩戴颗粒物呼吸器。可能伤害蜜蜂:蜜蜂采蜜时不要喷施,并避免进入水体。"
+  }
+ },
+ "39": {
+  "safety_warning": {
+   "ms": "Boleh menyebabkan alahan (TRBA 460: kumpulan risiko 1, tanda A). Beberapa jangkitan pernah dilaporkan, terutamanya pada orang lemah imun. Pakai sarung tangan, pelindung mata dan topeng habuk semasa mengendalikan serbuk spora, dan jauhkan daripada kolam dan sungai.",
+   "zh": "可能致敏(TRBA 460:风险等级 1,标注 A)。有少数感染报道,主要见于免疫力低下者。处理孢子粉时请戴手套、护目镜和防尘口罩,并避免进入池塘和溪流。"
+  }
+ },
+ "40": {
+  "safety_warning": {
+   "ms": "Label EPA memberi amaran bahawa pendedahan berulang boleh menyebabkan alahan: pakai sarung tangan kalis air, baju lengan panjang dan alat pernafasan zarah semasa mencampur dan menyembur. Di luar, jangan sembur ketika lebah sedang mencari makan, dan jauhkan daripada air.",
+   "zh": "EPA 标签警告反复接触可致过敏:混配和喷施时请戴防水手套、穿长袖并佩戴颗粒物呼吸器。户外使用时,蜜蜂采蜜期间不要喷施,并避免进入水体。"
+  }
+ },
+ "32": {
+  "safety_warning": {
+   "ms": "Label Actinovate (EPA Reg. 524-641) mewajibkan baju lengan panjang, seluar panjang, kasut dan stoking serta alat pernafasan zarah (N, R atau P-95 atau lebih baik) semasa mencampur; pendedahan berulang kepada produk mikrob boleh menyebabkan alahan.",
+   "zh": "Actinovate 标签(EPA 登记号 524-641)要求混配时穿长袖、长裤、鞋袜并佩戴颗粒物呼吸器(N、R 或 P-95 及以上);反复接触微生物产品可致过敏。"
+  }
+ },
+ "43": {
+  "safety_warning": {
+   "ms": "Patogen oportunis manusia (kumpulan risiko 2, DSMZ/TRBA). Ia menjangkiti pesakit hospital, bayi dan orang yang lemah imun, dan selalunya tahan antibiotik. Jangan kultur atau biakkannya di ladang dan jangan guna produk tidak berdaftar. Jika mengendalikannya, pakai sarung tangan, tutup luka dan basuh tangan. Bukan untuk tanaman makanan yang dimakan mentah.",
+   "zh": "人类机会性病原菌(DSMZ/TRBA 风险等级 2)。可感染住院病人、婴儿和免疫力低下者,且常具多重耐药性。不要在农场培养或扩繁,不要使用未登记的产品。如需接触,请戴手套、包好伤口并洗手。不可用于生吃的食用作物。"
+  },
+  "propagation_method": {
+   "ms": "Jangan biakkan ini di ladang: ia organisma kumpulan risiko 2 (lihat amaran keselamatan). Guna hanya produk berdaftar yang telah diuji.",
+   "zh": "不要在农场扩繁:这是风险等级 2 的生物(见安全警告)。只使用已登记、经检测的产品。"
+  }
+ },
+ "44": {
+  "safety_warning": {
+   "ms": "Patogen oportunis manusia dengan sendirinya, bukan saudara K. pneumoniae yang tidak berbahaya (kumpulan risiko 2, DSMZ/TRBA). Ia menjangkiti pesakit hospital, bayi dan orang yang lemah imun, dan selalunya tahan antibiotik. Jangan kultur atau biakkannya di ladang dan jangan guna produk tidak berdaftar. Jika mengendalikannya, pakai sarung tangan, tutup luka dan basuh tangan. Bukan untuk tanaman makanan yang dimakan mentah.",
+   "zh": "本身就是人类机会性病原菌(并非 K. pneumoniae 的无害农用近亲)(DSMZ/TRBA 风险等级 2)。可感染住院病人、婴儿和免疫力低下者,且常具多重耐药性。不要在农场培养或扩繁,不要使用未登记的产品。如需接触,请戴手套、包好伤口并洗手。不可用于生吃的食用作物。"
+  },
+  "propagation_method": {
+   "ms": "Jangan biakkan ini di ladang: ia organisma kumpulan risiko 2 (lihat amaran keselamatan). Guna hanya produk berdaftar yang telah diuji.",
+   "zh": "不要在农场扩繁:这是风险等级 2 的生物(见安全警告)。只使用已登记、经检测的产品。"
+  }
+ },
+ "69": {
+  "safety_warning": {
+   "ms": "Patogen oportunis manusia (kumpulan risiko 2, DSMZ/TRBA). Ia menjangkiti pesakit hospital, bayi dan orang yang lemah imun, dan selalunya tahan antibiotik. Jangan kultur atau biakkannya di ladang dan jangan guna produk tidak berdaftar. Jika mengendalikannya, pakai sarung tangan, tutup luka dan basuh tangan. Bukan untuk tanaman makanan yang dimakan mentah. Ia pernah ditemui pada sayur berdaun hidroponik.",
+   "zh": "人类机会性病原菌(DSMZ/TRBA 风险等级 2)。可感染住院病人、婴儿和免疫力低下者,且常具多重耐药性。不要在农场培养或扩繁,不要使用未登记的产品。如需接触,请戴手套、包好伤口并洗手。不可用于生吃的食用作物。曾在水培叶菜上检出。"
+  },
+  "propagation_method": {
+   "ms": "Jangan biakkan ini di ladang: ia organisma kumpulan risiko 2 (lihat amaran keselamatan). Guna hanya produk berdaftar yang telah diuji.",
+   "zh": "不要在农场扩繁:这是风险等级 2 的生物(见安全警告)。只使用已登记、经检测的产品。"
+  }
+ },
+ "70": {
+  "safety_warning": {
+   "ms": "Patogen oportunis manusia (kumpulan risiko 2, DSMZ/TRBA). Ia menjangkiti pesakit hospital, bayi dan orang yang lemah imun, dan selalunya tahan antibiotik. Jangan kultur atau biakkannya di ladang dan jangan guna produk tidak berdaftar. Jika mengendalikannya, pakai sarung tangan, tutup luka dan basuh tangan. Bukan untuk tanaman makanan yang dimakan mentah.",
+   "zh": "人类机会性病原菌(DSMZ/TRBA 风险等级 2)。可感染住院病人、婴儿和免疫力低下者,且常具多重耐药性。不要在农场培养或扩繁,不要使用未登记的产品。如需接触,请戴手套、包好伤口并洗手。不可用于生吃的食用作物。"
+  },
+  "propagation_method": {
+   "ms": "Jangan biakkan ini di ladang: ia organisma kumpulan risiko 2 (lihat amaran keselamatan). Guna hanya produk berdaftar yang telah diuji.",
+   "zh": "不要在农场扩繁:这是风险等级 2 的生物(见安全警告)。只使用已登记、经检测的产品。"
+  }
+ },
+ "73": {
+  "safety_warning": {
+   "ms": "Patogen oportunis manusia (kumpulan risiko 2, DSMZ/TRBA). Ia menjangkiti pesakit hospital, bayi dan orang yang lemah imun, dan selalunya tahan antibiotik. Jangan kultur atau biakkannya di ladang dan jangan guna produk tidak berdaftar. Jika mengendalikannya, pakai sarung tangan, tutup luka dan basuh tangan. Bukan untuk tanaman makanan yang dimakan mentah.",
+   "zh": "人类机会性病原菌(DSMZ/TRBA 风险等级 2)。可感染住院病人、婴儿和免疫力低下者,且常具多重耐药性。不要在农场培养或扩繁,不要使用未登记的产品。如需接触,请戴手套、包好伤口并洗手。不可用于生吃的食用作物。"
+  },
+  "propagation_method": {
+   "ms": "Jangan biakkan ini di ladang: ia organisma kumpulan risiko 2 (lihat amaran keselamatan). Guna hanya produk berdaftar yang telah diuji.",
+   "zh": "不要在农场扩繁:这是风险等级 2 的生物(见安全警告)。只使用已登记、经检测的产品。"
+  }
+ },
+ "5": {
+  "safety_warning": {
+   "ms": "Kulat kumpulan risiko 2 (TRBA 460 Jerman). Ia boleh tumbuh pada suhu badan (40–42 °C) dan pernah menyebabkan jangkitan serius, kadangkala maut, pada orang yang lemah imun; strain tanah tidak berbeza daripada strain klinikal dalam ciri yang diuji. Tiada produk berdaftar. Jangan biakkannya di ladang; guna produk Trichoderma berdaftar. Pakai sarung tangan dan topeng habuk, dan jauhkan daripada orang yang lemah imun.",
+   "zh": "风险等级 2 的真菌(德国 TRBA 460)。它能在人体体温(40–42 °C)下生长,曾在免疫力低下者中引起严重甚至致命的感染;所测性状上土壤菌株与临床菌株并无差异。没有已登记的产品。不要在农场扩繁;请改用已登记的木霉产品。请戴手套和防尘口罩,并远离免疫力低下者。"
+  },
+  "propagation_method": {
+   "ms": "Jangan biakkan ini di ladang: ia organisma kumpulan risiko 2 (lihat amaran keselamatan). Guna hanya produk berdaftar yang telah diuji.",
+   "zh": "不要在农场扩繁:这是风险等级 2 的生物(见安全警告)。只使用已登记、经检测的产品。"
+  }
+ },
+ "56": {
+  "safety_warning": {
+   "ms": "Jangan kultur, biak atau sebarkan yis ini di ladang atau dalam kompos, dan jangan gunakannya sebagai pengaktif kompos. Candida tropicalis ialah patogen manusia kumpulan risiko 2 (DSMZ) dalam senarai keutamaan tinggi kulat berbahaya WHO 2022. Jangkitan invasif membunuh lebih separuh pesakit, dan ketahanan terhadap ubat antikulat semakin meningkat. Elakkan sebarang produk yang mendakwa mengandunginya. Penghidap diabetes, pesakit yang menjalani rawatan kanser, orang lemah imun atau yang mempunyai luka terbuka paling berisiko.",
+   "zh": "不要在农场或堆肥中培养、扩繁或传播这种酵母,也不要把它当作堆肥促进剂。热带假丝酵母 Candida tropicalis 是风险等级 2 的人类病原菌(DSMZ),被列入世卫组织 2022 年危险真菌高优先级名单。侵袭性感染的病死率超过一半,且对抗真菌药的耐药性正在上升。避免使用任何声称含有它的产品。糖尿病患者、接受癌症治疗者、免疫力低下者或有开放性伤口者风险最高。"
+  },
+  "propagation_method": {
+   "ms": "Jangan biakkan ini di ladang: ia organisma kumpulan risiko 2 (lihat amaran keselamatan). Guna hanya produk berdaftar yang telah diuji.",
+   "zh": "不要在农场扩繁:这是风险等级 2 的生物(见安全警告)。只使用已登记、经检测的产品。"
+  }
+ },
+ "57": {
+  "safety_warning": {
+   "ms": "Kumpulan risiko 2, menghasilkan toksin (DSMZ: RG 2 'T'). Banyak strain menghasilkan mikotoksin fumonisin B2 dan okratoksin A, dan anda tidak dapat memastikan di ladang sama ada strain anda menghasilkannya. Ia menyebabkan jangkitan telinga pada orang sihat dan jangkitan paru-paru pada orang yang mudah terdedah; spora menyebabkan alahan dan asma. Ia juga patogen tanaman (kulapuk hitam bawang dan bawang putih, reput mahkota kacang tanah). Jangan biakkannya dalam dulang terbuka di ladang. Beli produk komersial yang diuji sahaja; semasa mengendalikan spora pakai topeng N95/P2, sarung tangan dan pelindung mata, dan jauhkan daripada makanan dan makanan ternakan.",
+   "zh": "风险等级 2,可产毒素(DSMZ:RG 2 'T')。许多菌株会产生真菌毒素伏马毒素 B2 和赭曲霉毒素 A,而在农场无法判断你的菌株是否产毒。它可使健康人患耳部感染,使易感人群患肺部感染;孢子可引起过敏和哮喘。它也是作物病原菌(洋葱和大蒜黑霉病、花生冠腐病)。不要在农场用敞开托盘培养。只购买经检测的商业产品;处理孢子时请戴 N95/P2 口罩、手套和护目镜,并远离食品和饲料。"
+  },
+  "propagation_method": {
+   "ms": "Jangan biakkan ini di ladang: ia organisma kumpulan risiko 2 (lihat amaran keselamatan). Guna hanya produk berdaftar yang telah diuji.",
+   "zh": "不要在农场扩繁:这是风险等级 2 的生物(见安全警告)。只使用已登记、经检测的产品。"
+  }
+ },
+ "58": {
+  "safety_warning": {
+   "ms": "Anggap sama seperti Aspergillus niger: kumpulan risiko 2, menghasilkan toksin (DSMZ: RG 2 'T'). Banyak strain menghasilkan mikotoksin fumonisin B2 dan okratoksin A, dan anda tidak dapat memastikan di ladang sama ada strain anda menghasilkannya. Ia menyebabkan jangkitan telinga pada orang sihat dan jangkitan paru-paru pada orang yang mudah terdedah; spora menyebabkan alahan dan asma. Ia juga patogen tanaman (kulapuk hitam bawang dan bawang putih, reput mahkota kacang tanah). Jangan biakkannya dalam dulang terbuka di ladang. Beli produk komersial yang diuji sahaja; semasa mengendalikan spora pakai topeng N95/P2, sarung tangan dan pelindung mata, dan jauhkan daripada makanan dan makanan ternakan.",
+   "zh": "按黑曲霉 Aspergillus niger 对待:风险等级 2,可产毒素(DSMZ:RG 2 'T')。许多菌株会产生真菌毒素伏马毒素 B2 和赭曲霉毒素 A,而在农场无法判断你的菌株是否产毒。它可使健康人患耳部感染,使易感人群患肺部感染;孢子可引起过敏和哮喘。它也是作物病原菌(洋葱和大蒜黑霉病、花生冠腐病)。不要在农场用敞开托盘培养。只购买经检测的商业产品;处理孢子时请戴 N95/P2 口罩、手套和护目镜,并远离食品和饲料。"
+  },
+  "propagation_method": {
+   "ms": "Jangan biakkan ini di ladang: ia organisma kumpulan risiko 2 (lihat amaran keselamatan). Guna hanya produk berdaftar yang telah diuji.",
+   "zh": "不要在农场扩繁:这是风险等级 2 的生物(见安全警告)。只使用已登记、经检测的产品。"
+  }
+ },
+ "49": {
+  "safety_warning": {
+   "ms": "Sesetengah sianobakteria (termasuk Dolichospermum, dahulunya Anabaena planktonik, dan Nostoc) boleh menghasilkan toksin hati dan saraf. Guna inokulum daripada pembekal yang dikenali, jangan biarkan manusia atau ternakan minum air yang berbuih biru-hijau tebal, dan pakai sarung tangan semasa mengendalikan bahan alga basah.",
+   "zh": "部分蓝藻(包括 Dolichospermum,原浮游型 Anabaena,以及 Nostoc)可产生肝毒素和神经毒素。请使用来源可靠的接种剂,不要让人或牲畜饮用有厚层蓝绿色浮沫的水,处理湿藻体时请戴手套。"
+  }
+ },
+ "34": {
+  "safety_warning": {
+   "ms": "'Serum LAB' buatan sendiri (air basuhan beras dan susu) ialah kultur campuran yang tidak terkawal. Satu kajian Universiti Hawai'i (2023) tidak menemui Lactobacillus di dalamnya, tetapi menemui patogen oportunis seperti Acinetobacter baumannii dan Bacillus cereus. Guna kultur pemula yang diketahui, jangan guna pada tanaman makanan yang dimakan mentah, dan basuh tangan.",
+   "zh": "自制“乳酸菌血清”(洗米水加牛奶)是不受控制的混合培养物。夏威夷大学 2023 年的研究在其中没有发现乳杆菌,却发现了鲍曼不动杆菌 Acinetobacter baumannii 和蜡样芽孢杆菌 Bacillus cereus 等机会性病原菌。请使用来源明确的菌种,不要用于生吃的食用作物,并注意洗手。"
+  }
+ },
+ "35": {
+  "safety_warning": {
+   "ms": "'Serum LAB' buatan sendiri (air basuhan beras dan susu) ialah kultur campuran yang tidak terkawal. Satu kajian Universiti Hawai'i (2023) tidak menemui Lactobacillus di dalamnya, tetapi menemui patogen oportunis seperti Acinetobacter baumannii dan Bacillus cereus. Guna kultur pemula yang diketahui, jangan guna pada tanaman makanan yang dimakan mentah, dan basuh tangan.",
+   "zh": "自制“乳酸菌血清”(洗米水加牛奶)是不受控制的混合培养物。夏威夷大学 2023 年的研究在其中没有发现乳杆菌,却发现了鲍曼不动杆菌 Acinetobacter baumannii 和蜡样芽孢杆菌 Bacillus cereus 等机会性病原菌。请使用来源明确的菌种,不要用于生吃的食用作物,并注意洗手。"
+  }
+ },
+ "20": {
+  "safety_warning": {
+   "ms": "Risiko rendah bagi pekerja sihat (kumpulan risiko 1), tetapi jangkitan darah yang jarang berlaku, termasuk satu kematian, pernah dilaporkan pada pesakit tenat, dan ia pernah ditemui pada penghidap fibrosis sista. Orang yang lemah imun atau berpenyakit paru-paru tidak patut mengendalikan kultur pekat.",
+   "zh": "对健康人员风险低(风险等级 1),但曾在重症病人中报告罕见的血流感染(包括一例死亡),也曾在囊性纤维化患者体内检出。免疫力低下或患肺病者不应接触浓缩培养物。"
+  }
+ },
+ "55": {
+  "safety_warning": {
+   "ms": "Risiko rendah bagi pekerja sihat, tetapi kira-kira 110 jangkitan jarang pernah dilaporkan, kebanyakannya jangkitan darah pada pesakit hospital yang memakai kateter atau lemah imun. Orang sebegini tidak patut mengendalikan kultur pekat.",
+   "zh": "对健康人员风险低,但已报告约 110 例罕见感染,多为留置导管或免疫力低下的住院病人的血流感染。这类人群不应接触浓缩培养物。"
+  }
+ }
+}).forEach(([id, f]) => { MICROBE_I18N[id] = Object.assign(MICROBE_I18N[id] || {}, f); });
+// Field corrections from the same audit.
+Object.entries({
+ "5": {
+  "application": {
+   "ms": [
+    "Siraman tanah"
+   ],
+   "zh": [
+    "土壤浇灌"
+   ]
+  },
+  "propagation_notes": {
+   "ms": "Jangan biakkan di ladang. T. longibrachiatum ialah kulat kumpulan risiko 2 yang tumbuh pada suhu badan dan pernah menyebabkan jangkitan maut pada orang yang lemah imun. Pilih produk Trichoderma berdaftar.",
+   "zh": "不要在农场扩繁。长枝木霉 T. longibrachiatum 是风险等级 2 的真菌,能在人体体温下生长,曾在免疫力低下者中引起致命感染。请改用已登记的木霉产品。"
+  }
+ },
+ "32": {
+  "benefits": {
+   "ms": [
+    "Natamisin dan sebatian antikulat lain",
+    "Membantu nodulasi Rhizobium (makmal)",
+    "Penjajahan zon akar"
+   ],
+   "zh": [
+    "纳他霉素及其他抗真菌化合物",
+    "促进根瘤菌结瘤(实验室)",
+    "根区定殖"
+   ]
+  },
+  "notes": {
+   "ms": "Produk komersial berdaftar (Actinovate, EPA Reg. 524-641). Hanya cairkan dan aplikasikan. Jangka hayat pada label ialah 12 bulan dari tarikh pembuatan. · Dalam ujian makmal ia meningkatkan nodulasi Rhizobium pada kacang pis; tiada bukti ia membantu mikoriza.",
+   "zh": "已登记商业产品(Actinovate,EPA 登记号 524-641)。直接稀释施用即可。标签保质期为生产后 12 个月。· 实验室试验中可增加豌豆根瘤菌结瘤;没有证据表明它有助于菌根。"
+  }
+ },
+ "34": {
+  "notes": {
+   "ms": "L. plantarum tulen ialah mikrob makanan dan silaj yang selamat. 'Serum LAB' buatan sendiri (air basuhan beras + susu) adalah berbeza: satu kajian Universiti Hawai'i (2023) tidak menemui Lactobacillus di dalamnya, tetapi menemui patogen oportunis. Guna kultur pemula yang diketahui jika boleh. · Digunakan dalam JADAM/Pertanian Semula Jadi Korea (serum LAB). Aplikasi dicairkan 1:1000.",
+   "zh": "纯的植物乳杆菌是安全的食品和青贮微生物。自制“乳酸菌血清”(洗米水 + 牛奶)则不同:夏威夷大学 2023 年的研究在其中没有发现乳杆菌,却发现了机会性病原菌。尽量使用来源明确的菌种。· 用于 JADAM/韩国自然农法(乳酸菌血清)。稀释 1:1000 施用。"
+  },
+  "propagation_method": {
+   "ms": "Kaedah serum LAB: air beras yang ditapai (1 bahagian) + susu segar (10 bahagian) → 3–5 hari → kumpul serum kuning; simpan dalam peti sejuk; guna pada 1:1000. Awas: ini menghasilkan kultur campuran yang tidak terkawal, bukan kultur L. plantarum tulen (Universiti Hawai'i 2023).",
+   "zh": "乳酸菌血清法:发酵洗米水(1 份)+ 鲜奶(10 份)→ 3–5 天 → 收集黄色乳清;冷藏保存;按 1:1000 使用。注意:这样得到的是不受控制的混合菌,并非纯的植物乳杆菌培养物(夏威夷大学 2023)。"
+  }
+ },
+ "35": {
+  "notes": {
+   "ms": "L. acidophilus ialah probiotik usus dan tenusu; tiada ujian tanaman dengannya ditemui, dan ia tidak mungkin tumbuh dalam serum LAB air beras (ia memerlukan suhu hangat dan oksigen rendah). · Guna pemula tenusu atau probiotik jika mahukan spesies ini.",
+   "zh": "嗜酸乳杆菌是肠道和乳制品益生菌;未找到其作物试验,也不太可能在洗米水乳酸菌血清中生长(它需要温暖和低氧)。· 如需此菌种,请使用乳品或益生菌菌种。"
+  },
+  "propagation_method": {
+   "ms": "Tidak dihasilkan dengan pasti oleh serum LAB air beras + susu (Universiti Hawai'i 2023 tidak menemui Lactobacillus di dalamnya). Guna pemula tenusu atau probiotik komersial.",
+   "zh": "洗米水 + 牛奶的乳酸菌血清不能可靠地产生此菌(夏威夷大学 2023 年未在其中发现乳杆菌)。请使用商业乳品或益生菌菌种。"
+  },
+  "activation_method": {
+   "ms": "Guna kultur pemula tenusu atau probiotik komersial.",
+   "zh": "使用商业乳品或益生菌菌种。"
+  }
+ },
+ "40": {
+  "benefits": {
+   "ms": [
+    "Jangkitan larva lalat putih",
+    "Penindasan afid",
+    "Perlukan kelembapan tinggi untuk menjangkiti"
+   ],
+   "zh": [
+    "感染粉虱幼虫",
+    "抑制蚜虫",
+    "需高湿度才能侵染"
+   ]
+  },
+  "notes": {
+   "ms": "Kini dinamakan Cordyceps fumosorosea. Label PFR-97 menekankan kelembapan tinggi (80% atau lebih selama 8–10 jam) untuk jangkitan; tiada sumber bahawa ia lebih tahan UV daripada Beauveria. Guna dalam tempoh 30 hari selepas dibuka. · Sembur pada waktu petang atau semasa kelembapan tinggi.",
+   "zh": "现名 Cordyceps fumosorosea(玫烟色虫草)。PFR-97 标签强调侵染需要高湿度(80% 以上持续 8–10 小时);没有资料表明它比白僵菌更耐紫外线。开封后 30 天内用完。· 在傍晚或湿度高时喷施。"
+  },
+  "activation_method": {
+   "ms": "Cairkan dalam air. Aplikasi serta-merta, sebaiknya pada waktu petang atau semasa kelembapan tinggi.",
+   "zh": "用水稀释后立即施用,最好在傍晚或湿度高时。"
+  }
+ },
+ "56": {
+  "benefits": {
+   "ms": [
+    "Tidak disyorkan: patogen manusia (lihat amaran keselamatan)"
+   ],
+   "zh": [
+    "不推荐:人类病原菌(见安全警告)"
+   ]
+  },
+  "application": {
+   "ms": [
+    "Jangan guna"
+   ],
+   "zh": [
+    "请勿使用"
+   ]
+  },
+  "notes": {
+   "ms": "Bukan pengaktif kompos yang selamat. Candida tropicalis ialah patogen manusia kumpulan risiko 2 dalam senarai kulat keutamaan tinggi WHO. Guna yis yang selamat seperti Saccharomyces cerevisiae.",
+   "zh": "不是安全的堆肥促进剂。热带假丝酵母是风险等级 2 的人类病原菌,列入世卫组织高优先级真菌名单。请改用安全的酵母,如酿酒酵母 Saccharomyces cerevisiae。"
+  },
+  "propagation_notes": {
+   "ms": "Jangan biak atau tambah ke dalam kompos atau bokashi.",
+   "zh": "不要扩繁,也不要加入堆肥或波卡西发酵。"
+  },
+  "activation_method": {
+   "ms": "Jangan guna.",
+   "zh": "请勿使用。"
+  }
+ },
+ "57": {
+  "propagation_notes": {
+   "ms": "Jangan tumbuhkan A. niger dalam dulang terbuka di ladang: banyak strain menghasilkan okratoksin A atau fumonisin B2, anda tidak dapat mengujinya di ladang, dan penuaian melepaskan awan spora. Beli produk komersial yang diuji.",
+   "zh": "不要在农场用敞开托盘培养黑曲霉:许多菌株会产生赭曲霉毒素 A 或伏马毒素 B2,农场无法检测,收获时还会扬起大量孢子。请购买经检测的商业产品。"
+  },
+  "notes": {
+   "ms": "Kulat pelarut fosfat yang kuat, tetapi strain penghasil toksin adalah biasa: guna hanya produk komersial yang diuji, bukan bahan yang ditumbuhkan di ladang. · Juga patogen tanaman (kulapuk hitam bawang dan bawang putih, reput mahkota kacang tanah).",
+   "zh": "溶磷能力强的真菌,但产毒菌株很常见:只使用经检测的商业产品,不要用农场自培材料。· 也是作物病原菌(洋葱和大蒜黑霉病、花生冠腐病)。"
+  }
+ },
+ "58": {
+  "propagation_notes": {
+   "ms": "Bahaya sama seperti A. niger (kebanyakan strain 'A. awamori' ialah A. niger, dan strain rujukan ATCC 22342 menghasilkan okratoksin A dan fumonisin B2). Jangan tumbuhkannya di ladang; beli produk komersial yang diuji.",
+   "zh": "危害与黑曲霉相同(多数“泡盛曲霉”菌株实为黑曲霉,参考菌株 ATCC 22342 会产生赭曲霉毒素 A 和伏马毒素 B2)。不要在农场培养;请购买经检测的商业产品。"
+  },
+  "notes": {
+   "ms": "Guna hanya produk komersial yang diuji; bahan yang ditumbuhkan di ladang tidak dapat diperiksa untuk toksin. · 'A. awamori' bukan nama yang stabil: kebanyakan strain ialah A. niger.",
+   "zh": "只使用经检测的商业产品;农场自培材料无法检测毒素。· “泡盛曲霉 A. awamori”不是稳定的名称:多数菌株实为黑曲霉。"
+  }
+ },
+ "74": {
+  "benefits": {
+   "ms": [
+    "Aktinomiset penghasil antibiotik",
+    "Kawalan biologi aktinomiset",
+    "Pembantu nodulasi Rhizobium"
+   ],
+   "zh": [
+    "产抗生素的放线菌",
+    "放线菌生物防治",
+    "根瘤菌结瘤辅助菌"
+   ]
+  },
+  "notes": {
+   "ms": "Aktinomiset mesofilik (bukan termofilik), biasa dalam tanah dan kompos. Ia tidak mengikat nitrogen sendiri tetapi hidup di dalam nodul kekacang dan membantu nodulasi dalam ujian rumah hijau. · Ditemui di dalam nodul — sinergi dengan Rhizobium.",
+   "zh": "中温放线菌(并非嗜热菌),常见于土壤和堆肥中。它本身不固氮,但生活在豆科根瘤内,温室试验中可促进结瘤。· 存在于根瘤内部 — 与根瘤菌协同。"
+  }
+ }
+}).forEach(([id, f]) => { MICROBE_I18N[id] = Object.assign(MICROBE_I18N[id] || {}, f); });
 
 // Get a translated field value for a microbe, with English fallback.
 //
@@ -12698,6 +13076,12 @@ Object.assign(STRINGS, {
   // Crop names (used for documentedCrops chips). Malaysian local names
   // preserved in MS where they exist; standard ZH agricultural translations.
   'cropLabel.alder':         { en: 'alder',        ms: 'alder',         zh: '桤木' },
+  'cropLabel.alfalfa':       { en: 'alfalfa',      ms: 'alfalfa',       zh: '紫花苜蓿' },
+  'cropLabel.chickpea':      { en: 'chickpea',     ms: 'kacang kuda',   zh: '鹰嘴豆' },
+  'cropLabel.common bean':   { en: 'common bean',  ms: 'kacang buncis', zh: '菜豆' },
+  'cropLabel.faba bean':     { en: 'faba bean',    ms: 'kacang fava',   zh: '蚕豆' },
+  'cropLabel.lentil':        { en: 'lentil',       ms: 'kacang dal',    zh: '小扁豆' },
+  'cropLabel.pea':           { en: 'pea',          ms: 'kacang pis',    zh: '豌豆' },
   'cropLabel.banana':        { en: 'banana',       ms: 'pisang',        zh: '香蕉' },
   'cropLabel.cassava':       { en: 'cassava',      ms: 'ubi kayu',      zh: '木薯' },
   'cropLabel.chili':         { en: 'chili',        ms: 'cili',          zh: '辣椒' },
