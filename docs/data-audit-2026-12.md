@@ -104,6 +104,20 @@ Each AMIS record was compared with the sourced values in MicrobeScope (`data/fac
 - **Oxygen:** *Priestia megaterium* aerobic (was facultative); *L. acidophilus* microaerophilic (was facultative); *Candida tropicalis* facultative (was aerobic; it ferments glucose).
 - **Advisor:** the *T. atroviride* highland reason now says it grows at 5–30 °C (strain SC1), not "optimum 20 °C".
 
+## Currency check (December 2026)
+Names, classification, product registrations and company names were checked against current sources (LPSN, Species Fungorum / Catalogue of Life, the US EPA product database, the Bio-Pesticides DataBase, company pages). Changes:
+
+- **Newer species names** (the display name and id stay the same): *Lactiplantibacillus plantarum* (was *Lactobacillus plantarum*), *Ensifer meliloti* (was *Sinorhizobium meliloti*), *Linnemannia elongata* (was *Mortierella elongata*), *Akanthomyces lecanii* (was *Lecanicillium lecanii*). Their dose classes and italics still work.
+- **Classification (LPSN):** family Bartonellaceae for *Mesorhizobium* and *Phyllobacterium*; order Rhodospirillales for *Gluconacetobacter* and *Gluconobacter*; order Spirillales for *Nitrosomonas*; family Nodulariaceae for *Trichormus*.
+- **Actinovate (*Streptomyces lydicus*):** the US registration moved to Novozymes BioAg (now Novonesis) as EPA Reg. 73314-20 in 2019. The current label gives a 24-month shelf life and requires a respirator with an R or P filter. Notes and safety warning updated (en, ms, zh).
+- **Companies:** Novozymes is now Novonesis (*B. japonicum*, *P. bilaiae*); Chr. Hansen is now Novonesis (*L. acidophilus* LA-5); Italpollina is now Hello Nature.
+- **Strain labels corrected:** *S. maltophilia* K279a is not the type strain (that is ATCC 13637); *L. enzymogenes* C3 is a research strain (the type strain is ATCC 29487).
+- ***R. leguminosarum* notes:** hosts corrected to pea, lentil, faba bean and common bean (en, ms, zh); the notes still listed soybean, groundnut and cowpea.
+
+Checked and still current: the US registrations of Serenade, Sonata, Taegro, Double Nickel, DiPel, XenTari, Novodor, VectoBac, Gnatrol, Agree, Javelin, Thuricide, Aquabac, T-22, SoilGard, Prestop, BotaniGard (GHA), balEnce and PFR-97; the EU approvals of the main *Trichoderma*, *Beauveria*, *Metarhizium*, *Lecanicillium* and *Purpureocillium* strains (Bio-Pesticides DataBase, June 2026).
+
+Not verified (sites block scripts or gave no answer): EU status of the *Bacillus* strains, Canadian registrations, Lallemand products, the current owner of Prophyta (*P. lilacinum*), Polyversum's US registration, and whether the *B. cepacia* product's company was Helena Chemical or Stine Microbial Products. Novonesis has announced that Rovensa Next will sell Cell-Tech, TagTeam and Optimize in the US from the 2027 season; this is not reflected yet.
+
 ## Not changed, but not supported by sources
 Most of the AMIS handling numbers have no published source and should be treated as rough guides, not facts. Since December 2026 the app marks them as **Estimate** (en: Estimate, ms: Anggaran, zh: 估计值) in the microbe details, on the library cards, in the copy/WhatsApp text and in the Excel exports, and spray-window hours are shown with "~". pH ranges are marked as estimates except for the 7 microbes whose range matches a source (ids 3, 5, 8, 13, 30, 34, 52). The estimated fields are:
 - shelf life tables, opened and diluted shelf life
