@@ -60,6 +60,50 @@ Every field of the AMIS microbe records was checked against published sources: c
   - Growth temperatures corrected where the type strain data disagree (no growth at 10 °C for *B. subtilis*, *B. pumilus*, *P. polymyxa*; *B. cereus* grows from 4 °C; *B. velezensis* up to 45 °C). *B. amyloliquefaciens*, *B. velezensis* and *B. pumilus* are aerobic, not facultative.
 - Strain IDs, products and companies corrected for: *T. harzianum*, *T. viride*, *T. atroviride*, *T. longibrachiatum*, *Clonostachys rosea*, *Azotobacter vinelandii*, *Azospirillum lipoferum*, *R. leguminosarum*, *Bradyrhizobium japonicum*, *Gluconacetobacter*, *Anabaena azollae*, *S. meliloti*, *M. ciceri*, *Serratia marcescens*, *S. griseus*, *S. viridosporus*, *S. lydicus*, *Beauveria*, *Metarhizium*, *Pochonia*, *C. tropicalis*, *A. niger*, *A. awamori*.
 
+## Third pass: checked against the MicrobeScope fact check (December 2026)
+Each AMIS record was compared with the sourced values in MicrobeScope (`data/facts.js`, checked against its sources in December 2026). Changes:
+
+- **Bug fixed from the renames.** After *Isaria*, *Rhodobacter* and *Piriformospora* were renamed, the app no longer recognised *Cordyceps fumosorosea* as an insect-killing fungus, *Cereibacter sphaeroides* as a photosynthetic bacterium or *Serendipita indica* as a phosphate solubiliser, so their dose classes were wrong. Fixed. The new genus names are also italicised now.
+- **Latin names** made to match their genus: *Cereibacter sphaeroides*, *Cordyceps fumosorosea*, *Trichormus azollae* (with order Nostocales, family Nostocaceae).
+- **Current classification** (LPSN): order Caryophanales for the 13 *Bacillus*/*Paenibacillus* records (Bacillales is now a synonym); Kitasatosporales for *Streptomyces*; family Azotobacteraceae for *Azotobacter*; Nitrobacteraceae for *Bradyrhizobium*; Paracoccaceae for *Cereibacter*; Aspergillaceae for *Aspergillus* and *Penicillium*; order Peronosporales for *Pythium*.
+- ***Arthrobacter globiformis* is not cold-loving.** The type strain grows at 22–41 °C, best at 28 °C, and not at 10 or 15 °C (BacDive). Temperature changed from 4/20/30 to 22/28/41 °C. The "cryophilic / cold-adapted / highland" text (en, ms, zh) is removed, and the advisor no longer recommends it for highland farms.
+- **Growth ranges** changed where a source contradicts AMIS (min/opt/max °C unless marked pH):
+
+  | Microbe | Was | Now | Source |
+  |---|---|---|---|
+  | *T. harzianum* | opt 25 | opt 30 | Chaverri et al. 2015 |
+  | *T. viride* | opt 22 | opt 25 | Jaklitsch et al. 2006 |
+  | *T. asperellum* | opt 27; pH 5/6.5/8 | opt 30; pH 4.5/5.5/8.5 | Begoude et al. 2007 |
+  | *T. atroviride* | opt 20 | opt 25 | US Patent 8,431,120 (strain SC1) |
+  | *T. longibrachiatum* | opt 35; pH min 5, opt 7 | opt 30; pH min 2, opt 4 | Antal et al. 2005 |
+  | *B. velezensis* | pH 5.5–8.8 | pH 5–10 | Ruiz-Garcia et al. 2005 |
+  | *B. licheniformis* | opt 37 | opt 30 | Canada screening assessment; VetBact |
+  | *B. thuringiensis* | min 15 | min 10 | Miller et al. 2016 |
+  | *B. cereus* | pH 5–8.5 | pH 4.9–9.3 | US FDA Bad Bug Book |
+  | *A. lipoferum* | max 40 | max 41 | BacDive |
+  | *R. leguminosarum* | max 35 | max 37 | BacDive |
+  | *P. aeruginosa* | 15–42; pH min 4.5 | 7–44; pH min 5 | BacDive |
+  | *S. griseus* | min 15 | min 10 | BacDive |
+  | *L. plantarum* | min 15; pH 4–7 | min 12; pH 3.4–8.8 | BacDive; Giraud et al. 1991 |
+  | *L. acidophilus* | max 43 | max 45 | Gao et al. 2022; BacDive |
+  | *Beauveria bassiana* | 15–32 | 8–35 | Fargues et al. 1997 |
+  | *B. cepacia* | min 15 | min 5 | BacDive |
+  | *E. cloacae* | 15–40 | 10–41 | BacDive |
+  | *K. variicola* | min 20 | min 10 | BacDive |
+  | *P. elgii* | pH 5.5–8 | pH 6–8.5 | BacDive |
+  | *S. cerevisiae* | 15/30/40; pH opt 6 | 2.8/32.3/45.4; pH opt 4.5 | Salvadó et al. 2011 |
+  | *Y. lipolytica* | max 37 | max 34 | Zieniuk & Fabiszewska 2019 |
+  | *A. niger* | 15/30/42 | 6/35/47 | Canada screening assessment |
+  | *A. awamori* | 20/35/42 | 6/35/47 | Canada screening assessment |
+  | *C. fimi* | opt 30, max 40 | opt 28, max 41 | BacDive |
+  | *P. lilacinum* | 15–37 | 8–38 | Wikipedia (isolate data) |
+  | *S. maltophilia* | 10–40 | 25–42 (no growth at 10 °C) | BacDive |
+  | *S. paucimobilis* | min 10 | min 25 (no growth at 10 °C) | BacDive |
+
+  Where BacDive gives only tested points (for example "grows at 25 °C, not at 10 °C"), AMIS was changed only if its value contradicts them.
+- **Oxygen:** *Priestia megaterium* aerobic (was facultative); *L. acidophilus* microaerophilic (was facultative); *Candida tropicalis* facultative (was aerobic; it ferments glucose).
+- **Advisor:** the *T. atroviride* highland reason now says it grows at 5–30 °C (strain SC1), not "optimum 20 °C".
+
 ## Not changed, but not supported by sources
 Most of the AMIS handling numbers have no published source and should be treated as rough guides, not facts:
 - shelf life tables, opened and diluted shelf life
