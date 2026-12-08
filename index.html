@@ -4803,11 +4803,12 @@ const MICROBES = [
     benefits:["Broad-spectrum fungal suppression","Iturin & surfactin production","ISR inducer","Heat-stable endospores"],
     application:["Foliar spray","Seed coating","Soil drench","Fertigation"],
     uv_resistance:"high", heat_resistance:"high", drought_resistance:"high", salt_resistance:"high",
-    temp:{min:10,opt:30,max:55}, ph:{min:5.5,opt:7.0,max:8.5},
+    temp:{min:22,opt:30,max:55}, ph:{min:5.5,opt:7.0,max:8.5},
     soil_survival_days:180, leaf_survival_hours:72,
     shelf_life:{liquid:"12 months",powder:"24 months",freeze_dried:"36 months"},
     shelf_life_opened:{liquid:"3 months",powder:"6 months"},shelf_life_diluted_hours:48,storage_conditions:"Room temp OK. Spores very stable. Avoid moisture.",fermentation:{type:"liquid",temp:"28–37°C",ph:"6.5–7.5",duration:"18–36 hrs",medium:"Glucose + yeast extract"},drying_method:"spray_dry",carrier:"Talc / bentonite", propagation_category:"needs_activation",activation_method:"Rehydrate powder in water 30 min before use. Add 1–2% molasses for best results.",propagation_method:"Can multiply in molasses medium but CFU uncontrolled — not recommended for farm propagation.",propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥90%",shelf_life_temps:{c4:"36 months",c25:"24 months",c35:"12 months",c45:"4 months"}, storage_temp:"<30°C", colonisation:"strong", avoid_with:[], oxygen:"facultative", source:"soil", repro_speed:"fast", pesticide_compat:"safe", notes:"Spores are dormant — need water and warmth to activate. Molasses provides carbon for faster activation. Use within 4–6h of mixing. Do NOT propagate without lab — you cannot verify CFU or purity. · Most versatile biocontrol agent. Spore-forming — highly stable in formulation.",
-    strains:[{id:"QST 713",product:"Serenade ASO/Max",company:"Bayer",notes:"Most widely registered; iturin-A producer; OMRI listed"},{id:"GB03",product:"Kodiak/Companion",company:"Bayer/Growth Products",notes:"Root coloniser; strong ISR inducer"},{id:"MBI 600",product:"Subtilex",company:"Becker Underwood",notes:"Seed treatment; Fusarium & Rhizoctonia"},{id:"FZB24",product:"Taegro/RhizoVital",company:"Novozymes/ABiTEP",notes:"PGPR focus; strong root promotion"}] },
+    safety_warning:"Low risk (risk group 1), but product dust can cause allergy. Registered labels (e.g. Serenade) tell mixers and sprayers to wear gloves, long sleeves and a dust mask or respirator. Do not breathe the spray mist, and wash hands after use.",
+    strains:[{id:"QST 713",product:"Serenade ASO/Max",company:"Bayer",notes:"Most widely registered; OMRI listed. Its genome shows it is B. velezensis; the US label still says B. subtilis"},{id:"GB03",product:"Kodiak/Companion (US registrations inactive)",company:"Bayer / Growth Products",notes:"Root coloniser; now classed as B. velezensis"},{id:"MBI 600",product:"Subtilex NG",company:"BASF (formerly Becker Underwood)",notes:"Seed treatment; US EPA now names it B. amyloliquefaciens MBI 600"},{id:"FZB24",product:"Taegro",company:"Novonesis (formerly Novozymes)",notes:"Root growth promoter; RhizoVital contains FZB42, not FZB24"}] },
 
   { id:7, name:"Bacillus amyloliquefaciens",paddy_niche:"Whole plant — phyllosphere (leaf surface) and rhizosphere. Foliar spray for blast suppression.",documentedCrops:["mango","paddy","rice","turf"], latin:"Bacillus amyloliquefaciens", type:"Bacteria", genus:"Bacillus", taxonomy:{kingdom:"Bacteria",phylum:"Bacillota",class:"Bacilli",order:"Bacillales",family:"Bacillaceae",previously_known_as_phylum:"Firmicutes"},
     functions:["antifungal","biocontrol","pgpr","phytohormone"],
@@ -4817,41 +4818,44 @@ const MICROBES = [
     temp:{min:12,opt:28,max:50}, ph:{min:5.0,opt:7.0,max:8.5},
     soil_survival_days:150, leaf_survival_hours:60,
     shelf_life:{liquid:"10 months",powder:"24 months",freeze_dried:"36 months"},
-    shelf_life_opened:{liquid:"3 months",powder:"6 months"},shelf_life_diluted_hours:48,storage_conditions:"Room temp OK. Spores very stable. Avoid moisture.",fermentation:{type:"liquid",temp:"28–35°C",ph:"6.5–7.5",duration:"18–36 hrs",medium:"Glucose + yeast extract"},drying_method:"spray_dry",carrier:"Talc / bentonite", propagation_category:"needs_activation",activation_method:"Rehydrate in water 30 min. Molasses optional but beneficial.",propagation_method:"Same caution as B. subtilis — CFU unverifiable at farm level.",propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥90%",shelf_life_temps:{c4:"36 months",c25:"24 months",c35:"12 months",c45:"4 months"}, storage_temp:"<30°C", colonisation:"strong", avoid_with:[], oxygen:"facultative", source:"rhizosphere", repro_speed:"fast", pesticide_compat:"safe", notes:"Same activation as B. subtilis. Spore products very stable. Avoid hot water during mixing. · Excellent for rice blast and powdery mildew control.",
-    strains:[{id:"D747",product:"Double Nickel/Stargus",company:"Certis USA",notes:"OMRI; strong against powdery mildew & grey mould"},{id:"FZB42",product:"RhizoVital 42",company:"ABiTEP",notes:"Best-studied PGPR strain; complete genome sequenced"},{id:"TJ1000",product:"Amylo-X",company:"Intrachem Bio Italia",notes:"EU-registered; foliar Botrytis control"}] },
+    shelf_life_opened:{liquid:"3 months",powder:"6 months"},shelf_life_diluted_hours:48,storage_conditions:"Room temp OK. Spores very stable. Avoid moisture.",fermentation:{type:"liquid",temp:"28–35°C",ph:"6.5–7.5",duration:"18–36 hrs",medium:"Glucose + yeast extract"},drying_method:"spray_dry",carrier:"Talc / bentonite", propagation_category:"needs_activation",activation_method:"Rehydrate in water 30 min. Molasses optional but beneficial.",propagation_method:"Same caution as B. subtilis — CFU unverifiable at farm level.",propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥90%",shelf_life_temps:{c4:"36 months",c25:"24 months",c35:"12 months",c45:"4 months"}, storage_temp:"<30°C", colonisation:"strong", avoid_with:[], oxygen:"aerobic", source:"rhizosphere", repro_speed:"fast", pesticide_compat:"safe", notes:"Same activation as B. subtilis. Spore products very stable. Avoid hot water during mixing. · Excellent for rice blast and powdery mildew control.",
+    safety_warning:"Low risk (risk group 1), but product dust can cause allergy. Registered labels (e.g. Double Nickel) tell mixers and sprayers to wear gloves, long sleeves and a dust mask or respirator. Do not breathe the spray mist, and wash hands after use.",
+    strains:[{id:"D747",product:"Double Nickel/Amylo-X",company:"Certis USA",notes:"OMRI; powdery mildew & grey mould. Genome places D747 in B. velezensis. Stargus is a different strain (F727, ProFarm)"},{id:"FZB42",product:"RhizoVital 42",company:"ABiTEP",notes:"Best-studied PGPR strain; now classed as B. velezensis (DSM 23117)"},{id:"TJ1000",product:"—",company:"Research strain (ATCC BAA-390)",notes:"Wheat-leaf strain; no product found. Amylo-X contains D747, not TJ1000"}] },
 
   { id:8, name:"Bacillus velezensis",documentedCrops:["banana","cucumber","durian","mangosteen","passion fruit","pineapple","rubber","watermelon"], latin:"Bacillus velezensis", type:"Bacteria", genus:"Bacillus", taxonomy:{kingdom:"Bacteria",phylum:"Bacillota",class:"Bacilli",order:"Bacillales",family:"Bacillaceae",previously_known_as_phylum:"Firmicutes"},
     functions:["antifungal","biocontrol","pgpr","root"],
     benefits:["Strongest iturin producer","Fusarium suppression","Root colonisation","Volatile production"],
     application:["Soil drench","Seed coating","Foliar"],
     uv_resistance:"high", heat_resistance:"high", drought_resistance:"high", salt_resistance:"high",
-    temp:{min:15,opt:30,max:50}, ph:{min:5.5,opt:7.2,max:8.8},
+    temp:{min:15,opt:30,max:45}, ph:{min:5.5,opt:7.2,max:8.8},
     soil_survival_days:160, leaf_survival_hours:65,
     shelf_life:{liquid:"12 months",powder:"24 months",freeze_dried:"36 months"},
-    shelf_life_opened:{liquid:"3 months",powder:"6 months"},shelf_life_diluted_hours:48,storage_conditions:"Room temp OK. Spores very stable. Avoid moisture.",fermentation:{type:"liquid",temp:"28–37°C",ph:"6.5–7.5",duration:"18–36 hrs",medium:"Glucose + yeast extract"},drying_method:"spray_dry",carrier:"Talc / bentonite", propagation_category:"needs_activation",activation_method:"Rehydrate in water 30 min. Add molasses 1–2% for activation boost.",propagation_method:"Do not attempt propagation — strain-specific iturin production cannot be verified.",propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥90%",shelf_life_temps:{c4:"36 months",c25:"24 months",c35:"12 months",c45:"4 months"}, storage_temp:"<30°C", colonisation:"strong", avoid_with:[], oxygen:"facultative", source:"soil", repro_speed:"fast", pesticide_compat:"safe", notes:"Strongest iturin producer — activity is strain-specific. Only commercial product guarantees correct strain and CFU. · Leading Bacillus sp. for biocontrol — outperforms subtilis in many fungal assays.",
-    strains:[{id:"QST 713",product:"Serenade (reclassified)",company:"Bayer",notes:"Originally B. subtilis; now B. velezensis"},{id:"SB3086",product:"Velifer",company:"BASF",notes:"Registered for soil & foliar; strong iturin profile"},{id:"NRRL B-41580",product:"—",company:"USDA-ARS ref.",notes:"Type strain reference"}] },
+    shelf_life_opened:{liquid:"3 months",powder:"6 months"},shelf_life_diluted_hours:48,storage_conditions:"Room temp OK. Spores very stable. Avoid moisture.",fermentation:{type:"liquid",temp:"28–37°C",ph:"6.5–7.5",duration:"18–36 hrs",medium:"Glucose + yeast extract"},drying_method:"spray_dry",carrier:"Talc / bentonite", propagation_category:"needs_activation",activation_method:"Rehydrate in water 30 min. Add molasses 1–2% for activation boost.",propagation_method:"Do not attempt propagation — strain-specific iturin production cannot be verified.",propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥90%",shelf_life_temps:{c4:"36 months",c25:"24 months",c35:"12 months",c45:"4 months"}, storage_temp:"<30°C", colonisation:"strong", avoid_with:[], oxygen:"aerobic", source:"soil", repro_speed:"fast", pesticide_compat:"safe", notes:"Strongest iturin producer — activity is strain-specific. Only commercial product guarantees correct strain and CFU. · Leading Bacillus sp. for biocontrol — outperforms subtilis in many fungal assays.",
+    safety_warning:"Low risk (risk group 1), but product dust can cause allergy. Registered labels (e.g. Serenade, Double Nickel) tell mixers and sprayers to wear gloves, long sleeves and a dust mask or respirator. Do not breathe the spray mist, and wash hands after use.",
+    strains:[{id:"QST 713",product:"Serenade (reclassified)",company:"Bayer",notes:"Originally B. subtilis; genome shows B. velezensis"},{id:"FZB42",product:"RhizoVital 42",company:"ABiTEP",notes:"Best-studied B. velezensis strain (DSM 23117)"},{id:"D747",product:"Double Nickel/Amylo-X",company:"Certis USA",notes:"Labelled B. amyloliquefaciens; genome says B. velezensis"},{id:"NRRL B-41580",product:"—",company:"USDA-ARS ref.",notes:"Type strain reference"}] },
 
   { id:9, name:"Bacillus pumilus", latin:"Bacillus pumilus", type:"Bacteria", genus:"Bacillus", documentedCrops:["chili","corn","cucumber","guava","maize","okra","papaya","tomato","vegetable","watermelon"], taxonomy:{kingdom:"Bacteria",phylum:"Bacillota",class:"Bacilli",order:"Bacillales",family:"Bacillaceae",previously_known_as_phylum:"Firmicutes"},
     functions:["biocontrol","pgpr","stress_tolerance"],
     benefits:["Salinity tolerance","Drought stress mitigation","ISR inducer","Enzyme producer"],
     application:["Seed treatment","Soil drench"],
     uv_resistance:"high", heat_resistance:"high", drought_resistance:"high", salt_resistance:"high",
-    temp:{min:10,opt:28,max:45}, ph:{min:5.0,opt:7.0,max:9.0},
+    temp:{min:22,opt:28,max:45}, ph:{min:5.0,opt:7.0,max:9.0},
     soil_survival_days:140, leaf_survival_hours:55,
     shelf_life:{liquid:"12 months",powder:"24 months",freeze_dried:"30 months"},
-    shelf_life_opened:{liquid:"3 months",powder:"6 months"},shelf_life_diluted_hours:48,storage_conditions:"Room temp OK. Spores very stable. Avoid moisture.",fermentation:{type:"liquid",temp:"28–35°C",ph:"6.5–7.5",duration:"18–36 hrs",medium:"Glucose + yeast extract"},drying_method:"spray_dry",carrier:"Talc", propagation_category:"needs_activation",activation_method:"Dissolve in water. Ready within 15–30 min. Add molasses 0.5% for activation boost.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥90%",shelf_life_temps:{c4:"30 months",c25:"24 months",c35:"12 months",c45:"4 months"}, propagation_notes:"Salt and drought tolerant spores. Simple rehydration sufficient. Very stable product — can tolerate brief temperature excursions better than most Bacillus.", storage_temp:"<30°C", colonisation:"strong", avoid_with:["copper fungicides"], oxygen:"facultative", source:"soil", repro_speed:"fast", pesticide_compat:"safe", notes:"Salt and drought tolerant spores. Simple rehydration sufficient. · Best choice for saline soils and drought-stressed environments.",
-    strains:[{id:"QST 2808",product:"Sonata ASO",company:"Bayer",notes:"Registered against powdery mildew; OMRI listed"},{id:"INR-7",product:"—",company:"Research strain",notes:"Strong ISR inducer; Kloepper lab"},{id:"SE34",product:"—",company:"Research strain",notes:"Salinity + drought tolerance studies"}] },
+    shelf_life_opened:{liquid:"3 months",powder:"6 months"},shelf_life_diluted_hours:48,storage_conditions:"Room temp OK. Spores very stable. Avoid moisture.",fermentation:{type:"liquid",temp:"28–35°C",ph:"6.5–7.5",duration:"18–36 hrs",medium:"Glucose + yeast extract"},drying_method:"spray_dry",carrier:"Talc", propagation_category:"needs_activation",activation_method:"Dissolve in water. Ready within 15–30 min. Add molasses 0.5% for activation boost.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥90%",shelf_life_temps:{c4:"30 months",c25:"24 months",c35:"12 months",c45:"4 months"}, propagation_notes:"Salt and drought tolerant spores. Simple rehydration sufficient. Very stable product — can tolerate brief temperature excursions better than most Bacillus.", storage_temp:"<30°C", colonisation:"strong", avoid_with:["copper fungicides"], oxygen:"aerobic", source:"soil", repro_speed:"fast", pesticide_compat:"safe", notes:"Salt and drought tolerant spores. Simple rehydration sufficient. · Best choice for saline soils and drought-stressed environments.",
+    safety_warning:"Low risk (risk group 1), but product dust can cause allergy, and rare infections in very sick patients and food-poisoning strains have been reported. The Sonata label tells mixers and sprayers to wear gloves, long sleeves and a dust mask or respirator. Use registered products only; do not brew your own.",
+    strains:[{id:"QST 2808",product:"Sonata ASO",company:"Bayer",notes:"Registered against powdery mildew; OMRI listed"},{id:"INR-7",product:"—",company:"Research strain",notes:"Strong ISR inducer; Kloepper lab"},{id:"SE34",product:"—",company:"Research strain",notes:"Induced disease resistance (pea, tomato); no source for salt or drought tolerance"}] },
 
-  { id:10, name:"Bacillus megaterium",documentedCrops:["cassava","corn","groundnut","maize","palm","sugarcane","sweet potato"], latin:"Bacillus megaterium", type:"Bacteria", genus:"Bacillus", taxonomy:{kingdom:"Bacteria",phylum:"Bacillota",class:"Bacilli",order:"Bacillales",family:"Bacillaceae",previously_known_as_phylum:"Firmicutes"},
+  { id:10, name:"Bacillus megaterium",documentedCrops:["cassava","corn","groundnut","maize","palm","sugarcane","sweet potato"], latin:"Priestia megaterium", type:"Bacteria", genus:"Priestia", taxonomy:{kingdom:"Bacteria",phylum:"Bacillota",class:"Bacilli",order:"Bacillales",family:"Bacillaceae",previously_known_as_phylum:"Firmicutes"},
     functions:["phosphate","pgpr","phytohormone","potassium"],
     benefits:["Strong phosphate solubilisation","Vitamin B12 producer","Cytokinin synthesis","Organic P mineralisation"],
     application:["Seed coating","Soil incorporation","Fertigation"],
     uv_resistance:"high", heat_resistance:"high", drought_resistance:"medium", salt_resistance:"medium",
-    temp:{min:8,opt:26,max:45}, ph:{min:5.0,opt:7.0,max:8.5},
+    temp:{min:8,opt:37,max:45}, ph:{min:5.0,opt:7.0,max:8.5},
     soil_survival_days:120, leaf_survival_hours:48,
     shelf_life:{liquid:"10 months",powder:"20 months",freeze_dried:"30 months"},
     shelf_life_opened:{liquid:"2 months",powder:"5 months"},shelf_life_diluted_hours:36,storage_conditions:"Cool dark place. Avoid moisture contamination.",fermentation:{type:"liquid",temp:"25–30°C",ph:"6.5–7.5",duration:"24–48 hrs",medium:"Glucose + mineral salts"},drying_method:"spray_dry",carrier:"Peat / bentonite", propagation_category:"needs_activation",activation_method:"Mix peat product with water to moisten. Liquid product: dilute per label.",propagation_method:"Can multiply in nutrient broth (glucose + yeast extract) but P-solubilisation activity drops in subculture.",propagation_difficulty:"moderate",propagation_gram_type:"positive", viability_rate:"≥85%",shelf_life_temps:{c4:"24 months",c25:"18 months",c35:"9 months",c45:"3 months"}, storage_temp:"<25°C", colonisation:"strong", avoid_with:["copper fungicides"], oxygen:"facultative", source:"soil", repro_speed:"fast", pesticide_compat:"safe", notes:"P-solubilisation activity is best in fresh commercial product. Subculturing often leads to loss of function within 3–5 generations. · Primary phosphate solubiliser — combine with N-fixers for balanced nutrition.",
-    strains:[{id:"ATCC 55667",product:"Phosphobacterin",company:"Various",notes:"Classic P-solubiliser; widely licensed in Asia"},{id:"IAM 1030",product:"—",company:"IFO/NBRC Japan",notes:"Reference strain; strong gluconic acid producer"}] },
+    strains:[{id:"CNPMS B119",product:"BiomaPhos (with B. subtilis B2084)",company:"Embrapa / Simbiose (Brazil)",notes:"Phosphate solubiliser; field trials in maize and sugarcane"},{id:"DSM 32 (= ATCC 14581)",product:"—",company:"Type strain",notes:"Culture collection reference"}] },
 
   { id:11, name:"Bacillus licheniformis", latin:"Bacillus licheniformis", type:"Bacteria", genus:"Bacillus", documentedCrops:["banana","chili","coconut","cucumber","durian","guava","lemongrass","lime","mango","okra","papaya","pineapple","rubber","tomato","turf"], taxonomy:{kingdom:"Bacteria",phylum:"Bacillota",class:"Bacilli",order:"Bacillales",family:"Bacillaceae",previously_known_as_phylum:"Firmicutes"},
     functions:["antifungal","biocontrol","pgpr","compost_activator"],
@@ -4861,52 +4865,55 @@ const MICROBES = [
     temp:{min:15,opt:37,max:55}, ph:{min:5.5,opt:7.5,max:9.0},
     soil_survival_days:170, leaf_survival_hours:60,
     shelf_life:{liquid:"12 months",powder:"24 months",freeze_dried:"36 months"},
-    shelf_life_opened:{liquid:"3 months",powder:"6 months"},shelf_life_diluted_hours:48,storage_conditions:"Room temp OK. Thermophilic — heat stable.",fermentation:{type:"liquid",temp:"35–45°C",ph:"7.0–8.0",duration:"18–36 hrs",medium:"Glucose + yeast extract"},drying_method:"spray_dry",carrier:"Talc", propagation_category:"needs_activation",activation_method:"Dissolve in water. Very thermostable — warm water (up to 50°C) acceptable.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥90%",shelf_life_temps:{c4:"36 months",c25:"24 months",c35:"14 months",c45:"5 months"}, propagation_notes:"Most thermostable Bacillus. Thermophilic — performs well in hot Malaysian conditions. Simply dissolve in water at any temperature up to 50°C. No cold water needed.", storage_temp:"<30°C", colonisation:"strong", avoid_with:["copper fungicides"], oxygen:"facultative", source:"soil", repro_speed:"fast", pesticide_compat:"safe", notes:"Thermophilic Bacillus. Most robust activation of all Bacillus species. Simply dissolve in water at any temperature up to 50°C. · Thermophilic — excellent for hot tropical conditions. Good compost activator.",
-    strains:[{id:"SB3086",product:"EcoGuard",company:"Novozymes",notes:"Golf turf disease management"},{id:"ATCC 14580",product:"—",company:"Culture collection ref.",notes:"Complete genome sequenced"}] },
+    shelf_life_opened:{liquid:"3 months",powder:"6 months"},shelf_life_diluted_hours:8,storage_conditions:"Room temp OK. Thermophilic — heat stable.",fermentation:{type:"liquid",temp:"35–45°C",ph:"7.0–8.0",duration:"18–36 hrs",medium:"Glucose + yeast extract"},drying_method:"spray_dry",carrier:"Talc", propagation_category:"needs_activation",activation_method:"Dissolve in clean water at normal temperature, per label. Use diluted product within 8 hours.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥90%",shelf_life_temps:{c4:"36 months",c25:"24 months",c35:"14 months",c45:"5 months"}, propagation_notes:"Not thermophilic: it grows best at about 30–40 °C (range 15–55 °C). Dissolve in clean water at normal temperature.", storage_temp:"4–35°C", colonisation:"strong", avoid_with:["copper fungicides"], oxygen:"facultative", source:"soil", repro_speed:"fast", pesticide_compat:"safe", notes:"Mesophilic Bacillus (grows best at about 30–40 °C). Sold in the US as a turf disease product (EcoGuard, registration cancelled in 2020). Compost use is not documented.",
+    safety_warning:"Mostly low risk (risk group 1), but some strains cause food poisoning, and the species is linked to abortion and udder infection (mastitis) in cattle. The former EcoGuard label required protective clothing and a respirator. Use only registered, tested products; keep it away from feed, milk and food; wear gloves and a dust mask.",
+    strains:[{id:"SB3086",product:"EcoGuard",company:"Novozymes (now Novonesis)",notes:"Golf turf disease product; US registration cancelled at company request in Jan 2020"},{id:"ATCC 14580",product:"—",company:"Culture collection ref.",notes:"Type strain (= DSM 13); complete genome sequenced"}] },
 
   { id:12, name:"Bacillus thuringiensis", latin:"Bacillus thuringiensis", type:"Bacteria", genus:"Bacillus", taxonomy:{kingdom:"Bacteria",phylum:"Bacillota",class:"Bacilli",order:"Bacillales",family:"Bacillaceae",previously_known_as_phylum:"Firmicutes"},
     functions:["insect_control","biocontrol"],
     benefits:["Cry toxin production","Lepidopteran larvae control","Caterpillar suppression"],
-    application:["Foliar spray","Trunk injection"],
+    application:["Foliar spray"],
     uv_resistance:"medium", heat_resistance:"high", drought_resistance:"high", salt_resistance:"medium",
     temp:{min:15,opt:28,max:45}, ph:{min:5.0,opt:7.0,max:8.5},
     soil_survival_days:30, leaf_survival_hours:96,
     shelf_life:{liquid:"6 months",powder:"18 months",freeze_dried:"24 months"},
-    shelf_life_opened:{liquid:"2 months",powder:"5 months"},shelf_life_diluted_hours:48,storage_conditions:"Cool dark. Cry toxins stable. Avoid direct sun.",fermentation:{type:"liquid",temp:"28–32°C",ph:"6.5–7.5",duration:"24–48 hrs",medium:"Glucose + yeast extract"},drying_method:"spray_dry",carrier:"Talc / clay", propagation_category:"ready_to_use",activation_method:"Dilute in water per label. Add surfactant for foliar. Apply within 24h.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥85%",shelf_life_temps:{c4:"24 months",c25:"18 months",c35:"9 months",c45:"3 months"}, storage_temp:"<30°C", colonisation:"medium", avoid_with:[], oxygen:"facultative", source:"soil", repro_speed:"fast", pesticide_compat:"safe", notes:"Cry toxins pre-formed in spore crystals. No activation needed — toxins active upon ingestion by target larvae. · Target: caterpillars, armyworm, bollworm. Not effective against beetles.",
-    strains:[{id:"kurstaki (Btk)",product:"DiPel/Javelin/Thuricide",company:"Valent BioSciences/Certis",notes:"Cry1A; caterpillars & armyworm — most widely used Bt"},{id:"aizawai (Bta)",product:"XenTari/Agree",company:"Valent BioSciences",notes:"Cry1C; better on diamondback moth"},{id:"tenebrionis (Btt)",product:"Novodor",company:"Valent BioSciences",notes:"Cry3A; Colorado potato beetle only"}] },
+    shelf_life_opened:{liquid:"2 months",powder:"5 months"},shelf_life_diluted_hours:48,storage_conditions:"Cool dark. Cry toxins stable. Avoid direct sun.",fermentation:{type:"liquid",temp:"28–32°C",ph:"6.5–7.5",duration:"24–48 hrs",medium:"Glucose + yeast extract"},drying_method:"spray_dry",carrier:"Talc / clay", propagation_category:"ready_to_use",activation_method:"Dilute in water per label. Add surfactant for foliar. Apply within 24h.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥85%",shelf_life_temps:{c4:"24 months",c25:"18 months",c35:"9 months",c45:"3 months"}, storage_temp:"<30°C", colonisation:"medium", avoid_with:[], oxygen:"facultative", source:"soil", repro_speed:"fast", pesticide_compat:"safe", notes:"Crystal proteins work only when eaten by the target larvae. · Target: caterpillars (armyworm, bollworm, diamondback moth). Most strains do not control beetles, but strain tenebrionis (Novodor) is registered against Colorado potato beetle.",
+    safety_warning:"Low risk for people (risk group 1), but product dust can cause allergy: labels tell mixers and sprayers to wear gloves, long sleeves and a dust mask or respirator, and to keep people out of sprayed areas for 4 hours. Bt is a close relative of B. cereus (food poisoning), so EFSA advises against heavy sprays on leafy vegetables such as cabbage and lettuce just before harvest. Wash produce before eating.",
+    strains:[{id:"kurstaki (Btk)",product:"DiPel (ABTS-351) / Javelin (SA-11) / Thuricide (SA-12)",company:"Valent BioSciences (Sumitomo) / Certis",notes:"Cry1A; caterpillars & armyworm — most widely used Bt. Three different strains"},{id:"aizawai (Bta)",product:"XenTari (ABTS-1857) / Agree (GC-91)",company:"Valent BioSciences (Sumitomo) / Certis",notes:"Cry1C; better on diamondback moth"},{id:"tenebrionis (Btt)",product:"Novodor",company:"Valent BioSciences (Sumitomo)",notes:"Cry3A; Colorado potato beetle (strain NB-176)"}] },
 
-  { id:13, name:"Bacillus cereus", latin:"Bacillus cereus", type:"Bacteria", genus:"Bacillus", documentedCrops:["chili","corn","cucumber","guava","jackfruit","lemongrass","lime","maize","mango","okra","papaya","soursop","sweet potato","tomato","vegetable"], taxonomy:{kingdom:"Bacteria",phylum:"Bacillota",class:"Bacilli",order:"Bacillales",family:"Bacillaceae",previously_known_as_phylum:"Firmicutes"},
+  { id:13, name:"Bacillus cereus", latin:"Bacillus cereus", type:"Bacteria", genus:"Bacillus", documentedCrops:[], taxonomy:{kingdom:"Bacteria",phylum:"Bacillota",class:"Bacilli",order:"Bacillales",family:"Bacillaceae",previously_known_as_phylum:"Firmicutes"},
     functions:["pgpr","phosphate","phytohormone"],
     benefits:["Phosphate solubilisation","Gibberellin production","Nematode suppression"],
     application:["Seed treatment","Soil drench"],
     uv_resistance:"medium", heat_resistance:"high", drought_resistance:"medium", salt_resistance:"medium",
-    temp:{min:10,opt:30,max:48}, ph:{min:5.0,opt:7.0,max:8.5},
+    temp:{min:4,opt:30,max:48}, ph:{min:5.0,opt:7.0,max:8.5},
     soil_survival_days:100, leaf_survival_hours:40,
     shelf_life:{liquid:"8 months",powder:"18 months",freeze_dried:"24 months"},
-    shelf_life_opened:{liquid:"2 months",powder:"4 months"},shelf_life_diluted_hours:24,storage_conditions:"Refrigerate. Caution — some strains opportunistic.",fermentation:{type:"liquid",temp:"28–35°C",ph:"6.5–7.5",duration:"18–36 hrs",medium:"Glucose + yeast extract"},drying_method:"spray_dry",carrier:"Peat", propagation_category:"needs_activation",activation_method:"Rehydrate in water. Use immediately. Do not attempt propagation.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥80%",shelf_life_temps:{c4:"18 months",c25:"12 months",c35:"6 months",c45:"2 months"}, propagation_notes:"Use with caution. Some strains opportunistic in immune-compromised individuals. Do not attempt farm propagation — strain integrity cannot be maintained without lab. Commercial product only.", storage_temp:"<25°C", colonisation:"medium", avoid_with:["copper fungicides"], oxygen:"facultative", source:"soil", repro_speed:"fast", pesticide_compat:"caution", notes:"Use with caution. Do not attempt propagation. Some strains opportunistic at high concentrations. · Use with caution — some strains opportunistic at high doses.",
-    strains:[{id:"UW85",product:"—",company:"Univ. Wisconsin",notes:"Classic biocontrol strain; oomycete suppression"},{id:"BP01",product:"—",company:"Research isolate",notes:"Gibberellin producer"}] },
+    shelf_life_opened:{liquid:"2 months",powder:"4 months"},shelf_life_diluted_hours:24,storage_conditions:"Refrigerate. Caution — some strains opportunistic.",fermentation:{type:"liquid",temp:"28–35°C",ph:"6.5–7.5",duration:"18–36 hrs",medium:"Glucose + yeast extract"},drying_method:"spray_dry",carrier:"Peat", propagation_category:"lab_only",activation_method:"Not for farm use. No registered product exists (see safety warning).",propagation_method:null,propagation_difficulty:"impossible",propagation_gram_type:"positive", viability_rate:"≥80%",shelf_life_temps:{c4:"18 months",c25:"12 months",c35:"6 months",c45:"2 months"}, propagation_notes:"Do not multiply this on the farm: it is a risk group 2 organism (see safety warning). No registered product exists.", storage_temp:"<25°C", colonisation:"medium", avoid_with:["copper fungicides"], oxygen:"facultative", source:"soil", repro_speed:"fast", pesticide_compat:"caution", notes:"Risk group 2 food-poisoning bacterium: not for farm use. · Strain UW85 suppressed alfalfa damping-off in a field trial (research only); strain BP01 was used in cotton plant-regulator products until 2020.",
+    safety_warning:"Do not use this species on the farm. B. cereus is a risk group 2 bacterium (DSMZ) and a well-known cause of food poisoning (vomiting or diarrhoea), especially from rice and other starchy foods. No registered farm product is on sale: the only US product strain (BP01) was cancelled in 2019–2020. Never culture, ferment or multiply it, and do not buy products that claim to contain it. Keep it away from harvested produce, feed and kitchens.",
+    strains:[{id:"UW85",product:"—",company:"Univ. Wisconsin",notes:"Research strain; suppressed alfalfa damping-off in a field trial"},{id:"BP01",product:"Pix Plus (with mepiquat chloride)",company:"Arysta (earlier BASF)",notes:"Cotton plant-regulator ingredient; all US registrations cancelled 2019–2020"}] },
 
-  { id:14, name:"Bacillus coagulans", latin:"Bacillus coagulans", type:"Bacteria", genus:"Bacillus", documentedCrops:["cassava","corn","guava","jackfruit","longan","lychee","maize","palm","pineapple","rubber","sugarcane","sweet potato"], taxonomy:{kingdom:"Bacteria",phylum:"Bacillota",class:"Bacilli",order:"Bacillales",family:"Bacillaceae",previously_known_as_phylum:"Firmicutes"},
+  { id:14, name:"Bacillus coagulans", latin:"Heyndrickxia coagulans", type:"Bacteria", genus:"Heyndrickxia", documentedCrops:[], taxonomy:{kingdom:"Bacteria",phylum:"Bacillota",class:"Bacilli",order:"Bacillales",family:"Bacillaceae",previously_known_as_phylum:"Firmicutes"},
     functions:["pgpr","stress_tolerance","compost_activator"],
     benefits:["Lactic acid production","Soil pH buffering","Heat-stable probiotic properties"],
     application:["Soil incorporation","Compost"],
     uv_resistance:"high", heat_resistance:"high", drought_resistance:"high", salt_resistance:"high",
-    temp:{min:35,opt:50,max:60}, ph:{min:4.5,opt:6.5,max:8.0},
+    temp:{min:22,opt:50,max:60}, ph:{min:4.5,opt:6.5,max:8.0},
     soil_survival_days:200, leaf_survival_hours:80,
     shelf_life:{liquid:"14 months",powder:"30 months",freeze_dried:"48 months"},
     shelf_life_opened:{liquid:"4 months",powder:"8 months"},shelf_life_diluted_hours:48,storage_conditions:"Very heat stable. Can store at room temp.",fermentation:{type:"liquid",temp:"45–55°C",ph:"6.0–7.0",duration:"24–48 hrs",medium:"Glucose + yeast extract"},drying_method:"spray_dry",carrier:"Talc", propagation_category:"needs_activation",activation_method:"Dissolve in water. Extremely heat stable — can use water up to 60°C.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥90%",shelf_life_temps:{c4:"48 months",c25:"36 months",c35:"18 months",c45:"6 months"}, propagation_notes:"Most thermostable Bacillus — survives autoclaving. Used in hot composting. No special care during activation. Ideal for use in Malaysian peak summer conditions.", storage_temp:"<35°C", colonisation:"medium", avoid_with:[], oxygen:"facultative", source:"compost", repro_speed:"fast", pesticide_compat:"safe", notes:"Most thermostable Bacillus. Used in hot composting. No special care needed during activation. · Most thermostable Bacillus — stable at processing temperatures.",
-    strains:[{id:"GBI-30 (6086)",product:"GanedenBC30",company:"Kerry/Ganeden",notes:"Most studied; heat stable to 90°C"},{id:"ATCC 7050",product:"—",company:"Culture collection ref.",notes:"Type strain; lactic acid reference"},{id:"Unique IS-2",product:"LactoSpore",company:"Sabinsa",notes:"Stable spore; probiotic blends"}] },
+    strains:[{id:"GBI-30 (6086)",product:"GanedenBC30",company:"Kerry (bought Ganeden in 2017)",notes:"Human food probiotic (US FDA GRAS); not a farm product"},{id:"ATCC 7050",product:"—",company:"Culture collection ref.",notes:"Type strain (= DSM 1), from evaporated milk"},{id:"MTCC 5856",product:"LactoSpore",company:"Sabinsa",notes:"Human food probiotic"},{id:"Unique IS-2",product:"—",company:"Unique Biotech (India)",notes:"Human food probiotic"}] },
 
   { id:15, name:"Paenibacillus polymyxa", latin:"Paenibacillus polymyxa", type:"Bacteria", genus:"Paenibacillus", documentedCrops:["banana","chili","coconut","corn","cucumber","durian","guava","lemongrass","lime","maize","mango","okra","papaya","pineapple","rubber","soursop","sweet potato","tomato","vegetable","watermelon"], taxonomy:{kingdom:"Bacteria",phylum:"Bacillota",class:"Bacilli",order:"Bacillales",family:"Paenibacillaceae",previously_known_as_phylum:"Firmicutes",previously_known_as:"Bacillus polymyxa"},
     functions:["nitrogen_fixation","antifungal","pgpr","phytohormone","potassium"],
-    benefits:["Free-living N fixation","Polymyxin antibiotics","Gibberellin production","Soil structure improvement"],
+    benefits:["N fixation (some strains only)","Polymyxin antibiotics","Gibberellin production","Soil structure improvement"],
     application:["Seed coating","Soil drench","Foliar"],
     uv_resistance:"medium", heat_resistance:"medium", drought_resistance:"medium", salt_resistance:"medium",
-    temp:{min:10,opt:28,max:40}, ph:{min:5.0,opt:7.0,max:8.0},
+    temp:{min:22,opt:30,max:45}, ph:{min:5.0,opt:7.0,max:8.0},
     soil_survival_days:90, leaf_survival_hours:42,
     shelf_life:{liquid:"8 months",powder:"18 months",freeze_dried:"28 months"},
-    shelf_life_opened:{liquid:"2 months",powder:"5 months"},shelf_life_diluted_hours:36,storage_conditions:"Cool dark dry. Avoid strong pesticides.",fermentation:{type:"liquid",temp:"25–30°C",ph:"6.0–7.0",duration:"24–48 hrs",medium:"Glucose + yeast extract"},drying_method:"spray_dry",carrier:"Peat / talc", propagation_category:"needs_activation",activation_method:"Rehydrate in water 30 min. Add molasses 0.5% for N-fixation boost.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥85%",shelf_life_temps:{c4:"24 months",c25:"18 months",c35:"9 months",c45:"3 months"}, propagation_notes:"Dual function: N-fixation + antifungal. Both functions active after rehydration. Molasses improves N-fixation activity by providing carbon for nitrogenase enzyme.", storage_temp:"<25°C", colonisation:"medium", avoid_with:["broad-spectrum fungicides"], oxygen:"facultative", source:"soil", repro_speed:"medium", pesticide_compat:"safe", notes:"Both antifungal and N-fixing functions active after rehydration. Molasses improves N-fixation activity. · Dual function: N fixation + antifungal. Excellent base inoculant.",
-    strains:[{id:"E681",product:"—",company:"Research strain",notes:"Strong N-fixation + antifungal; frequently cited"},{id:"Pp-B34",product:"Cerall",company:"Lantmännen BioAgri",notes:"Cereal seed treatment; EU registered"}] },
+    shelf_life_opened:{liquid:"2 months",powder:"5 months"},shelf_life_diluted_hours:36,storage_conditions:"Cool dark dry. Avoid strong pesticides.",fermentation:{type:"liquid",temp:"25–30°C",ph:"6.0–7.0",duration:"24–48 hrs",medium:"Glucose + yeast extract"},drying_method:"spray_dry",carrier:"Peat / talc", propagation_category:"needs_activation",activation_method:"Rehydrate in water 30 min, per label.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥85%",shelf_life_temps:{c4:"24 months",c25:"18 months",c35:"9 months",c45:"3 months"}, propagation_notes:"Antifungal activity is common in this species, but only some strains fix nitrogen (E681 does not). Check that your product's strain is a nitrogen fixer before relying on it for nitrogen.", storage_temp:"<25°C", colonisation:"medium", avoid_with:["broad-spectrum fungicides"], oxygen:"facultative", source:"soil", repro_speed:"medium", pesticide_compat:"safe", notes:"Antifungal; some strains also fix nitrogen (not all: E681 cannot). No product is approved in the EU. · Good base inoculant where a tested product is available.",
+    strains:[{id:"E681",product:"—",company:"Research strain (Korea)",notes:"Biocontrol and growth promotion; its genome has no nitrogen-fixation genes, so it does not fix nitrogen"},{id:"AC-1",product:"—",company:"Various (USA, South Korea, Kenya)",notes:"Used in some countries; not approved in the EU or UK"}] },
 
   // ── AZOTOBACTER / NITROGEN FIXERS ──
   { id:16, name:"Azotobacter chroococcum", latin:"Azotobacter chroococcum", type:"Bacteria", genus:"Azotobacter", taxonomy:{kingdom:"Bacteria",phylum:"Pseudomonadota",class:"Gammaproteobacteria",order:"Pseudomonadales",family:"Pseudomonadaceae",previously_known_as_phylum:"Proteobacteria"},
@@ -5330,38 +5337,40 @@ const MICROBES = [
     strains:[{id:"'Nostoc azollae' 0708",product:"—",company:"Research strain",notes:"Genome-sequenced symbiont of Azolla filiculoides; not a type strain; cannot grow outside the fern"},{id:"Azolla caroliniana isolate",product:"—",company:"IRRI Philippines",notes:"Rice paddy reference isolate"}] },
 
   // ── MORE BACILLUS SPECIES ──
-  { id:51, name:"Bacillus thuringiensis var. israelensis",documentedCrops:["orchid","ornamental","palm"], latin:"Bacillus thuringiensis israelensis", type:"Bacteria", genus:"Bacillus", taxonomy:{kingdom:"Bacteria",phylum:"Bacillota",class:"Bacilli",order:"Bacillales",family:"Bacillaceae",previously_known_as_phylum:"Firmicutes"},
+  { id:51, name:"Bacillus thuringiensis var. israelensis",documentedCrops:["orchid","ornamental","palm"], latin:"Bacillus thuringiensis subsp. israelensis", type:"Bacteria", genus:"Bacillus", taxonomy:{kingdom:"Bacteria",phylum:"Bacillota",class:"Bacilli",order:"Bacillales",family:"Bacillaceae",previously_known_as_phylum:"Firmicutes"},
     functions:["insect_control","biocontrol"],
-    benefits:["Mosquito & fungus gnat larvae","Dipteran specificity","Safe for beneficial insects"],
+    benefits:["Mosquito & fungus gnat larvae","Dipteran specificity","Low risk to bees and other beneficial insects"],
     application:["Soil drench","Water treatment"],
     uv_resistance:"medium", heat_resistance:"high", drought_resistance:"high", salt_resistance:"medium",
     temp:{min:15,opt:28,max:45}, ph:{min:5.0,opt:7.0,max:8.5},
     soil_survival_days:30, leaf_survival_hours:48,
     shelf_life:{liquid:"6 months",powder:"18 months",freeze_dried:"24 months"},
-    shelf_life_opened:{liquid:"2 months",powder:"5 months"},shelf_life_diluted_hours:48,storage_conditions:"Cool dark. Cry toxins stable.",fermentation:{type:"liquid",temp:"28–32°C",ph:"6.5–7.5",duration:"24–48 hrs",medium:"Glucose + yeast extract"},drying_method:"spray_dry",carrier:"Talc / clay", propagation_category:"ready_to_use",activation_method:"Dilute in water. Target standing water / soil surface where fungus gnats breed.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥85%",shelf_life_temps:{c4:"24 months",c25:"18 months",c35:"9 months",c45:"3 months"}, storage_temp:"<4°C", colonisation:"medium", avoid_with:[], oxygen:"facultative", source:"soil", repro_speed:"fast", pesticide_compat:"safe", notes:"Mosquito larvae and fungus gnats. Cry toxins active in water. Simply dilute and drench. WHO-approved. · Target: fungus gnats, mosquitoes. Safe for bees and earthworms.",
-    strains:[{id:"AM65-52",product:"Vectobac/Aquabac",company:"Valent BioSciences",notes:"WHO-approved; standard Bti mosquito control"},{id:"IPS-78",product:"Gnatrol",company:"Valent BioSciences",notes:"Fungus gnat specialist in horticulture/greenhouse"}] },
+    shelf_life_opened:{liquid:"2 months",powder:"5 months"},shelf_life_diluted_hours:48,storage_conditions:"Cool dark. Cry toxins stable.",fermentation:{type:"liquid",temp:"28–32°C",ph:"6.5–7.5",duration:"24–48 hrs",medium:"Glucose + yeast extract"},drying_method:"spray_dry",carrier:"Talc / clay", propagation_category:"ready_to_use",activation_method:"Dilute in water. Target standing water / soil surface where fungus gnats breed.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥85%",shelf_life_temps:{c4:"24 months",c25:"18 months",c35:"9 months",c45:"3 months"}, storage_temp:"15–30°C", colonisation:"medium", avoid_with:[], oxygen:"facultative", source:"soil", repro_speed:"fast", pesticide_compat:"safe", notes:"Mosquito, blackfly and fungus gnat larvae. Crystal proteins work in water when larvae eat them. Simply dilute and drench. · Target: fungus gnats, mosquitoes. Low risk to bees and soil organisms (US EPA, EFSA).",
+    safety_warning:"Low risk for people (risk group 1; US EPA), but product dust can cause allergy: labels tell mixers and applicators to wear a dust mask or respirator (and gloves for the granules), and to keep people out of treated areas for 4 hours.",
+    strains:[{id:"AM65-52",product:"VectoBac/Gnatrol",company:"Valent BioSciences (Sumitomo)",notes:"Standard Bti mosquito larvicide; Gnatrol is the fungus gnat brand of the same strain"},{id:"BMP 144",product:"Aquabac",company:"Becker Microbial Products",notes:"Mosquito larvicide (US EPA 62637-3)"}] },
 
   { id:52, name:"Paenibacillus elgii", latin:"Paenibacillus elgii", type:"Bacteria", genus:"Paenibacillus", documentedCrops:["banana","chili","corn","cucumber","guava","jackfruit","lemongrass","lime","maize","mango","okra","papaya","pineapple","rubber","soursop","sweet potato","tomato","vegetable"], taxonomy:{kingdom:"Bacteria",phylum:"Bacillota",class:"Bacilli",order:"Bacillales",family:"Paenibacillaceae",previously_known_as_phylum:"Firmicutes"},
     functions:["antifungal","biocontrol"],
     benefits:["Pelgipeptin antibiotic","Broad-spectrum antifungal","Novel biocontrol species"],
     application:["Soil drench","Seed coating"],
     uv_resistance:"medium", heat_resistance:"medium", drought_resistance:"medium", salt_resistance:"medium",
-    temp:{min:15,opt:30,max:40}, ph:{min:5.5,opt:7.0,max:8.0},
+    temp:{min:20,opt:32.5,max:45}, ph:{min:5.5,opt:7.0,max:8.0},
     soil_survival_days:80, leaf_survival_hours:36,
     shelf_life:{liquid:"6 months",powder:"14 months",freeze_dried:"24 months"},
-    shelf_life_opened:{liquid:"2 months",powder:"4 months"},shelf_life_diluted_hours:24,storage_conditions:"Cool dark dry.",fermentation:{type:"liquid",temp:"28–32°C",ph:"6.5–7.5",duration:"24–48 hrs",medium:"Glucose + yeast extract"},drying_method:"spray_dry",carrier:"Talc", propagation_category:"needs_activation",activation_method:"Dilute in water. Apply to soil as drench.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥85%",shelf_life_temps:{c4:"24 months",c25:"18 months",c35:"9 months",c45:"3 months"}, propagation_notes:"Pelgipeptin production active in commercial product. Simple dilution sufficient. Particularly effective against Pythium and Phytophthora in soil drench application.", storage_temp:"<25°C", colonisation:"medium", avoid_with:["broad-spectrum fungicides"], oxygen:"facultative", source:"soil", repro_speed:"medium", pesticide_compat:"safe", notes:"Pelgipeptin production active in commercial product. Simple dilution sufficient. · Promising emerging biocontrol agent. Good activity against Phytophthora.",
-    strains:[{id:"B69",product:"—",company:"KCTC 3832 type strain",notes:"Pelgipeptin producer; antifungal reference"},{id:"HOA73",product:"—",company:"Research isolate Korea",notes:"Phytophthora suppression in strawberry"}] },
+    shelf_life_opened:{liquid:"2 months",powder:"4 months"},shelf_life_diluted_hours:24,storage_conditions:"Cool dark dry.",fermentation:{type:"liquid",temp:"28–32°C",ph:"6.5–7.5",duration:"24–48 hrs",medium:"Glucose + yeast extract"},drying_method:"spray_dry",carrier:"Talc", propagation_category:"needs_activation",activation_method:"Dilute in water. Apply to soil as drench.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥85%",shelf_life_temps:{c4:"24 months",c25:"18 months",c35:"9 months",c45:"3 months"}, propagation_notes:"No commercial product exists. Antifungal activity (pelgipeptins) is shown only in lab tests; no source was found for Pythium or Phytophthora control.", storage_temp:"<25°C", colonisation:"medium", avoid_with:["broad-spectrum fungicides"], oxygen:"facultative", source:"soil", repro_speed:"medium", pesticide_compat:"safe", notes:"Research organism: no commercial product exists. · Antifungal compounds (pelgipeptins) shown in lab tests only.",
+    strains:[{id:"B69",product:"—",company:"Research isolate (China)",notes:"Pelgipeptin producer; not the type strain (type strain is DSM 22254 = KCTC 10016BP)"},{id:"HOA73",product:"—",company:"Research isolate Korea",notes:"Studied against grey mould (Botrytis) of tomato"}] },
 
   { id:53, name:"Paenibacillus glucanolyticus", latin:"Paenibacillus glucanolyticus", type:"Bacteria", genus:"Paenibacillus", documentedCrops:["cassava","corn","guava","jackfruit","palm","pineapple","rubber","sugarcane","sweet potato"], taxonomy:{kingdom:"Bacteria",phylum:"Bacillota",class:"Bacilli",order:"Bacillales",family:"Paenibacillaceae",previously_known_as_phylum:"Firmicutes"},
     functions:["biocontrol","pgpr","compost_activator"],
     benefits:["Beta-glucanase production","Fungal cell wall degradation","Soil enzyme activity"],
     application:["Soil drench","Compost"],
     uv_resistance:"medium", heat_resistance:"medium", drought_resistance:"medium", salt_resistance:"low",
-    temp:{min:15,opt:28,max:38}, ph:{min:5.5,opt:7.0,max:8.0},
+    temp:{min:25,opt:28,max:45}, ph:{min:5.5,opt:7.0,max:8.0},
     soil_survival_days:70, leaf_survival_hours:30,
     shelf_life:{liquid:"5 months",powder:"12 months",freeze_dried:"20 months"},
-    shelf_life_opened:{liquid:"2 months",powder:"4 months"},shelf_life_diluted_hours:24,storage_conditions:"Cool dark dry.",fermentation:{type:"liquid",temp:"25–30°C",ph:"6.5–7.5",duration:"24–48 hrs",medium:"Glucose + yeast extract"},drying_method:"spray_dry",carrier:"Talc", propagation_category:"needs_activation",activation_method:"Dilute in water. Apply to soil.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥80%",shelf_life_temps:{c4:"20 months",c25:"14 months",c35:"7 months",c45:"2 months"}, propagation_notes:"Glucanase activity preserved in commercial formulation. Simple dilution and immediate application. Good for soil health in degraded soils.", storage_temp:"<25°C", colonisation:"medium", avoid_with:["broad-spectrum fungicides"], oxygen:"facultative", source:"soil", repro_speed:"medium", pesticide_compat:"safe", notes:"Glucanase activity preserved in commercial formulation. Simple dilution. · Glucanase producer — degrades fungal cell walls. Good synergist with Trichoderma.",
-    strains:[{id:"ATCC 55078",product:"—",company:"Type strain",notes:"Glucanase producer reference"},{id:"SJ-4",product:"—",company:"Research isolate",notes:"High beta-glucanase yield; soil enzyme studies"}] },
+    shelf_life_opened:{liquid:"2 months",powder:"4 months"},shelf_life_diluted_hours:24,storage_conditions:"Cool dark dry.",fermentation:{type:"liquid",temp:"25–30°C",ph:"6.5–7.5",duration:"24–48 hrs",medium:"Glucose + yeast extract"},drying_method:"spray_dry",carrier:"Talc", propagation_category:"needs_activation",activation_method:"Dilute in water. Apply to soil.",propagation_method:null,propagation_difficulty:"easy",propagation_gram_type:"positive", viability_rate:"≥80%",shelf_life_temps:{c4:"20 months",c25:"14 months",c35:"7 months",c45:"2 months"}, propagation_notes:"No commercial product exists. Glucanase production is shown in the lab only.", storage_temp:"<25°C", colonisation:"medium", avoid_with:["broad-spectrum fungicides"], oxygen:"facultative", source:"soil", repro_speed:"medium", pesticide_compat:"safe", notes:"Research organism: no commercial product exists. · Makes glucanase (lab). No source was found for a Trichoderma synergy.",
+    safety_warning:"Low risk (risk group 1), but rare infections have been reported in seriously ill hospital patients. No product exists. Wear gloves, cover cuts, and keep it away from people with weak immunity.",
+    strains:[{id:"ATCC 49278 (= DSM 5162)",product:"—",company:"Type strain",notes:"Glucanase producer reference"},{id:"SJ-4",product:"—",company:"Research isolate",notes:"No published record of this strain found"}] },
 
   // ── YEASTS ──
   { id:54, name:"Saccharomyces cerevisiae", latin:"Saccharomyces cerevisiae", type:"Fungi", genus:"Saccharomyces", documentedCrops:["banana","cassava","chili","corn","cucumber","durian","guava","jackfruit","lemongrass","lime","mango","okra","papaya","pineapple","rubber","soursop","sweet potato","tomato","vegetable","watermelon"],
@@ -7948,6 +7957,72 @@ Object.entries({
    "ms": "Risiko rendah bagi pekerja sihat, tetapi kira-kira 110 jangkitan jarang pernah dilaporkan, kebanyakannya jangkitan darah pada pesakit hospital yang memakai kateter atau lemah imun. Orang sebegini tidak patut mengendalikan kultur pekat.",
    "zh": "对健康人员风险低,但已报告约 110 例罕见感染,多为留置导管或免疫力低下的住院病人的血流感染。这类人群不应接触浓缩培养物。"
   }
+ },
+ "6": {
+  "safety_warning": {
+   "ms": "Risiko rendah (kumpulan risiko 1), tetapi habuk produk boleh menyebabkan alahan. Label produk berdaftar (cth. Serenade) meminta pencampur dan penyembur memakai sarung tangan, baju lengan panjang dan topeng habuk atau respirator. Jangan sedut kabus semburan, dan basuh tangan selepas guna.",
+   "zh": "风险低(风险等级 1),但产品粉尘可能引起过敏。已登记产品的标签(如 Serenade)要求配药和喷药人员戴手套、穿长袖衣服并戴防尘口罩或呼吸器。不要吸入喷雾,使用后要洗手。"
+  }
+ },
+ "7": {
+  "safety_warning": {
+   "ms": "Risiko rendah (kumpulan risiko 1), tetapi habuk produk boleh menyebabkan alahan. Label produk berdaftar (cth. Double Nickel) meminta pencampur dan penyembur memakai sarung tangan, baju lengan panjang dan topeng habuk atau respirator. Jangan sedut kabus semburan, dan basuh tangan selepas guna.",
+   "zh": "风险低(风险等级 1),但产品粉尘可能引起过敏。已登记产品的标签(如 Double Nickel)要求配药和喷药人员戴手套、穿长袖衣服并戴防尘口罩或呼吸器。不要吸入喷雾,使用后要洗手。"
+  }
+ },
+ "8": {
+  "safety_warning": {
+   "ms": "Risiko rendah (kumpulan risiko 1), tetapi habuk produk boleh menyebabkan alahan. Label produk berdaftar (cth. Serenade, Double Nickel) meminta pencampur dan penyembur memakai sarung tangan, baju lengan panjang dan topeng habuk atau respirator. Jangan sedut kabus semburan, dan basuh tangan selepas guna.",
+   "zh": "风险低(风险等级 1),但产品粉尘可能引起过敏。已登记产品的标签(如 Serenade、Double Nickel)要求配药和喷药人员戴手套、穿长袖衣服并戴防尘口罩或呼吸器。不要吸入喷雾,使用后要洗手。"
+  }
+ },
+ "9": {
+  "safety_warning": {
+   "ms": "Risiko rendah (kumpulan risiko 1), tetapi habuk produk boleh menyebabkan alahan, dan jangkitan jarang berlaku pada pesakit yang sangat uzur serta strain yang menyebabkan keracunan makanan pernah dilaporkan. Label Sonata meminta pencampur dan penyembur memakai sarung tangan, baju lengan panjang dan topeng habuk atau respirator. Guna produk berdaftar sahaja; jangan peram sendiri.",
+   "zh": "风险低(风险等级 1),但产品粉尘可能引起过敏;也有在重病患者中罕见感染以及引起食物中毒的菌株的报告。Sonata 标签要求配药和喷药人员戴手套、穿长袖衣服并戴防尘口罩或呼吸器。只使用已登记的产品,不要自行发酵。"
+  }
+ },
+ "11": {
+  "safety_warning": {
+   "ms": "Kebanyakannya berisiko rendah (kumpulan risiko 1), tetapi sesetengah strain menyebabkan keracunan makanan, dan spesies ini dikaitkan dengan keguguran dan jangkitan ambing (mastitis) pada lembu. Label EcoGuard dahulu mewajibkan pakaian pelindung dan respirator. Guna hanya produk berdaftar yang telah diuji; jauhkan daripada makanan ternakan, susu dan makanan; pakai sarung tangan dan topeng habuk.",
+   "zh": "大多风险低(风险等级 1),但部分菌株会引起食物中毒,且该菌种与牛的流产和乳房炎有关。以前的 EcoGuard 标签要求穿防护服并戴呼吸器。只使用已登记、经检测的产品;远离饲料、牛奶和食物;戴手套和防尘口罩。"
+  }
+ },
+ "12": {
+  "safety_warning": {
+   "ms": "Risiko rendah bagi manusia (kumpulan risiko 1), tetapi habuk produk boleh menyebabkan alahan: label meminta pencampur dan penyembur memakai sarung tangan, baju lengan panjang dan topeng habuk atau respirator, dan tidak membenarkan orang masuk ke kawasan yang disembur selama 4 jam. Bt adalah saudara dekat B. cereus (keracunan makanan), jadi EFSA menasihatkan supaya tidak menyembur banyak pada sayur berdaun seperti kubis dan salad sejurus sebelum tuai. Basuh hasil sebelum dimakan.",
+   "zh": "对人风险低(风险等级 1),但产品粉尘可能引起过敏:标签要求配药和喷药人员戴手套、穿长袖衣服并戴防尘口罩或呼吸器,喷药后 4 小时内不得让人进入喷洒区。Bt 与蜡样芽孢杆菌(食物中毒)是近亲,因此 EFSA 建议不要在收获前不久对卷心菜、生菜等叶菜大量喷洒。食用前请清洗农产品。"
+  }
+ },
+ "13": {
+  "safety_warning": {
+   "ms": "Jangan guna spesies ini di ladang. B. cereus ialah bakteria kumpulan risiko 2 (DSMZ) dan punca keracunan makanan yang terkenal (muntah atau cirit-birit), terutamanya daripada nasi dan makanan berkanji lain. Tiada produk ladang berdaftar dijual: satu-satunya strain produk di AS (BP01) telah dibatalkan pada 2019–2020. Jangan sekali-kali kultur, peram atau biakkannya, dan jangan beli produk yang mendakwa mengandunginya. Jauhkan daripada hasil tuaian, makanan ternakan dan dapur.",
+   "zh": "不要在农场使用此菌种。蜡样芽孢杆菌是风险等级 2 的细菌(DSMZ),是众所周知的食物中毒病原(呕吐或腹泻),尤其来自米饭和其他淀粉类食物。没有已登记的农用产品在售:美国唯一的产品菌株(BP01)已于 2019–2020 年撤销登记。切勿培养、发酵或扩繁,也不要购买声称含有它的产品。使其远离收获的农产品、饲料和厨房。"
+  },
+  "propagation_notes": {
+   "ms": "Jangan biakkan ini di ladang: ia organisma kumpulan risiko 2 (lihat amaran keselamatan). Tiada produk berdaftar wujud.",
+   "zh": "不要在农场扩繁:这是风险等级 2 的生物(见安全警告)。没有已登记的产品。"
+  },
+  "activation_method": {
+   "ms": "Bukan untuk kegunaan ladang. Tiada produk berdaftar wujud (lihat amaran keselamatan).",
+   "zh": "不可用于农场。没有已登记的产品(见安全警告)。"
+  },
+  "notes": {
+   "ms": "Bakteria keracunan makanan kumpulan risiko 2: bukan untuk kegunaan ladang. · Strain UW85 menindas penyakit rebah anak benih alfalfa dalam satu ujian ladang (penyelidikan sahaja); strain BP01 digunakan dalam produk pengawal atur pertumbuhan kapas sehingga 2020.",
+   "zh": "风险等级 2 的食物中毒细菌:不可用于农场。· 菌株 UW85 在一项田间试验中抑制了紫花苜蓿猝倒病(仅为研究);菌株 BP01 曾用于棉花植物生长调节剂产品,直到 2020 年。"
+  }
+ },
+ "51": {
+  "safety_warning": {
+   "ms": "Risiko rendah bagi manusia (kumpulan risiko 1; US EPA), tetapi habuk produk boleh menyebabkan alahan: label meminta pencampur dan pengguna memakai topeng habuk atau respirator (dan sarung tangan untuk butiran), dan tidak membenarkan orang masuk ke kawasan yang dirawat selama 4 jam.",
+   "zh": "对人风险低(风险等级 1;美国 EPA),但产品粉尘可能引起过敏:标签要求配药和施药人员戴防尘口罩或呼吸器(使用颗粒剂时还要戴手套),处理后 4 小时内不得让人进入处理区。"
+  }
+ },
+ "53": {
+  "safety_warning": {
+   "ms": "Risiko rendah (kumpulan risiko 1), tetapi jangkitan jarang berlaku pernah dilaporkan pada pesakit hospital yang sangat uzur. Tiada produk wujud. Pakai sarung tangan, tutup luka, dan jauhkan daripada orang yang lemah imun.",
+   "zh": "风险低(风险等级 1),但曾有在重病住院患者中罕见感染的报告。没有相关产品。请戴手套、包好伤口,并远离免疫力低下者。"
+  }
  }
 }).forEach(([id, f]) => { MICROBE_I18N[id] = Object.assign(MICROBE_I18N[id] || {}, f); });
 // Field corrections from the same audit.
@@ -8096,6 +8171,92 @@ Object.entries({
   "notes": {
    "ms": "Aktinomiset mesofilik (bukan termofilik), biasa dalam tanah dan kompos. Ia tidak mengikat nitrogen sendiri tetapi hidup di dalam nodul kekacang dan membantu nodulasi dalam ujian rumah hijau. · Ditemui di dalam nodul — sinergi dengan Rhizobium.",
    "zh": "中温放线菌(并非嗜热菌),常见于土壤和堆肥中。它本身不固氮,但生活在豆科根瘤内,温室试验中可促进结瘤。· 存在于根瘤内部 — 与根瘤菌协同。"
+  }
+ },
+ "11": {
+  "activation_method": {
+   "ms": "Larutkan dalam air bersih pada suhu biasa, mengikut label. Guna produk yang telah dicairkan dalam masa 8 jam.",
+   "zh": "按标签在常温清水中溶解。稀释后的产品须在 8 小时内用完。"
+  },
+  "propagation_notes": {
+   "ms": "Bukan termofilik: ia tumbuh paling baik pada kira-kira 30–40 °C (julat 15–55 °C). Larutkan dalam air bersih pada suhu biasa.",
+   "zh": "不是嗜热菌:最适生长温度约 30–40 °C(范围 15–55 °C)。在常温清水中溶解即可。"
+  },
+  "notes": {
+   "ms": "Bacillus mesofilik (tumbuh paling baik pada kira-kira 30–40 °C). Dijual di AS sebagai produk penyakit rumput padang (EcoGuard, pendaftaran dibatalkan pada 2020). Kegunaan dalam kompos tidak didokumenkan.",
+   "zh": "中温型芽孢杆菌(最适生长温度约 30–40 °C)。在美国曾作为草坪病害产品销售(EcoGuard,2020 年撤销登记)。用于堆肥没有文献记录。"
+  }
+ },
+ "12": {
+  "notes": {
+   "ms": "Protein kristal hanya berkesan apabila dimakan oleh larva sasaran. · Sasaran: ulat (ulat ratus, ulat bebuli, rama-rama belakang berlian). Kebanyakan strain tidak mengawal kumbang, tetapi strain tenebrionis (Novodor) didaftarkan untuk kumbang kentang Colorado.",
+   "zh": "晶体蛋白只有在被目标幼虫吃下后才起作用。· 防治对象:毛虫(粘虫、棉铃虫、小菜蛾)。大多数菌株不能防治甲虫,但拟步甲亚种(tenebrionis,Novodor)已登记用于防治马铃薯甲虫。"
+  }
+ },
+ "15": {
+  "benefits": {
+   "ms": [
+    "Pengikatan N (sesetengah strain sahaja)",
+    "Antibiotik polymyxin",
+    "Penghasilan giberelin",
+    "Penambahbaikan struktur tanah"
+   ],
+   "zh": [
+    "固氮(仅部分菌株)",
+    "产生 polymyxin 抗生素",
+    "产生赤霉素",
+    "改善土壤结构"
+   ]
+  },
+  "activation_method": {
+   "ms": "Rehidrasi dalam air selama 30 minit, mengikut label.",
+   "zh": "按标签在水中复水 30 分钟。"
+  },
+  "propagation_notes": {
+   "ms": "Aktiviti antikulat biasa bagi spesies ini, tetapi hanya sesetengah strain mengikat nitrogen (E681 tidak). Pastikan strain dalam produk anda pengikat nitrogen sebelum bergantung padanya untuk nitrogen.",
+   "zh": "该菌种普遍具有抗真菌活性,但只有部分菌株能固氮(E681 不能)。在依靠它提供氮素之前,请确认您产品中的菌株能固氮。"
+  },
+  "notes": {
+   "ms": "Antikulat; sesetengah strain juga mengikat nitrogen (bukan semua: E681 tidak boleh). Tiada produk diluluskan di EU. · Inokulan asas yang baik jika ada produk yang telah diuji.",
+   "zh": "抗真菌;部分菌株还能固氮(并非全部:E681 不能)。欧盟没有批准的产品。· 如有经检测的产品,可作为良好的基础接种剂。"
+  }
+ },
+ "51": {
+  "benefits": {
+   "ms": [
+    "Larva nyamuk & agas kulat",
+    "Khusus Diptera",
+    "Risiko rendah kepada lebah dan serangga berfaedah lain"
+   ],
+   "zh": [
+    "控制蚊和真菌蚋幼虫",
+    "双翅目专性",
+    "对蜜蜂和其他益虫风险低"
+   ]
+  },
+  "notes": {
+   "ms": "Larva nyamuk, lalat hitam dan agas kulat. Protein kristal berkesan di dalam air apabila dimakan oleh larva. Hanya cairkan dan siram. · Sasaran: agas kulat, nyamuk. Risiko rendah kepada lebah dan organisma tanah (US EPA, EFSA).",
+   "zh": "蚊、蚋和真菌蚋的幼虫。晶体蛋白在水中被幼虫吃下后起作用。只需稀释后浇灌。· 防治对象:真菌蚋、蚊子。对蜜蜂和土壤生物风险低(美国 EPA、EFSA)。"
+  }
+ },
+ "52": {
+  "propagation_notes": {
+   "ms": "Tiada produk komersial wujud. Aktiviti antikulat (pelgipeptin) hanya ditunjukkan dalam ujian makmal; tiada sumber ditemui bagi kawalan Pythium atau Phytophthora.",
+   "zh": "没有商业产品。抗真菌活性(pelgipeptin)仅在实验室试验中显示;没有找到防治腐霉或疫霉的来源。"
+  },
+  "notes": {
+   "ms": "Organisma penyelidikan: tiada produk komersial wujud. · Sebatian antikulat (pelgipeptin) ditunjukkan dalam ujian makmal sahaja.",
+   "zh": "研究用微生物:没有商业产品。· 抗真菌化合物(pelgipeptin)仅在实验室试验中显示。"
+  }
+ },
+ "53": {
+  "propagation_notes": {
+   "ms": "Tiada produk komersial wujud. Penghasilan glukanase hanya ditunjukkan di makmal.",
+   "zh": "没有商业产品。葡聚糖酶的产生仅在实验室中显示。"
+  },
+  "notes": {
+   "ms": "Organisma penyelidikan: tiada produk komersial wujud. · Menghasilkan glukanase (makmal). Tiada sumber ditemui bagi sinergi dengan Trichoderma.",
+   "zh": "研究用微生物:没有商业产品。· 能产生葡聚糖酶(实验室)。没有找到与木霉协同作用的来源。"
   }
  }
 }).forEach(([id, f]) => { MICROBE_I18N[id] = Object.assign(MICROBE_I18N[id] || {}, f); });

@@ -2,19 +2,22 @@
 
 Every field of the AMIS microbe records was checked against published sources: culture collections (DSMZ, BacDive, ATCC, LPSN), the German biosafety lists (TRBA 460/466), regulators (US EPA, EU, Health Canada), WHO, product labels, and peer-reviewed papers. Each check gave one of four verdicts: **ok**, **partly** (partly right), **wrong**, or **unsupported** (no source found).
 
-- Microbes checked: 70 of 83.
-- Field checks: 2674 (ok 497, partly 444, wrong 95, unsupported 1638).
-- Not checked: the 13 microbes of the Bacillus batch (Bacillus subtilis, Bacillus amyloliquefaciens, Bacillus velezensis, Bacillus pumilus, Bacillus megaterium, Bacillus licheniformis, Bacillus thuringiensis, Bacillus cereus, Bacillus coagulans, Paenibacillus polymyxa, Bacillus thuringiensis var. israelensis, Paenibacillus elgii, Paenibacillus glucanolyticus). The research run for this batch was stopped by an automated safety filter before it produced results, so these records are unchanged and unaudited.
+- Microbes checked: 83 of 83.
+- Field checks: 2955 (ok 554, partly 553, wrong 123, unsupported 1725).
+- The 13 *Bacillus*/*Paenibacillus* microbes (ids 6–15, 51–53) were checked in a second pass, also in December 2026.
 
 ## What was fixed in the app
 
-**Safety warnings (en, ms, zh).** 24 microbes now carry a sourced safety warning. Before, only 4 had one, and 2 of those were understated.
+**Safety warnings (en, ms, zh).** 33 microbes now carry a sourced safety warning. Before, only 4 had one, and 2 of those were understated.
 
 - Risk group 2 human pathogens that had no warning or a weak one: *Klebsiella variicola*, *Enterobacter cloacae*, *Stenotrophomonas maltophilia*, *Chryseobacterium indologenes*, *Sphingomonas paucimobilis*, *Serratia marcescens*, *Burkholderia cepacia* (US EPA cancelled all its products in 2002–2003), *Pseudomonas aeruginosa*, *Nocardia asteroides*, *Pseudomonas putida* (type strain), *Candida tropicalis* (WHO high-priority fungal pathogen), *Aspergillus niger* and *A. awamori* (toxin-producing), *Purpureocillium lilacinum*, *Trichoderma longibrachiatum*.
 - Label PPE and allergy warnings: *Beauveria bassiana*, *Metarhizium anisopliae*, *Isaria (Cordyceps) fumosorosea*, *Streptomyces lydicus* (Actinovate).
+- *Bacillus cereus*: risk group 2 and a well-known cause of food poisoning; AMIS called it a beneficial microbe with only a "some strains opportunistic" note. It is now marked not for farm use, with propagation "lab only / do not" and its crop list removed.
+- *Bacillus licheniformis*: some strains cause food poisoning and it is linked to abortion and mastitis in cattle; the old EcoGuard label required a respirator.
+- Label PPE and allergy warnings for the *Bacillus* products: *B. subtilis*, *B. amyloliquefaciens*, *B. velezensis*, *B. pumilus* (also rare infections), *B. thuringiensis* (plus EFSA's advice against heavy sprays on leafy vegetables just before harvest) and Bti. A short hygiene note for *Paenibacillus glucanolyticus* (rare infections in very sick patients).
 - Other: home-made LAB serum (*Lactobacillus plantarum*, *L. acidophilus*), cyanobacterial toxins, rare infections from *Herbaspirillum seropedicae* and *Yarrowia lipolytica*.
 
-**On-farm multiplication stopped for risk group 2 organisms.** Farm propagation is now marked "lab only / do not" for *T. longibrachiatum*, *A. niger*, *A. awamori*, *C. tropicalis* and the other risk group 2 microbes. Their propagation text now says not to multiply them.
+**On-farm multiplication stopped for risk group 2 organisms.** Farm propagation is now marked "lab only / do not" for *T. longibrachiatum*, *A. niger*, *A. awamori*, *C. tropicalis*, *B. cereus* and the other risk group 2 microbes. Their propagation text now says not to multiply them.
 
 **Records corrected:**
 - *Nocardia asteroides*: crop list removed; only bioremediation kept as a function.
@@ -32,6 +35,9 @@ Every field of the AMIS microbe records was checked against published sources: c
   | *Rhodobacter* | *Cereibacter* |
   | *Isaria* | *Cordyceps* |
   | genus "Cyanobacteria" | *Trichormus* |
+  | *Bacillus megaterium* | *Priestia megaterium* |
+  | *Bacillus coagulans* | *Heyndrickxia coagulans* |
+  | *B. thuringiensis israelensis* | *B. thuringiensis* subsp. *israelensis* |
 
 - *Streptomyces lydicus*: it makes natamycin, not candicidin; it is a Rhizobium nodulation helper, not a mycorrhiza helper; label shelf life is 12 months.
 - *Micromonospora*: mesophilic, not thermophilic; does not fix nitrogen.
@@ -39,6 +45,19 @@ Every field of the AMIS microbe records was checked against published sources: c
 - *Beauveria bassiana*: storage 4–29 °C per the label; diluted spray kept only the same day.
 - *T. atroviride*: the registered use is pruning-wound treatment.
 - LAB serum: rice wash plus milk does not reliably produce *Lactobacillus* (University of Hawai'i 2023).
+- *Bacillus* group (second pass):
+  - Many products sold as *B. subtilis* or *B. amyloliquefaciens* are *B. velezensis* by genome: QST 713 (Serenade), GB03, FZB42 (RhizoVital), D747 (Double Nickel, Amylo-X). AMIS now says so in the strain notes and lists FZB42 and D747 under *B. velezensis*.
+  - *B. velezensis*: "SB3086 / Velifer / BASF" removed. SB3086 is *B. licheniformis*, and Velifer is a *Beauveria bassiana* insecticide.
+  - *B. amyloliquefaciens*: Amylo-X contains D747, not TJ1000. Stargus is a different strain (F727).
+  - *B. subtilis*: GB03 products (Kodiak, Companion) are no longer registered in the US; RhizoVital is FZB42, not FZB24; Becker Underwood is now BASF and Novozymes is now Novonesis.
+  - *B. thuringiensis*: Agree is a Certis product (strain GC-91); DiPel, Javelin and Thuricide are three different kurstaki strains; strain tenebrionis (Novodor) is registered against Colorado potato beetle, so "not effective against beetles" is removed; trunk injection removed (not on any label).
+  - Bti: Gnatrol contains AM65-52, not IPS-78; Aquabac is strain BMP 144 from Becker Microbial Products; storage is 15–30 °C, not below 4 °C.
+  - *B. licheniformis*: mesophilic, not thermophilic; EcoGuard's US registration was cancelled in 2020; diluted spray keeps 8 hours, not 48.
+  - *B. megaterium*: the AMIS strain/product pairs could not be found; replaced with BiomaPhos (strain CNPMS B119, Brazil) and the type strain. Optimum temperature 37 °C, not 26 °C.
+  - *B. coagulans*: a human probiotic with no crop evidence; crop list removed; LactoSpore is Sabinsa strain MTCC 5856, and Unique IS-2 belongs to Unique Biotech; minimum temperature 22 °C, not 35 °C.
+  - *Paenibacillus polymyxa*: "Cerall / Pp-B34" removed (Cerall is a *Pseudomonas chlororaphis* product). Only some strains fix nitrogen; E681 cannot.
+  - *P. elgii* and *P. glucanolyticus*: no commercial product exists; the "commercial product" notes are corrected; KCTC 3832 and ATCC 55078 were wrong strain numbers.
+  - Growth temperatures corrected where the type strain data disagree (no growth at 10 °C for *B. subtilis*, *B. pumilus*, *P. polymyxa*; *B. cereus* grows from 4 °C; *B. velezensis* up to 45 °C). *B. amyloliquefaciens*, *B. velezensis* and *B. pumilus* are aerobic, not facultative.
 - Strain IDs, products and companies corrected for: *T. harzianum*, *T. viride*, *T. atroviride*, *T. longibrachiatum*, *Clonostachys rosea*, *Azotobacter vinelandii*, *Azospirillum lipoferum*, *R. leguminosarum*, *Bradyrhizobium japonicum*, *Gluconacetobacter*, *Anabaena azollae*, *S. meliloti*, *M. ciceri*, *Serratia marcescens*, *S. griseus*, *S. viridosporus*, *S. lydicus*, *Beauveria*, *Metarhizium*, *Pochonia*, *C. tropicalis*, *A. niger*, *A. awamori*.
 
 ## Not changed, but not supported by sources
@@ -49,6 +68,8 @@ Most of the AMIS handling numbers have no published source and should be treated
 - UV, heat, drought and salt ratings
 - viability rates
 - most pH ranges
+
+- *Bacillus* group: crop lists are mostly broader than any label (durian, rubber, cocoa, lychee and others are on no label checked); they are kept but unsupported. *B. coagulans* is still listed as found in compost (the type strain is from milk; AMIS has no "food" habitat option).
 
 Most crop lists repeat the same tropical crops (durian, rambutan, rubber and others) for which no trial was found. The fermentation fields for mycorrhizal fungi describe something impossible, since these fungi grow only on living roots. Their propagation is not impossible, though: on-farm production on host plants is documented.
 
@@ -136,6 +157,185 @@ ok 8 · partly 4 · wrong 5 · unsupported 25
 - **partly** `notes`: Thermotolerance correct, but AMIS omits that this is what makes it a human pathogen ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC88664))
 - **wrong** `strains`: ITEM 908 is a T. harzianum strain (EU-assessed with T-22), not T. longibrachiatum; MK1 not verified ([source](https://doi.org/10.2903/j.efsa.2013.3055))
 - **wrong** `safety_warning`: A strong warning is needed: TRBA 460 risk group 2; causes serious infections in immunocompromised people ([source](https://www.baua.de/DE/Angebote/Regelwerk/TRBA/TRBA-460.html))
+
+### 6. Bacillus subtilis
+
+B. subtilis is a risk group 1 soil bacterium with EFSA QPS status (strains must lack toxin activity). Most AMIS strains for it are now filed under B. velezensis or B. amyloliquefaciens, and Kodiak/Companion (GB03) are no longer EPA-active. Products need a respirator and gloves because the dust can cause allergy.
+
+ok 4 · partly 10 · wrong 2 · unsupported 6
+
+- **wrong** `strains: GB03 -> Kodiak/Companion -> Bayer/Growth Products`: GB03 is B. velezensis (Fan 2017) / B. amyloliquefaciens (genome 2014). Kodiak US registrations inactive since 2014-15; Companion moved to DPH Biologicals and inactive since 2020. ([source](https://ordspub.epa.gov/ords/pesticides/cswu/ppls/264-970))
+- **wrong** `safety_warning`: Risk group 1, but labels require a respirator and gloves because product dust can cause allergic sensitization; EFSA QPS requires absence of toxigenic activity. A short handling warning is needed. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/000264-01152-20220217.pdf))
+- **partly** `taxonomy`: Bacteria; Bacillota (formerly Firmicutes); Bacilli; LPSN now lists order Caryophanales (Bacillales is the long-used name); Bacillaceae. ([source](https://lpsn.dsmz.de/genus/bacillus))
+- **partly** `functions`: Antifungal/biocontrol: yes (registered products). PGPR/ISR: lab and product evidence, mostly from strains now classed as B. velezensis. Phytohormone and stress tolerance: no source checked. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/000264-01152-20220217.pdf))
+- **partly** `benefits`: Broad-spectrum label claims and spores are correct. Iturin-type lipopeptides are typical of B. velezensis strains like QST 713 (Fan 2018), not of B. subtilis in general. ([source](https://www.frontiersin.org/articles/10.3389/fmicb.2018.02491/full))
+- **partly** `documentedCrops`: Serenade label covers tomato, pepper, cucurbits, citrus, mango, papaya, banana, pineapple, corn, okra, turf, ornamentals. Cocoa, rubber, lychee, longan, rambutan, guava, jackfruit, soursop, lemongrass not found on US labels checked. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/000264-01152-20220217.pdf))
+- **partly** `temp`: Type strain: growth 22-55 °C, optimum 30 °C, NO growth at 10 °C. ([source](https://bacdive.dsmz.de/strain/1172))
+- **partly** `propagation_category / activation_method / propagation_method / propagation_difficulty / propagation_gram_type`: Gram-positive is correct. Activation advice (molasses, 30 min soak) is not on the EPA labels checked; labels say mix product with water and spray/drench. AMIS rightly advises against farm propagation; 'easy' difficulty conflicts with that advice. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/000264-01152-20220217.pdf))
+- **partly** `strains: QST 713 -> Serenade ASO/Max -> Bayer`: Product and company correct (active EPA 264-1152, 264-1151; label allows organic production). But QST 713 is B. velezensis by genome (Pandin 2018) and B. amyloliquefaciens in EU law; listed twice in AMIS (also under #8). ([source](https://pubmed.ncbi.nlm.nih.gov/29702132/))
+- **partly** `strains: MBI 600 -> Subtilex -> Becker Underwood`: Product is Subtilex NG (alt. Serifel NG), now BASF. EPA renamed the strain B. amyloliquefaciens MBI 600; Samaras 2021 genome study says B. subtilis. Species unresolved. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/071840-00008-20181114.pdf))
+- **partly** `strains: FZB24 -> Taegro/RhizoVital -> Novozymes/ABiTEP`: Taegro (FZB24) is right, Novozymes now part of Novonesis. RhizoVital contains FZB42, not FZB24. FZB24 is filed as B. amyloliquefaciens (EU) / B. subtilis var. amyloliquefaciens (EPA). ([source](https://ordspub.epa.gov/ords/pesticides/cswu/ppls/70127-12))
+- **partly** `notes`: Do-not-propagate advice is sound. 'Most versatile' is not a sourced claim, and the best-known products are now B. velezensis. ([source](https://www.frontiersin.org/articles/10.3389/fmicb.2018.02491/full))
+
+### 7. Bacillus amyloliquefaciens
+
+B. amyloliquefaciens is risk group 1 with EFSA QPS status, but AMIS's farm strains (FZB42, D747) are B. velezensis by genome studies. Amylo-X is D747 (not TJ1000) and Stargus is strain F727 from Marrone/ProFarm, not Certis. Products need respirator and gloves.
+
+ok 2 · partly 12 · wrong 2 · unsupported 6
+
+- **wrong** `strains: TJ1000 -> Amylo-X -> Intrachem Bio Italia`: Amylo-X contains D747 (EPA alt. brand of 70051-107; EU D747). TJ1000 (ATCC BAA-390) is a wheat-foliage strain with no EU product found. ([source](https://ordspub.epa.gov/ords/pesticides/cswu/ppls/70051-107))
+- **wrong** `safety_warning`: Risk group 1, but labels require respirator and gloves (allergic sensitization). Warning needed. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/070051-00107-20170615.pdf))
+- **partly** `name / latin / genus / type`: Valid name, but most AMIS strains (FZB42, D747) are B. velezensis by genome. ([source](https://lpsn.dsmz.de/species/bacillus-velezensis))
+- **partly** `taxonomy`: Bacteria; Bacillota (formerly Firmicutes); Bacilli; LPSN now lists order Caryophanales (Bacillales is the long-used name); Bacillaceae. ([source](https://lpsn.dsmz.de/genus/bacillus))
+- **partly** `paddy_niche`: Double Nickel (D747) label lists rice blast and sheath blight on cereals incl. rice (foliar). Rhizosphere claim not checked. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/070051-00107-20170615.pdf))
+- **partly** `functions`: Antifungal/biocontrol: product. PGPR: field data for FZB42/FZB24 (B. velezensis). Phytohormone: not checked. ([source](https://www.frontiersin.org/articles/10.3389/fmicb.2018.02491/full))
+- **partly** `benefits`: Lipopeptides (iturins, fengycin) in D747 products and blast on label are supported. Cytokinin production: no source found. ([source](https://www.frontiersin.org/articles/10.3389/fmicb.2018.02491/full))
+- **partly** `application`: Label: foliar, soil, drip/sprinkler chemigation. Seed treatment not on the D747 label checked. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/070051-00107-20170615.pdf))
+- **partly** `temp`: Type strain: optimum 30-40 °C; growth 30-45 °C; no growth at 10 °C or 55 °C; none above 50 °C. ([source](https://bacdive.dsmz.de/strain/598))
+- **partly** `oxygen`: Type strain listed as obligate aerobe (CIP); only a machine prediction says facultative. ([source](https://bacdive.dsmz.de/strain/598))
+- **partly** `source`: Type strain is from soil/industrial fermentation; rhizosphere strains are mostly B. velezensis. ([source](https://bacdive.dsmz.de/strain/598))
+- **partly** `propagation_category / activation_method / propagation_method / propagation_difficulty / propagation_gram_type`: Gram-positive is correct. Activation advice (molasses, 30 min soak) is not on the EPA labels checked; labels say mix product with water and spray/drench. AMIS rightly advises against farm propagation; 'easy' difficulty conflicts with that advice. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/070051-00107-20170615.pdf))
+- **partly** `strains: D747 -> Double Nickel/Stargus -> Certis USA`: D747 = Double Nickel and Amylo-X (Certis, active EPA). Stargus is a different strain (F727, Marrone/ProFarm). Label allows organic production. D747 should be named B. velezensis (Fan 2018). ([source](https://www3.epa.gov/pesticides/chem_search/ppls/070051-00107-20170615.pdf))
+- **partly** `strains: FZB42 -> RhizoVital 42 -> ABiTEP`: Triple is correct, but FZB42 is B. velezensis (DSM 23117) and should be listed under AMIS #8. ([source](https://www.dsmz.de/collection/catalogue/details/culture/DSM-23117))
+
+### 8. Bacillus velezensis
+
+B. velezensis is the correct current name for most top Bacillus biofungicide strains (QST 713, D747, FZB42, GB03); it is risk group 1 with EFSA QPS status. AMIS's SB3086/Velifer/BASF entry is wrong (SB3086 is B. licheniformis; Velifer is a Beauveria insecticide). The type strain is aerobic, grows at 15-45 °C, not up to 50 °C.
+
+ok 5 · partly 9 · wrong 3 · unsupported 5
+
+- **wrong** `oxygen`: Type strain is respiratory and did not grow anaerobically (with nitrate or fumarate). ([source](https://typeset.io/pdf/bacillus-velezensis-sp-nov-a-surfactant-producing-bacterium-4cuk8f2zw6.pdf))
+- **wrong** `strains: SB3086 -> Velifer -> BASF`: SB3086 is Bacillus licheniformis (Novozymes Green Releaf, EPA inactive 2020). Velifer is BASF's Beauveria bassiana PPRI 5339 insecticide. Remove. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/070127-00002-20030204.pdf))
+- **wrong** `safety_warning`: Risk group 1 and QPS, but registered products carry an allergy (sensitization) warning and require respirator and gloves. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/000264-01152-20220217.pdf))
+- **partly** `taxonomy`: Bacteria; Bacillota (formerly Firmicutes); Bacilli; LPSN now lists order Caryophanales (Bacillales is the long-used name); Bacillaceae. ([source](https://lpsn.dsmz.de/genus/bacillus))
+- **partly** `documentedCrops`: Banana, pineapple, cucurbits on Serenade/Double Nickel labels. Durian, mangosteen, passion fruit, rubber not found in sources checked. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/000264-01152-20220217.pdf))
+- **partly** `benefits`: Lipopeptides, root colonisation and volatiles are documented for FZB42. 'Strongest iturin producer' is not a sourced claim. ([source](https://www.frontiersin.org/articles/10.3389/fmicb.2018.02491/full))
+- **partly** `temp`: Species description: 15-45 °C (max 45, not 50); no optimum given. ([source](https://typeset.io/pdf/bacillus-velezensis-sp-nov-a-surfactant-producing-bacterium-4cuk8f2zw6.pdf))
+- **partly** `ph`: Grows at pH 5-10. ([source](https://typeset.io/pdf/bacillus-velezensis-sp-nov-a-surfactant-producing-bacterium-4cuk8f2zw6.pdf))
+- **partly** `source`: Type strain from brackish river water; FZB42 from soil; species common in soil/roots. ([source](https://www.dsmz.de/collection/catalogue/details/culture/DSM-23117))
+- **partly** `propagation_category / activation_method / propagation_method / propagation_difficulty / propagation_gram_type`: Gram-positive is correct. Activation advice (molasses, 30 min soak) is not on the EPA labels checked; labels say mix product with water and spray/drench. AMIS rightly advises against farm propagation; 'easy' difficulty conflicts with that advice. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/000264-01152-20220217.pdf))
+- **partly** `missing strains`: FZB42 (RhizoVital), D747 (Double Nickel/Amylo-X) and GB03 belong here. ([source](https://www.frontiersin.org/articles/10.3389/fmicb.2017.00022/full))
+- **partly** `notes`: Strain-specific activity and use of registered products is sound advice. 'Outperforms subtilis' is not a sourced claim. ([source](https://www.frontiersin.org/articles/10.3389/fmicb.2018.02491/full))
+
+### 9. Bacillus pumilus
+
+B. pumilus is risk group 1 with EFSA QPS status (must lack toxin activity); some strains have caused rare infections or food illness, and labels need a respirator. Sonata ASO (QST 2808, Bayer) is the only active US product found; GB34 products are inactive. The type strain is a strict aerobe that does not grow at 10 °C, so AMIS oxygen and minimum temperature are wrong.
+
+ok 4 · partly 8 · wrong 2 · unsupported 7
+
+- **wrong** `oxygen`: Type strain is an obligate aerobe. ([source](https://bacdive.dsmz.de/strain/756))
+- **wrong** `safety_warning`: Risk group 1, but rare human infections and toxin-producing strains exist; Sonata label requires respirator and gloves. Warning needed. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/000264-01153-20200203.pdf))
+- **partly** `taxonomy`: Bacteria; Bacillota (formerly Firmicutes); Bacilli; LPSN now lists order Caryophanales (Bacillales is the long-used name); Bacillaceae. ([source](https://lpsn.dsmz.de/genus/bacillus))
+- **partly** `documentedCrops`: Sonata label covers corn, cucurbits, tomato, pepper, okra, papaya, vegetables. Guava not found. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/000264-01153-20200203.pdf))
+- **partly** `functions`: Biocontrol (product) and ISR (field) supported. Stress tolerance in crops: no source checked. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/000264-01153-20200203.pdf))
+- **partly** `benefits`: ISR supported (INR7, SE34). The bacterium itself tolerates 10% salt; crop salinity/drought benefit not sourced. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC4214988/))
+- **partly** `application`: Main registered use of Sonata is foliar spray; drench and seed sub-label also exist. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/000264-01153-20200203.pdf))
+- **partly** `temp`: Type strain: 22-45 °C; NO growth at 10 °C. Max 45 is right. ([source](https://bacdive.dsmz.de/strain/756))
+- **partly** `propagation_category / activation_method / propagation_method / propagation_difficulty / propagation_gram_type`: Gram-positive is correct. Activation advice (molasses, 30 min soak) is not on the EPA labels checked; labels say mix product with water and spray/drench. AMIS rightly advises against farm propagation; 'easy' difficulty conflicts with that advice. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/000264-01153-20200203.pdf))
+- **partly** `strains: SE34 -> none -> research`: SE34 is known for induced disease resistance (pea root rot, tomato), not salinity/drought in sources found. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC158019/))
+
+### 10. Bacillus megaterium (now Priestia megaterium)
+
+Priestia megaterium (old name Bacillus megaterium) is a risk group 1, EFSA QPS soil bacterium. Its phosphate-solubilising role has real field evidence and a registered Brazilian product (BiomaPhos, strain B119) for maize and sugarcane. AMIS uses the old name, gives unverifiable strains (ATCC 55667, IAM 1030), a wrong optimum temperature and 'facultative' oxygen use.
+
+ok 2 · partly 9 · wrong 1 · unsupported 9
+
+- **wrong** `strains`: Neither triple could be verified. A verified product strain is CNPMS B119 (BiomaPhos, Embrapa/Simbiose, Brazil). Type strain is DSM 32 = ATCC 14581 = IAM 13418. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC11233657/))
+- **partly** `name / latin`: Old name. Current correct name is Priestia megaterium (Gupta et al. 2020). ([source](https://lpsn.dsmz.de/species/priestia-megaterium))
+- **partly** `type / genus`: Bacterium, but genus is now Priestia. ([source](https://lpsn.dsmz.de/species/priestia-megaterium))
+- **partly** `taxonomy`: LPSN now places Bacillaceae in order Caryophanales; phylum, class and family are correct. ([source](https://lpsn.dsmz.de/species/priestia-megaterium))
+- **partly** `documentedCrops`: Field evidence found for maize and sugarcane only. 'corn' and 'maize' are the same crop. Others not checked/not found. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC11233657/))
+- **partly** `functions`: Phosphate solubilisation and PGPR are supported; auxin production by some strains. Potassium solubilisation not found in sources opened. ([source](https://www.canada.ca/en/environment-climate-change/services/evaluating-existing-substances/screening-assessment-bacillus-megaterium.html))
+- **partly** `benefits`: P solubilisation (organic acids) and vitamin B12 production are supported. Cytokinin synthesis not found. B119 makes phosphatase (organic P) per Embrapa. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC8390425/))
+- **partly** `application`: Seed treatment (maize) and in-furrow spray at planting (sugarcane) are documented. Fertigation not documented. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC11233657/))
+- **partly** `temp`: Species min 3-10 °C, opt 37 °C, max about 40-45 °C. Opt 26 °C is not supported. ([source](https://www.canada.ca/en/environment-climate-change/services/evaluating-existing-substances/screening-assessment-bacillus-megaterium.html))
+- **partly** `oxygen`: Type strain DSM 32 is listed as aerobe in BacDive (one source says obligate aerobe). ([source](https://bacdive.dsmz.de/strain/733))
+
+### 11. Bacillus licheniformis
+
+Bacillus licheniformis (name current) is risk group 1 and EFSA QPS, but only for strains shown to be non-toxigenic; some strains cause food poisoning and it is linked to abortion in livestock. The AMIS product EcoGuard (SB3086, Novozymes) is real but its US registration was cancelled in 2020. AMIS wrongly calls it thermophilic and lacks a handling warning.
+
+ok 4 · partly 7 · wrong 4 · unsupported 7
+
+- **wrong** `shelf_life_diluted_hours`: EcoGuard label: use diluted product within 8 hours; do not store diluted product more than 24 hours. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/070127-00002-20130906.pdf))
+- **wrong** `propagation_* / activation_method / propagation_notes`: Gram-positive is correct, but the species is mesophilic (grows best about 30 °C; up to 55 °C), not thermophilic and not 'the most thermostable Bacillus'. Water temperature advice is unsupported. ([source](https://www.vetbact.org/?artid=12))
+- **wrong** `notes`: Not thermophilic (mesophilic, optimum about 30 °C). Compost claim unsupported. ([source](https://www.vetbact.org/?artid=12))
+- **wrong** `safety_warning`: Risk group 1 and EFSA QPS only for strains without toxigenic activity. Some strains cause food poisoning and livestock abortion/mastitis; the registered label required protective clothing and a respirator. A short handling warning is needed. ([source](https://www.canada.ca/en/environment-climate-change/services/evaluating-existing-substances/final-screening-assessment2.html))
+- **partly** `taxonomy`: LPSN now uses order Caryophanales; rest correct. ([source](https://lpsn.dsmz.de/species/bacillus-licheniformis))
+- **partly** `documentedCrops`: Only turf (plus ornamentals and conifers) is backed by a registered label. The tropical crop list is not supported by sources found. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/070127-00002-20130906.pdf))
+- **partly** `functions`: Antifungal/biocontrol supported (SB3086, lab data). PGPR and compost activator not confirmed in sources opened. ([source](https://www.canada.ca/en/environment-climate-change/services/evaluating-existing-substances/final-screening-assessment2.html))
+- **partly** `application`: Foliar spray and soil drench are on the EPA label; compost use not confirmed. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/070127-00002-20130906.pdf))
+- **partly** `temp`: 15-55 °C, optimum 30-40 °C (Canada); best about 30 °C (VetBact). ([source](https://www.canada.ca/en/environment-climate-change/services/evaluating-existing-substances/final-screening-assessment2.html))
+- **partly** `storage_conditions / storage_temp`: EcoGuard label: store at 4-35 °C (40-95 °F), avoid long storage when warm or in sun. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/070127-00002-20130906.pdf))
+- **partly** `strains`: SB3086 = EcoGuard = Novozymes is correct, but the EPA registration was cancelled in Jan 2020 and Novozymes is now Novonesis. ATCC 14580 is the type strain (= DSM 13). ([source](https://ordspub.epa.gov/ords/pesticides/cswu/ppls/70127-2))
+
+### 12. Bacillus thuringiensis
+
+Bacillus thuringiensis is a risk group 1 soil and insect bacterium. It is the active ingredient of many registered caterpillar insecticides (DiPel, XenTari, Agree, Javelin, Thuricide) and of the beetle product Novodor. AMIS mixes up strains and companies, wrongly says Bt does not work on beetles, and has no handling warning even though labels require gloves and a respirator.
+
+ok 6 · partly 13 · wrong 1 · unsupported 4
+
+- **wrong** `safety_warning`: A handling warning is needed: labels require gloves, long sleeves and a particulate respirator for mixers/applicators because of allergy risk, plus a 4-hour REI. EFSA: Bt is not QPS and is in the B. cereus group (food-poisoning concern if many live spores remain on food at harvest). ([source](https://www3.epa.gov/pesticides/chem_search/ppls/073049-00039-20260901.pdf))
+- **partly** `taxonomy`: Bacteria / Bacillota / Bacilli / Caryophanales / Bacillaceae. LPSN now treats Bacillales as a synonym of Caryophanales; BacDive lists order Caryophanales. Phylum, class and family are correct. ([source](https://lpsn.dsmz.de/family/bacillaceae))
+- **partly** `application`: Foliar spray (ground, aerial) and chemigation are on the labels. No trunk-injection use found on DiPel DF or XenTari labels. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/073049-00039-20260901.pdf))
+- **partly** `uv_resistance / heat / drought / salt`: EFSA: spores sprayed on plants are quickly inactivated by UV, so UV resistance is low rather than medium. Heat, drought and salt ratings not checked. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC8535438/))
+- **partly** `temp`: Optimum 28-30 °C reported for strain ABTS-351 (EFSA); type strain grows at 30-37 °C (BacDive). No species min/max found. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC8535438/))
+- **partly** `ph`: Optimum pH 6.8-7.2 for strain ABTS-351 (EFSA). Min/max not found. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC8535438/))
+- **partly** `soil_survival_days / leaf_survival_hours`: EFSA: spores can remain viable in soil for years (so 30 days is too short); on sprayed leaves spores are quickly inactivated by UV. No exact numbers found. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC8535438/))
+- **partly** `storage_conditions / storage_temp`: DiPel DF label: store in a dry place out of sunlight; no temperature given. Novodor label: 40-50 °F (4-10 °C) recommended for best stability. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/073049-00039-20260901.pdf))
+- **partly** `activation_method`: Label: mix with water; a spreader-sticker may be added for hard-to-wet crops. The 24-hour limit was not checked. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/073049-00039-20260901.pdf))
+- **partly** `source`: Found in soil (EFSA), but the type strain came from an insect (Mediterranean flour moth). ([source](https://bacdive.dsmz.de/strain/1006))
+- **partly** `notes`: Caterpillar targets correct (DiPel lists corn earworm/cotton bollworm, armyworms). But the tenebrionis strain AMIS itself lists (Novodor) is registered against Colorado potato beetle, so 'not effective against beetles' is wrong for that strain. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/073049-00048-20090402.pdf))
+- **partly** `strain: kurstaki (Btk)`: Three different kurstaki strains: DiPel = ABTS-351 (Sumitomo Biorational, formerly Valent); Javelin = SA-11 (Certis); Thuricide = SA-12 (Certis). ([source](https://www3.epa.gov/pesticides/chem_search/ppls/073049-00039-20260901.pdf))
+- **partly** `strain: aizawai (Bta)`: XenTari = aizawai ABTS-1857 (Sumitomo Biorational, formerly Valent). Agree = aizawai GC-91 from Certis USA, not Valent. ([source](https://ordspub.epa.gov/ords/pesticides/cswu/ppls/70051-47))
+- **partly** `strain: tenebrionis (Btt)`: Novodor FC = tenebrionis NB-176, EPA Reg. 73049-48, now Sumitomo Biorational. Label also covers elm leaf beetle; crops potato, tomato, eggplant. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/073049-00048-20090402.pdf))
+
+### 13. Bacillus cereus
+
+Bacillus cereus is a risk group 2 soil bacterium and a well-known cause of food poisoning; EFSA does not give it QPS status. No currently registered farm product was found: strain BP01 was sold in cotton plant regulators (Pix Plus) but all registrations were cancelled in 2019-2020, and UW85 stayed a research strain. AMIS understates the health risk, wrongly calls BP01 a research isolate, and lists many crops that could not be sourced.
+
+ok 6 · partly 6 · wrong 2 · unsupported 9
+
+- **wrong** `strain: BP01`: BP01 was an EPA-registered strain in cotton plant-regulator products (Pix Plus with mepiquat chloride; Arysta, earlier BASF); all registrations cancelled 2019-2020. Gibberellin production not verified. ([source](https://ordspub.epa.gov/ords/pesticides/cswu/ppls/66330-351))
+- **wrong** `safety_warning`: Needs a clear warning: risk group 2 (DSMZ/TRBA), known food-poisoning organism, not QPS (EFSA), no currently registered farm product in the US. Do not propagate; gloves and hygiene; keep away from food. ([source](https://www.dsmz.de/collection/catalogue/details/culture/DSM-31))
+- **partly** `taxonomy`: Bacteria / Bacillota / Bacilli / Caryophanales / Bacillaceae. LPSN now treats Bacillales as a synonym of Caryophanales; BacDive lists order Caryophanales. Phylum, class and family are correct. ([source](https://lpsn.dsmz.de/family/bacillaceae))
+- **partly** `application`: UW85 was tested as a seed coating; BP01 was a foliar spray on cotton. No soil-drench product found. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC183411/))
+- **partly** `uv_resistance / heat / drought / salt`: FDA: tolerates 7.5% salt; spores are very tough. Other ratings not checked. ([source](https://www.fda.gov/media/83271/download))
+- **partly** `temp`: FDA: minimum 4 °C, optimum 28-35 °C, maximum 48 °C. Type strain did not grow at 10 °C. ([source](https://www.fda.gov/media/83271/download))
+- **partly** `ph`: FDA: grows from pH 4.9 to 9.3. ([source](https://www.fda.gov/media/83271/download))
+- **partly** `notes / propagation_notes`: Understated. B. cereus is risk group 2 and a common cause of food poisoning (vomiting and diarrhoea), with rare serious cases. Not on the EFSA QPS list. ([source](https://www.dsmz.de/collection/catalogue/details/culture/DSM-31))
+
+### 14. Bacillus coagulans (now Heyndrickxia coagulans)
+
+Heyndrickxia coagulans (old names Bacillus / Weizmannia coagulans) is a risk group 1, EFSA QPS lactic-acid-making spore former used mainly as a human probiotic and animal feed additive. No crop, field or registered farm-input evidence was found, so the AMIS crop list, soil/compost uses and 'compost' origin are not supported. AMIS also mismatches Unique IS-2 with Sabinsa's LactoSpore (which is MTCC 5856).
+
+ok 2 · partly 7 · wrong 2 · unsupported 10
+
+- **wrong** `documentedCrops`: No crop evidence found. Plant growth claims are only list-level mentions in reviews. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC9775066/))
+- **wrong** `source`: Type strain from evaporated milk; species first isolated from spoiled milk; found in foods. ([source](https://www.dsmz.de/collection/catalogue/details/culture/DSM-1))
+- **partly** `name / latin`: Old name. LPSN correct name: Heyndrickxia coagulans (synonyms Weizmannia coagulans, Bacillus coagulans). EFSA still lists it as Bacillus coagulans. ([source](https://lpsn.dsmz.de/species/bacillus-coagulans))
+- **partly** `type / genus`: Bacterium; genus now Heyndrickxia. ([source](https://lpsn.dsmz.de/species/heyndrickxia-coagulans))
+- **partly** `taxonomy`: LPSN order is Caryophanales; rest correct. ([source](https://lpsn.dsmz.de/species/heyndrickxia-coagulans))
+- **partly** `benefits`: Lactic acid production and heat-stable probiotic spores are correct. Soil pH buffering not supported. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC6025323/))
+- **partly** `temp`: Type strain grows from 22 °C (30 °C in one source) to 55-60 °C; optimum 35-50 °C. Min 35 °C is too high. ([source](https://bacdive.dsmz.de/strain/654))
+- **partly** `ph`: Optimum pH 5.5-6.5 (review); one strain grew at pH 4.5 at 65 °C. Max not found. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC6025323/))
+- **partly** `strains`: GBI-30, 6086 = GanedenBC30 (Ganeden, bought by Kerry 2017) is correct. ATCC 7050 is the type strain. Unique IS-2 is from Unique Biotech (India); LactoSpore is Sabinsa's MTCC 5856. All are human probiotics, not farm products. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC4771827/))
+
+### 15. Paenibacillus polymyxa
+
+P. polymyxa is a common risk group 1 soil bacterium with field-proven biocontrol in some strains. AMIS overstates nitrogen fixation: it is strain-dependent and its flagship strain E681 has no nif genes. The listed product Cerall is actually Pseudomonas chlororaphis MA342; no EU-approved P. polymyxa product was found.
+
+ok 7 · partly 7 · wrong 2 · unsupported 5
+
+- **wrong** `strains: E681`: E681 is a real research strain (Korea), biocontrol/growth-promoting, but its genome has no nitrogen-fixation genes. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC2976442/))
+- **wrong** `strains: Pp-B34 / Cerall / Lantmännen BioAgri`: Cerall is Pseudomonas chlororaphis MA342. No P. polymyxa product is EU approved; strain Pp-B34 not found. ([source](https://aeru.herts.ac.uk/aeru/bpdb/Reports/1995.htm))
+- **partly** `taxonomy`: LPSN now lists order Caryophanales (kingdom Bacillati). Rest correct. ([source](https://lpsn.dsmz.de/species/paenibacillus-polymyxa))
+- **partly** `functions: nitrogen_fixation`: Species can fix N under low-oxygen conditions, but only some strains carry nif genes. AMIS strain E681 has no nif genes and cannot fix N. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC3961195/))
+- **partly** `benefits`: Polymyxin: yes. N fixation: strain-dependent. Gibberellin and soil structure: not confirmed in opened sources (E681 genome points to auxin, not gibberellin). ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC2976442/))
+- **partly** `application`: Soil/root and seed use is published; no label for AMIS strains. Foliar use not checked. ([source](https://sitem.herts.ac.uk/aeru/bpdb/Reports/2468.htm))
+- **partly** `documentedCrops`: Evidence found for pepper/chili (field), maize, cucumber, tomato (greenhouse). Other tropical crops not checked. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC5069919))
+- **partly** `temp`: No growth at 10 °C; grows 22-45 °C; optimum 30 °C. ([source](https://bacdive.dsmz.de/strain/11487))
+- **partly** `ph`: Optimum pH 7; grows at pH 5.6; pH 5 and max 8 not confirmed. ([source](https://www.canada.ca/en/environment-climate-change/services/evaluating-existing-substances/final-screening-assessment7.html))
 
 ### 16. Azotobacter chroococcum
 
@@ -661,6 +861,55 @@ ok 8 · partly 6 · wrong 2 · unsupported 25
 - **partly** `propagation_category`: propagated on farm as living Azolla (nursery); the cyanobacterium itself cannot grow outside the fern ([source](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0011486))
 - **partly** `notes`: water, sunlight and phosphorus (superphosphate) needed – ok; '40+ kg N/acre' wrong unit (40–60 kg N/ha per crop); '1 bucket = 1 acre in 3–4 weeks' unsupported; feed use ok ([source](https://agritech.tnau.ac.in/org_farm/orgfarm_biofertilizertechnology.html))
 - **wrong** `strains`: 'Nostoc azollae' 0708 is the genome-sequenced symbiont of Azolla filiculoides, not a type strain, and cannot grow outside the fern; IRRI A. caroliniana isolate not verified ([source](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0011486))
+
+### 51. Bacillus thuringiensis var. israelensis
+
+Bti is risk group 1 and is registered mainly as a larvicide for mosquito and blackfly larvae in water, plus a soil drench for fungus gnats in greenhouses. It is not a foliar crop insecticide. AMIS has the wrong strain for Gnatrol (it is AM65-52), the wrong company and strain for Aquabac (Becker Microbial, BMP 144), a wrong storage temperature (labels say 15-30 °C, not below 4 °C), and no handling warning.
+
+ok 6 · partly 8 · wrong 3 · unsupported 7
+
+- **wrong** `storage_conditions / storage_temp`: Labels say store in a cool, dry place: VectoBac 12AS below 30 °C (86 °F); VectoBac WDG / Gnatrol 15-30 °C (59-86 °F). Refrigeration below 4 °C is not required. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/073049-00056-20260910.pdf))
+- **wrong** `strain: IPS-78`: Gnatrol (WDG/DG) is an alternate brand of VectoBac WDG and contains strain AM65-52, not IPS-78. ([source](https://ordspub.epa.gov/ords/pesticides/cswu/ppls/73049-56))
+- **wrong** `safety_warning`: Low human risk (EPA), but labels require a particulate respirator for mixers/applicators (allergy risk) and gloves for WDG; REI 4 h for WPS uses. A short handling warning is needed. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/073049-00038-20190311.pdf))
+- **partly** `name / latin`: Accepted species: Bacillus thuringiensis; 'israelensis' is a serovar/subspecies without standing in nomenclature (write 'B. thuringiensis subsp. israelensis'). ([source](https://lpsn.dsmz.de/species/bacillus-thuringiensis))
+- **partly** `taxonomy`: Bacteria / Bacillota / Bacilli / Caryophanales / Bacillaceae. LPSN now treats Bacillales as a synonym of Caryophanales; BacDive lists order Caryophanales. Phylum, class and family are correct. ([source](https://lpsn.dsmz.de/family/bacillaceae))
+- **partly** `benefits`: Mosquito, blackfly and fungus gnat larvae (EPA). EPA says it does not affect honey bees; EFSA found low risk to bees, other non-target arthropods and soil organisms. 'Safe' should be 'low risk'. ([source](https://www.epa.gov/mosquitocontrol/bti-mosquito-control))
+- **partly** `documentedCrops`: Labels cover greenhouse/nursery ornamentals and indoor plantscapes, greenhouse vegetables (tomato, leafy and cole crops, cucumber, pepper, eggplant), and water in rice and other crop fields. Orchid and palm are not named. ([source](https://www3.epa.gov/pesticides/chem_search/ppls/073049-00056-20260910.pdf))
+- **partly** `temp`: EFSA: optimum 25-35 °C for AM65-52; growth up to about 45 °C depends on pH. Minimum not found. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC7720412/))
+- **partly** `source`: AM65-52 was first isolated from Culex mosquito larvae in Israel (EFSA). ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC7720412/))
+- **partly** `notes`: Targets are right (also blackfly larvae). EPA: no effect on honey bees; EFSA: low risk to bees and soil organisms. WHO approval not checked. ([source](https://www.epa.gov/mosquitocontrol/bti-mosquito-control))
+- **partly** `strain: AM65-52`: VectoBac = AM65-52 (Sumitomo Biorational, formerly Valent). Aquabac is strain BMP 144 from Becker Microbial Products, not AM65-52/Valent. ([source](https://ordspub.epa.gov/ords/pesticides/cswu/ppls/62637-3))
+
+### 52. Paenibacillus elgii
+
+P. elgii is a risk group 1 soil/root bacterium with strong antifungal compounds in lab work only. There is no commercial product, so AMIS claims about a 'commercial product', shelf life and Phytophthora control are unsupported. Strain B69 is wrongly called the type strain 'KCTC 3832' (that is Brevibacillus formosus); the type strain is SD17 = DSM 22254.
+
+ok 5 · partly 7 · wrong 2 · unsupported 5
+
+- **wrong** `strains: B69`: B69 is a Chinese soil isolate, not the type strain. KCTC 3832 is Brevibacillus formosus. Type strain is SD17 = DSM 22254 = KCTC 10016BP. Pelgipeptin part is correct. ([source](https://kctc.kribb.re.kr/en/collection/view?sn=3832))
+- **wrong** `notes / propagation_notes`: No commercial P. elgii product exists; no source found for Pythium/Phytophthora control. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC3479019))
+- **partly** `taxonomy`: LPSN now lists order Caryophanales. ([source](https://lpsn.dsmz.de/species/paenibacillus-elgii))
+- **partly** `functions`: Antifungal activity shown in the lab; no field or product evidence. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC3479019))
+- **partly** `benefits`: Pelgipeptins are real (strain B69) and broad-spectrum in the lab. Biocontrol value is not proven in the field. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC3479019))
+- **partly** `temp`: Grows about 20-45 °C, optimum 32.5 °C; no growth at 10 °C. ([source](https://bacdive.dsmz.de/strain/11607))
+- **partly** `ph`: pH 6-8.5, optimum 7. ([source](https://bacdive.dsmz.de/strain/11607))
+- **partly** `propagation_gram_type`: Gram-variable in one source, positive in another. ([source](https://bacdive.dsmz.de/strain/11607))
+- **partly** `strains: HOA73`: Real Korean isolate from tomato field soil; studied against Botrytis gray mold, not Phytophthora in strawberry. ([source](https://ppjonline.org/journal/view.php?number=324))
+
+### 53. Paenibacillus glucanolyticus
+
+P. glucanolyticus is a risk group 1 soil bacterium known for glucan-degrading enzymes, with rare opportunistic human infections on record. Farm evidence is limited to one black pepper pot study; there is no commercial product, so AMIS 'commercial formulation', shelf-life and crop claims are unsupported. The AMIS type strain number ATCC 55078 is wrong (correct: ATCC 49278 = DSM 5162).
+
+ok 4 · partly 6 · wrong 2 · unsupported 7
+
+- **wrong** `strains: ATCC 55078`: Type strain is ATCC 49278 = DSM 5162 = S93. ([source](https://www.atcc.org/products/49278))
+- **wrong** `notes / propagation_notes`: No commercial P. glucanolyticus product exists; no source for Trichoderma synergy.
+- **partly** `taxonomy`: LPSN: order Caryophanales; former name Bacillus glucanolyticus is missing. ([source](https://lpsn.dsmz.de/species/paenibacillus-glucanolyticus))
+- **partly** `functions`: Growth promotion: one pot study (black pepper). Biocontrol and compost use: no source found. ([source](https://updatepublishing.com/journal/index.php/josac/article/view/4988))
+- **partly** `benefits`: Glucanase production is confirmed; fungal cell wall degradation in soil and soil enzyme benefits are not shown. ([source](https://www.dsmz.de/collection/catalogue/details/culture/DSM-5162))
+- **partly** `temp`: Grows 25-45 °C, not at 10 °C; cultured at 28-30 °C. Max 38 is too low. ([source](https://bacdive.dsmz.de/strain/11495))
+- **partly** `oxygen`: Sources differ: aerobe or facultative anaerobe. ([source](https://bacdive.dsmz.de/strain/11495))
+- **partly** `safety_warning`: Risk group 1, but rare human infections (pacemaker endocarditis, abscesses) are reported. A short hygiene note is advisable. ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC3811670/))
 
 ### 54. Saccharomyces cerevisiae
 
