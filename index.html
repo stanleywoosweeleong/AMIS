@@ -811,6 +811,12 @@
     font-size: 17px;
   }
   .res-item .lbl { color: var(--text-secondary); font-weight: 700; font-size: 16px; }
+  .est-badge {
+    display: inline-block; margin-left: 8px; padding: 1px 7px; border-radius: 10px;
+    font-size: 11px; font-weight: 600; letter-spacing: .02em; text-transform: none;
+    color: var(--muted); background: var(--surface); border: 1px dashed var(--border);
+    vertical-align: middle; cursor: help;
+  }
   .res-badge {
     font-family: 'DM Mono', 'SF Mono', 'Cascadia Mono', 'Courier New', monospace;
     font-size: 14px;
@@ -12314,7 +12320,7 @@ Object.assign(STRINGS, {
 
   // Per-component inline tags
   'tmExport.tag.phRange':       { en: 'pH {min}–{max}',          ms: 'pH {min}–{max}',          zh: 'pH {min}–{max}' },
-  'tmExport.tag.sprayWithin':   { en: 'spray within {h}h',       ms: 'sembur dalam {h}j',       zh: '{h} 小时内喷施' },
+  'tmExport.tag.sprayWithin':   { en: 'spray within ~{h}h',       ms: 'sembur dalam ~{h}j',       zh: '~{h} 小时内喷施' },
   'tmExport.pestClass.fungicide':   { en: 'fungicide',           ms: 'racun kulat',             zh: '杀菌剂' },
   'tmExport.pestClass.insecticide': { en: 'insecticide',         ms: 'racun serangga',          zh: '杀虫剂' },
   'tmExport.pestClass.herbicide':   { en: 'herbicide',           ms: 'racun rumpai',            zh: '除草剂' },
@@ -12334,7 +12340,7 @@ Object.assign(STRINGS, {
   'tmExport.compat.pairRow':     { en: '• {a} + {b}',                ms: '• {a} + {b}',                           zh: '• {a} + {b}' },
 
   // Survival summary
-  'tmExport.surv.sprayHeader':   { en: '🕐 SPRAY WITHIN {h}h after mixing', ms: '🕐 SEMBUR DALAM {h}j selepas mencampur', zh: '🕐 混合后 {h} 小时内喷施' },
+  'tmExport.surv.sprayHeader':   { en: '🕐 SPRAY WITHIN ~{h}h after mixing', ms: '🕐 SEMBUR DALAM ~{h}j selepas mencampur', zh: '🕐 混合后 ~{h} 小时内喷施' },
   'tmExport.surv.bottleneck':    { en: '   Bottleneck: {name}',        ms: '   Kekangan: {name}',                  zh: '   瓶颈微生物:{name}' },
   'tmExport.surv.phHeader':      { en: '⚖ TANK pH WINDOW: {min}–{max}', ms: '⚖ TETINGKAP pH TANGKI: {min}–{max}', zh: '⚖ 桶内 pH 窗口:{min}–{max}' },
   'tmExport.surv.phBody':        { en: '   Test water with pH strips; adjust before adding microbes.', ms: '   Uji air dengan jalur pH; laraskan sebelum menambah mikrob.', zh: '   用 pH 试纸测试水,加入微生物前先调节。' },
@@ -13834,7 +13840,7 @@ Object.assign(STRINGS, {
   'tankmix.comp.chip.ionClash':         { en: '⚠ ion clash possible', ms: '⚠ kemungkinan pertembungan ion', zh: '⚠ 可能离子冲突' },
   'tankmix.comp.chip.customVerify':     { en: 'custom — verify label', ms: 'tersuai — sahkan label', zh: '自定义 — 请核对标签' },
   'tankmix.comp.chip.phRange':          { en: 'pH {min}–{max}',        ms: 'pH {min}–{max}',         zh: 'pH {min}–{max}' },
-  'tankmix.comp.chip.sprayWithin':      { en: 'spray within {h}h',     ms: 'sembur dalam {h}j',      zh: '{h} 小时内喷施' },
+  'tankmix.comp.chip.sprayWithin':      { en: 'spray within ~{h}h',     ms: 'sembur dalam ~{h}j',      zh: '~{h} 小时内喷施' },
   'tankmix.comp.chip.optTemp':          { en: 'opt {t}°C',             ms: 'optimum {t}°C',          zh: '最佳 {t}°C' },
   'advisor.rec.hint.optTemp':           { en: 'opt {t}°C',             ms: 'optimum {t}°C',          zh: '最佳 {t}°C' },
   'tankmix.comp.uvWarning': {
@@ -13897,14 +13903,14 @@ Object.assign(STRINGS, {
 
   // Survival note — spray window
   'tankmix.surv.sprayUrgent': {
-    en: '⏰ Spray within {h} hours — microbes die fast in dilute solution',
-    ms: '⏰ Sembur dalam {h} jam — mikrob mati dengan cepat dalam larutan cair',
-    zh: '⏰ 请在 {h} 小时内喷完 — 稀释后微生物会快速失活'
+    en: '⏰ Spray within ~{h} hours — microbes die fast in dilute solution',
+    ms: '⏰ Sembur dalam ~{h} jam — mikrob mati dengan cepat dalam larutan cair',
+    zh: '⏰ 请在 ~{h} 小时内喷完 — 稀释后微生物会快速失活'
   },
   'tankmix.surv.sprayNormal': {
-    en: '🕐 Spray within {h} hours after mixing',
-    ms: '🕐 Sembur dalam {h} jam selepas mencampur',
-    zh: '🕐 混合后 {h} 小时内喷完'
+    en: '🕐 Spray within ~{h} hours after mixing',
+    ms: '🕐 Sembur dalam ~{h} jam selepas mencampur',
+    zh: '🕐 混合后 ~{h} 小时内喷完'
   },
   'tankmix.surv.sprayBody': {
     en: 'Bottleneck: <strong>{name}</strong> (loses viability after ~{h}h post-dilution). Mix only what you can spray within this window. Discard leftover.',
@@ -14064,6 +14070,9 @@ Object.assign(STRINGS, {
   'modal.envRange':            { en: 'Environmental Range',            ms: 'Julat Persekitaran',          zh: '环境范围' },
   'modal.temperature':         { en: 'Temperature',                    ms: 'Suhu',                        zh: '温度' },
   'modal.phRange':             { en: 'pH Range',                       ms: 'Julat pH',                    zh: 'pH 范围' },
+  'est.badge':                 { en: 'Estimate',                       ms: 'Anggaran',                    zh: '估计值' },
+  'est.title':                 { en: 'Rough guide only: no published source was found for these numbers.', ms: 'Panduan kasar sahaja: tiada sumber terbitan ditemui untuk angka ini.', zh: '仅供粗略参考:未找到这些数值的公开来源。' },
+  'est.suffix':                { en: ' (estimate)',                    ms: ' (anggaran)',                 zh: '(估计值)' },
   'modal.resistanceProfile':   { en: 'Resistance Profile',             ms: 'Profil Ketahanan',            zh: '抗性概况' },
   'modal.biology':             { en: 'Biology',                        ms: 'Biologi',                     zh: '生物学' },
   'modal.avoidMixing':         { en: '🚫 Avoid Mixing With',          ms: '🚫 Elak Mencampur Dengan',    zh: '🚫 避免混用' },
@@ -14154,9 +14163,9 @@ Object.assign(STRINGS, {
   'modal.shelf.powder':        { en: 'POWDER',          ms: 'SERBUK',            zh: '粉剂' },
   'modal.shelf.freezeDried':   { en: 'FREEZE-DRIED',    ms: 'BEKU-KERING',       zh: '冻干' },
   'modal.shelf.diluted': {
-    en: '⏱ After dilution in water: use within <strong>{hours} hours</strong>',
-    ms: '⏱ Selepas pencairan dalam air: gunakan dalam <strong>{hours} jam</strong>',
-    zh: '⏱ 用水稀释后:请于 <strong>{hours} 小时</strong>内使用'
+    en: '⏱ After dilution in water: use within <strong>~{hours} hours</strong>',
+    ms: '⏱ Selepas pencairan dalam air: gunakan dalam <strong>~{hours} jam</strong>',
+    zh: '⏱ 用水稀释后:请于 <strong>~{hours} 小时</strong>内使用'
   },
   'modal.shelf.storageIcon':   { en: '📦 {conditions}', ms: '📦 {conditions}', zh: '📦 {conditions}' },
   'modal.shelf.viability': {
@@ -17120,7 +17129,7 @@ ${(function(){
           const val = m[key];
           const valTranslated = t('modal.resVal.' + val) || val;
           return `<span style="font-size:12px; padding:2px 8px; border-radius:5px; background:${resBg(val)}; color:${resColor(val)}; border:1px solid ${resBorder(val)}; font-weight:500">${label}: ${valTranslated}</span>`;
-        }).join('')}
+        }).join('')}${estBadge().replace('margin-left: 8px', '')}
       </div>
       ${(function(){
         // UV-SENSITIVE MICROBE BADGE: Show if UV resistance is low/medium.
@@ -17581,6 +17590,17 @@ function filterMicrobes() {
 // ═══════════════════════════════════════════════════════
 // MICROBE DETAIL MODAL
 // ═══════════════════════════════════════════════════════
+// Handling numbers with no published source (shelf life, survival, resistance
+// ratings, fermentation recipes, viability, most pH ranges) are shown as
+// estimates. See docs/data-audit-2026-12.md. pH ranges for these ids match a
+// published source; every other pH range is an estimate.
+const PH_SOURCED_IDS = [3, 5, 8, 13, 30, 34, 52];
+function isPhEstimate(m) { return !(m && PH_SOURCED_IDS.indexOf(m.id) !== -1); }
+function estBadge() {
+  return '<span class="est-badge" title="' + t('est.title') + '">' + t('est.badge') + '</span>';
+}
+function estSuffix() { return t('est.suffix'); }
+
 function openModal(id) {
   const m = MICROBES.find(x => x.id === id);
   if (!m) return;
@@ -17693,7 +17713,7 @@ function openModal(id) {
         <div class="range-track"><div class="range-fill" style="margin-left:${(m.temp.min/60)*100}%; width:${((m.temp.max-m.temp.min)/60)*100}%"></div></div>
         <span class="range-num">${m.temp.max}°C</span>
       </div>
-      <div style="font-size:15px; font-weight:600; color:var(--text-secondary); margin:12px 0 8px">${t('modal.phRange')}</div>
+      <div style="font-size:15px; font-weight:600; color:var(--text-secondary); margin:12px 0 8px">${t('modal.phRange')}${isPhEstimate(m) ? estBadge() : ''}</div>
       <div class="range-bar">
         <span class="range-num">${m.ph.min}</span>
         <div class="range-track"><div class="range-fill" style="margin-left:${((m.ph.min-2)/12)*100}%; width:${((m.ph.max-m.ph.min)/12)*100}%"></div></div>
@@ -17701,13 +17721,14 @@ function openModal(id) {
       </div>
     </div>
     <div class="detail-section">
-      <div class="detail-label">${t('modal.resistanceProfile')}</div>
+      <div class="detail-label">${t('modal.resistanceProfile')}${estBadge()}</div>
       <div class="res-grid">
         <div class="res-item"><span class="lbl">${t('modal.res.uv')}</span>${resLevel(m.uv_resistance)}</div>
         <div class="res-item"><span class="lbl">${t('modal.res.heat')}</span>${resLevel(m.heat_resistance)}</div>
         <div class="res-item"><span class="lbl">${t('modal.res.drought')}</span>${resLevel(m.drought_resistance)}</div>
         <div class="res-item"><span class="lbl">${t('modal.res.salt')}</span>${resLevel(m.salt_resistance)}</div>
       </div>
+      <div style="margin-top:8px; font-size:13px; color:var(--muted)">${t('est.badge')}: ${t('est.title')}</div>
     </div>
     <div class="detail-section">
       <div class="detail-label">${t('modal.biology')}</div>
@@ -17744,14 +17765,14 @@ function openModal(id) {
     </div>
     ${m.avoid_with && m.avoid_with.length > 0 ? '<div class="detail-section"><div class="detail-label">' + t('modal.avoidMixing') + '</div><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:4px">' + m.avoid_with.map(function(a){ return '<span style="background:var(--danger-bg);color:var(--danger);border:1px solid var(--danger-border);border-radius:6px;padding:3px 9px;font-size:12px">✗ '+translateAvoidWith(a)+'</span>'; }).join('') + '</div></div>' : ''}
     <div class="detail-section">
-      <div class="detail-label">${t('modal.survival')}</div>
+      <div class="detail-label">${t('modal.survival')}${estBadge()}</div>
       <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px">
         <div class="res-item"><span class="lbl">${t('modal.survival.soil')}</span><span style="font-family:'DM Mono',monospace;font-size:14px;font-weight:600;color:var(--text)">${(typeof getLocale==='function' && getLocale()!=='en') ? t('n_days', { count: m.soil_survival_days }) : (m.soil_survival_days + 'd')}</span></div>
         <div class="res-item"><span class="lbl">${t('modal.survival.leaf')}</span><span style="font-family:'DM Mono',monospace;font-size:14px;font-weight:600;color:var(--text)">${(typeof getLocale==='function' && getLocale()!=='en') ? t('n_hours', { count: m.leaf_survival_hours }) : (m.leaf_survival_hours + 'h')}</span></div>
       </div>
     </div>
     <div class="detail-section">
-      <div class="detail-label">${t('modal.shelfLifeSealed')}</div>
+      <div class="detail-label">${t('modal.shelfLifeSealed')}${estBadge()}</div>
       <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-bottom:8px">
         <div class="res-item" style="flex-direction:column; text-align:center">
           <div class="lbl" style="font-size:10px">${t('modal.shelf.liquid')}</div>
@@ -17772,7 +17793,7 @@ function openModal(id) {
       ${m.viability_rate ? '<div style="margin-top:8px; padding:7px 10px; background:var(--accent-light); border:1px solid var(--accent-mid); border-radius:6px; font-size:12px; color:var(--accent)">' + t('modal.shelf.viability', { rate: m.viability_rate }) + '</div>' : ''}
       ${m.shelf_life_temps ? '<div style="margin-top:10px"><div style="font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px">' + t('modal.shelfLifeAtTemp') + '</div><div class="shelf-temp-grid"><div class="shelf-temp-cell best"><div class="shelf-temp-label">4°C</div><div class="shelf-temp-val">' + translateDuration(m.shelf_life_temps.c4) + '</div></div><div class="shelf-temp-cell"><div class="shelf-temp-label">25°C</div><div class="shelf-temp-val">' + translateDuration(m.shelf_life_temps.c25) + '</div></div><div class="shelf-temp-cell"><div class="shelf-temp-label">35°C</div><div class="shelf-temp-val">' + translateDuration(m.shelf_life_temps.c35) + '</div></div><div class="shelf-temp-cell danger"><div class="shelf-temp-label">45°C</div><div class="shelf-temp-val">' + translateDuration(m.shelf_life_temps.c45) + '</div></div></div></div>' : ''}
     </div>
-    ${m.fermentation ? '<div class="detail-section"><div class="detail-label">' + t('modal.mfg.title') + '</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:12px"><div class="res-item" style="flex-direction:column"><div class="lbl" style="font-size:10px">' + t('modal.mfg.fermentType') + '</div><div style="margin-top:3px;text-transform:capitalise">' + translateFermentationType(m.fermentation.type) + '</div></div><div class="res-item" style="flex-direction:column"><div class="lbl" style="font-size:10px">' + t('modal.mfg.temp') + '</div><div style="font-family:DM Mono,monospace;margin-top:3px">' + m.fermentation.temp + '</div></div><div class="res-item" style="flex-direction:column"><div class="lbl" style="font-size:10px">' + t('modal.mfg.ph') + '</div><div style="font-family:DM Mono,monospace;margin-top:3px">' + m.fermentation.ph + '</div></div><div class="res-item" style="flex-direction:column"><div class="lbl" style="font-size:10px">' + t('modal.mfg.duration') + '</div><div style="font-family:DM Mono,monospace;margin-top:3px">' + translateDuration(m.fermentation.duration) + '</div></div></div><div style="margin-top:6px;padding:7px 10px;background:var(--bg);border:1px solid var(--border);border-radius:6px;font-size:17px;color:var(--muted)"><span style="font-weight:600;color:var(--text)">' + t('modal.mfg.medium') + '</span> ' + translateFermentationMedium(m.fermentation.medium) + '<br><span style="font-weight:600;color:var(--text)">' + t('modal.mfg.drying') + '</span> ' + dryLabel(m.drying_method) + '<br><span style="font-weight:600;color:var(--text)">' + t('modal.mfg.carrier') + '</span> ' + translateCarrier(m.carrier) + '</div></div>' : ''}
+    ${m.fermentation ? '<div class="detail-section"><div class="detail-label">' + t('modal.mfg.title') + estBadge() + '</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:12px"><div class="res-item" style="flex-direction:column"><div class="lbl" style="font-size:10px">' + t('modal.mfg.fermentType') + '</div><div style="margin-top:3px;text-transform:capitalise">' + translateFermentationType(m.fermentation.type) + '</div></div><div class="res-item" style="flex-direction:column"><div class="lbl" style="font-size:10px">' + t('modal.mfg.temp') + '</div><div style="font-family:DM Mono,monospace;margin-top:3px">' + m.fermentation.temp + '</div></div><div class="res-item" style="flex-direction:column"><div class="lbl" style="font-size:10px">' + t('modal.mfg.ph') + '</div><div style="font-family:DM Mono,monospace;margin-top:3px">' + m.fermentation.ph + '</div></div><div class="res-item" style="flex-direction:column"><div class="lbl" style="font-size:10px">' + t('modal.mfg.duration') + '</div><div style="font-family:DM Mono,monospace;margin-top:3px">' + translateDuration(m.fermentation.duration) + '</div></div></div><div style="margin-top:6px;padding:7px 10px;background:var(--bg);border:1px solid var(--border);border-radius:6px;font-size:17px;color:var(--muted)"><span style="font-weight:600;color:var(--text)">' + t('modal.mfg.medium') + '</span> ' + translateFermentationMedium(m.fermentation.medium) + '<br><span style="font-weight:600;color:var(--text)">' + t('modal.mfg.drying') + '</span> ' + dryLabel(m.drying_method) + '<br><span style="font-weight:600;color:var(--text)">' + t('modal.mfg.carrier') + '</span> ' + translateCarrier(m.carrier) + '</div></div>' : ''}
     ${m.notes ? `<div class="detail-section">
       <div class="detail-label">${t('modal.fieldNotes')}</div>
       <div style="font-size:17px; font-weight:400; color:var(--text); line-height:1.75; background:var(--bg); padding:14px; border-radius:8px; border:1px solid var(--border)">${getMicrobeField(m, 'notes')}</div>
@@ -27163,7 +27184,7 @@ function microbeToText(m, opts = {}) {
   if (m.drought_resistance) res.push(t('microbeExport.res.drought').replace('{v}', m.drought_resistance));
   if (m.salt_resistance)    res.push(t('microbeExport.res.salt').replace('{v}', m.salt_resistance));
   if (res.length) {
-    lines.push(`${B}${t('microbeExport.section.stressTolerance')}${B}`);
+    lines.push(`${B}${t('microbeExport.section.stressTolerance')}${estSuffix()}${B}`);
     res.forEach(r => lines.push(`- ${r}`));
     lines.push('');
   }
@@ -27171,7 +27192,7 @@ function microbeToText(m, opts = {}) {
   // Optimum range
   const env = [];
   if (m.temp) env.push(t('env.temperature', { min: m.temp.min, max: m.temp.max, opt: m.temp.opt }));
-  if (m.ph)   env.push(t('env.ph',          { min: m.ph.min,   max: m.ph.max,   opt: m.ph.opt }));
+  if (m.ph)   env.push(t('env.ph',          { min: m.ph.min,   max: m.ph.max,   opt: m.ph.opt }) + (isPhEstimate(m) ? estSuffix() : ''));
   if (m.oxygen) env.push(t('microbeExport.env.oxygen').replace('{v}', lblOxygen(m.oxygen)));
   if (m.source) env.push(t('microbeExport.env.habitat').replace('{v}', lblSource(m.source)));
   if (env.length) {
@@ -27185,14 +27206,14 @@ function microbeToText(m, opts = {}) {
   if (m.soil_survival_days) surv.push(t('microbeExport.surv.soil').replace('{v}', t('n_days', { count: m.soil_survival_days })));
   if (m.leaf_survival_hours !== undefined) surv.push(t('microbeExport.surv.leaf').replace('{v}', t('n_hours', { count: m.leaf_survival_hours })));
   if (surv.length) {
-    lines.push(`${B}${t('microbeExport.section.fieldSurvival')}${B}`);
+    lines.push(`${B}${t('microbeExport.section.fieldSurvival')}${estSuffix()}${B}`);
     surv.forEach(s => lines.push(`- ${s}`));
     lines.push('');
   }
 
   // Shelf life
   if (m.shelf_life || m.shelf_life_opened || m.shelf_life_diluted_hours) {
-    lines.push(`${B}${t('microbeExport.section.shelfLife')}${B}`);
+    lines.push(`${B}${t('microbeExport.section.shelfLife')}${estSuffix()}${B}`);
     if (m.shelf_life) {
       // m.shelf_life keys are free-form ('powder_sealed', 'liquid_unopened', etc.)
       // — there's no broad i18n table for these. Display with underscores
@@ -27221,7 +27242,7 @@ function microbeToText(m, opts = {}) {
 
   // Fermentation
   if (m.fermentation) {
-    lines.push(`${B}${t('microbeExport.section.fermentation')}${B}`);
+    lines.push(`${B}${t('microbeExport.section.fermentation')}${estSuffix()}${B}`);
     // Translate select fermentation fields: type, medium, duration (uses translateDuration)
     Object.entries(m.fermentation).forEach(([k, v]) => {
       let dispV = v;
@@ -27433,7 +27454,7 @@ async function exportMicrobeXlsx(id, btnEl) {
     getMicrobeApplications(m).forEach((a, i) => addRow(t('xlsx.microbe.method.row').replace('{n}', i+1), a));
   }
 
-  addSection(t('xlsx.microbe.stress.section'));
+  addSection(t('xlsx.microbe.stress.section') + estSuffix());
   addRow(t('xlsx.microbe.uvRes'), m.uv_resistance);
   addRow(t('xlsx.microbe.heatRes'), m.heat_resistance);
   addRow(t('xlsx.microbe.droughtRes'), m.drought_resistance);
@@ -27441,15 +27462,15 @@ async function exportMicrobeXlsx(id, btnEl) {
 
   addSection(t('xlsx.microbe.growth.section'));
   if (m.temp) addRow(t('xlsx.microbe.temp'), `${m.temp.min}-${m.temp.max} (opt ${m.temp.opt})`);
-  if (m.ph)   addRow(t('xlsx.microbe.ph'), `${m.ph.min}-${m.ph.max} (opt ${m.ph.opt})`);
+  if (m.ph)   addRow(t('xlsx.microbe.ph') + (isPhEstimate(m) ? estSuffix() : ''), `${m.ph.min}-${m.ph.max} (opt ${m.ph.opt})`);
   addRow(t('xlsx.microbe.oxygen'), m.oxygen);
   addRow(t('xlsx.microbe.habitat'), m.source);
 
-  addSection(t('xlsx.microbe.survival.section'));
+  addSection(t('xlsx.microbe.survival.section') + estSuffix());
   addRow(t('xlsx.microbe.soilDays'), m.soil_survival_days);
   addRow(t('xlsx.microbe.leafHours'), m.leaf_survival_hours);
 
-  addSection(t('xlsx.microbe.shelf.section'));
+  addSection(t('xlsx.microbe.shelf.section') + estSuffix());
   if (m.shelf_life) {
     Object.entries(m.shelf_life).forEach(([k, v]) => addRow(t('xlsx.microbe.shelf.row').replace('{k}', k.replace(/_/g, ' ')), translateDuration(v)));
   }
@@ -27465,7 +27486,7 @@ async function exportMicrobeXlsx(id, btnEl) {
   addRow(t('xlsx.microbe.storageTemp'), m.storage_temp);
 
   if (m.fermentation) {
-    addSection(t('xlsx.microbe.ferment.section'));
+    addSection(t('xlsx.microbe.ferment.section') + estSuffix());
     Object.entries(m.fermentation).forEach(([k, v]) => {
       let dispV = v;
       if (k === 'type') dispV = translateFermentationType(v);
@@ -30522,13 +30543,13 @@ async function exportIndustrialReferenceXlsx(btnEl) {
   // ── Sheet 6: Microbe Specs (the killer sheet — per-microbe industrial data) ──
   const specHeaders = [
     t('xlsx.specs.id'), t('xlsx.microbe.name'), t('xlsx.microbe.genus'), t('xlsx.col.type'),
-    t('xlsx.specs.fermType'), t('xlsx.specs.temp'), t('xlsx.microbe.ph'), t('xlsx.specs.duration'), t('xlsx.specs.medium'),
+    t('xlsx.specs.fermType') + estSuffix(), t('xlsx.specs.temp') + estSuffix(), t('xlsx.microbe.ph') + estSuffix(), t('xlsx.specs.duration') + estSuffix(), t('xlsx.specs.medium') + estSuffix(),
     t('xlsx.specs.dryingMethod'), t('xlsx.microbe.carrier'),
-    t('xlsx.microbe.viability'),
-    t('xlsx.specs.shelfAt').replace('{temp}', '4°C'),
-    t('xlsx.specs.shelfAt').replace('{temp}', '25°C'),
-    t('xlsx.specs.shelfAt').replace('{temp}', '35°C'),
-    t('xlsx.specs.shelfAt').replace('{temp}', '45°C'),
+    t('xlsx.microbe.viability') + estSuffix(),
+    t('xlsx.specs.shelfAt').replace('{temp}', '4°C') + estSuffix(),
+    t('xlsx.specs.shelfAt').replace('{temp}', '25°C') + estSuffix(),
+    t('xlsx.specs.shelfAt').replace('{temp}', '35°C') + estSuffix(),
+    t('xlsx.specs.shelfAt').replace('{temp}', '45°C') + estSuffix(),
     t('xlsx.specs.storageTemp'), t('xlsx.specs.storageCond'),
     t('xlsx.specs.propCategory'), t('xlsx.specs.propDifficulty'),
     t('xlsx.col.notes')
@@ -30878,10 +30899,10 @@ async function exportMicrobeListXlsx(btnEl) {
     t('xlsx.lib.col.activation'),
     t('xlsx.lib.col.propCategory'),
     t('xlsx.specs.storageTemp'),
-    t('xlsx.lib.col.shelfLiquid'),
-    t('xlsx.lib.col.shelfPowder'),
-    t('xlsx.lib.col.shelfFD'),
-    t('xlsx.lib.col.dilutedHours')
+    t('xlsx.lib.col.shelfLiquid') + estSuffix(),
+    t('xlsx.lib.col.shelfPowder') + estSuffix(),
+    t('xlsx.lib.col.shelfFD') + estSuffix(),
+    t('xlsx.lib.col.dilutedHours') + estSuffix()
   ];
   const apRows = [apHeader];
   MICROBES.forEach(function(m) {

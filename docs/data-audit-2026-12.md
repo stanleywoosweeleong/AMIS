@@ -105,7 +105,7 @@ Each AMIS record was compared with the sourced values in MicrobeScope (`data/fac
 - **Advisor:** the *T. atroviride* highland reason now says it grows at 5–30 °C (strain SC1), not "optimum 20 °C".
 
 ## Not changed, but not supported by sources
-Most of the AMIS handling numbers have no published source and should be treated as rough guides, not facts:
+Most of the AMIS handling numbers have no published source and should be treated as rough guides, not facts. Since December 2026 the app marks them as **Estimate** (en: Estimate, ms: Anggaran, zh: 估计值) in the microbe details, on the library cards, in the copy/WhatsApp text and in the Excel exports, and spray-window hours are shown with "~". pH ranges are marked as estimates except for the 7 microbes whose range matches a source (ids 3, 5, 8, 13, 30, 34, 52). The estimated fields are:
 - shelf life tables, opened and diluted shelf life
 - survival days and hours
 - fermentation recipes
